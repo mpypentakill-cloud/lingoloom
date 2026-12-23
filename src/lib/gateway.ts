@@ -31,6 +31,16 @@ export async function ensureGateway(
 ): Promise<string | null> {
   const custom = normalizeGatewayUrl(settings.gatewayUrl);
   const key = `${custom}|${settings.gatewayToken ?? ''}`;
+  // On known-static deployments (e.g. GitHub Pages) there is no same-origin
+  // gateway. Skip the probe so the browser console stays clean; a custom
+  // gateway URL configured in Settings still works normally.
+  if (!custom && import.meta.env.VITE_STATIC_MODE === 'true') {
+    detectedBase = null;
+    detectedKey = key;
+    lastChecked = Date.now();
+    pending = null;
+    return null;
+  }
   if (!force && detectedBase !== undefined && detectedKey === key && Date.now() - lastChecked < 20_000) {
     return detectedBase;
   }
