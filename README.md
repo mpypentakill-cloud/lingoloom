@@ -13,7 +13,7 @@
 [![Content: CC BY 4.0](https://img.shields.io/badge/content-CC%20BY%204.0-e96537.svg)](LICENSE-CONTENT)
 [![PWA](https://img.shields.io/badge/PWA-offline%20ready-f3c969.svg)](#离线数据包)
 
-**[在线体验 Live demo](https://mpypentakill-cloud.github.io/lingoloom/)** · [功能](#功能) · [快速开始](#快速开始) · [BYOK](#byok-接入-15-家-ai-模型) · [离线包](docs/PACK_FORMAT.md) · [部署](docs/DEPLOYMENT.md) · [English](#english)
+**[在线体验 Live demo](https://mpypentakill-cloud.github.io/lingoloom/)** · [用户使用说明](docs/USER_GUIDE.md) · [功能](#功能) · [快速开始](#快速开始) · [BYOK](#byok-接入-15-家-ai-模型) · [离线包](docs/PACK_FORMAT.md) · [部署](docs/DEPLOYMENT.md) · [English](#english)
 
 </div>
 
@@ -325,7 +325,7 @@ lingoloom/
 - **原创学习内容**（课程文本、翻译、词表、短语、场景、插画、旁白）：[CC BY 4.0](LICENSE-CONTENT)。
 - **第三方服务、词典、语音与开源依赖署名**：[docs/ATTRIBUTIONS.md](docs/ATTRIBUTIONS.md)；适配矩阵与未接通项：[docs/PROVIDERS.md](docs/PROVIDERS.md)。
 - **参与贡献**：[CONTRIBUTING.md](CONTRIBUTING.md) · **行为准则**：[CODE_OF_CONDUCT.md](CODE_OF_CONDUCT.md) · **安全**：[SECURITY.md](SECURITY.md)。
-- **文档**：[内容 schema](docs/CONTENT_SCHEMA.md) · [离线包格式](docs/PACK_FORMAT.md) · [部署](docs/DEPLOYMENT.md) · [网关协议](docs/GATEWAY_CONTRACT.md) · [网关说明](server/README.md) · [更新日志](CHANGELOG.md)。
+- **文档**：[用户使用说明](docs/USER_GUIDE.md) · [内容 schema](docs/CONTENT_SCHEMA.md) · [离线包格式](docs/PACK_FORMAT.md) · [部署](docs/DEPLOYMENT.md) · [网关协议](docs/GATEWAY_CONTRACT.md) · [网关说明](server/README.md) · [更新日志](CHANGELOG.md)。
 
 如果 LingoLoom 让你的下一次开口轻松了一点，欢迎点个 Star，或者写一篇你自己的语言包。  
 *Made for curious mouths. 把语言，织进生活。*
