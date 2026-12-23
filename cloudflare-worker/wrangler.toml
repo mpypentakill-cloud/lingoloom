@@ -1,0 +1,9 @@
+name = "lingoloom-ant-gateway"
+main = "worker.mjs"
+compatibility_date = "2026-12-01"
+workers_dev = true
+
+# Optional shared secret. Prefer `npx wrangler secret put GATEWAY_TOKEN` rather
+# than committing a value here. Leave it unset for an open test gateway.
+# [vars]
+# GATEWAY_TOKEN = "change-me"

@@ -188,6 +188,7 @@ node server/smoke-test.mjs          # 网关 37 项冒烟检查（需要 PYTHON_
 
 - **密钥只保存在本机浏览器**（`localStorage`）；不随备份导出，不经过 LingoLoom 服务器，不写入日志。
 - **网关模式**：自托管时自动检测同源网关，AI / TTS / 词典请求经它转发；也可在设置中填自定义网关 URL 与 `GATEWAY_TOKEN`。网关仅在内存中转发 Key，不落盘、不记录请求体。
+- **浏览器直连的自建网关**：完整 Node 网关（Docker / VPS）、仅代理蚂蚁数科的 **Cloudflare Worker**（`cloudflare-worker/`，免费套餐可部署）、以及本地网关 + Cloudflare Quick Tunnel / Tailscale Funnel / ngrok 的临时方案，比较与步骤见 [SELF_HOSTED_GATEWAY.md](docs/SELF_HOSTED_GATEWAY.md)。
 - **静态模式**：浏览器直连供应商；若遇到 CORS 限制，界面会解释原因并建议自建网关或换供应商（DeepSeek / OpenRouter 等通常可直连）。
 - **蚂蚁数科 DTMaaS**：内置供应商 `antdigital`，OpenAI 兼容，Base URL 为 `https://maas-api.antdigital.com/v1`，推荐模型 `qwen3.6-plus` / `lingdt-3.0-flash`。该接口当前不返回 CORS 头，**GitHub Pages 上必须通过自建网关使用**（内置白名单已包含该主机）；本地 `pnpm start` / Docker 同源网关即可。若 Key 报 `Invalid API key: apikey not registered`，请先在 [maas.antdigital.com](https://maas.antdigital.com/) 完成手机验证并创建有效的 API Key。
 - **模型名可编辑**：供应商的模型列表会变；设置里的模型输入框接受任意当前可用的模型 id。
@@ -326,7 +327,7 @@ lingoloom/
 - **原创学习内容**（课程文本、翻译、词表、短语、场景、插画、旁白）：[CC BY 4.0](LICENSE-CONTENT)。
 - **第三方服务、词典、语音与开源依赖署名**：[docs/ATTRIBUTIONS.md](docs/ATTRIBUTIONS.md)；适配矩阵与未接通项：[docs/PROVIDERS.md](docs/PROVIDERS.md)。
 - **参与贡献**：[CONTRIBUTING.md](CONTRIBUTING.md) · **行为准则**：[CODE_OF_CONDUCT.md](CODE_OF_CONDUCT.md) · **安全**：[SECURITY.md](SECURITY.md)。
-- **文档**：[用户使用说明](docs/USER_GUIDE.md) · [内容 schema](docs/CONTENT_SCHEMA.md) · [离线包格式](docs/PACK_FORMAT.md) · [部署](docs/DEPLOYMENT.md) · [网关协议](docs/GATEWAY_CONTRACT.md) · [网关说明](server/README.md) · [更新日志](CHANGELOG.md)。
+- **文档**：[用户使用说明](docs/USER_GUIDE.md) · [自建网关方案](docs/SELF_HOSTED_GATEWAY.md) · [Cloudflare Worker](cloudflare-worker/README.md) · [内容 schema](docs/CONTENT_SCHEMA.md) · [离线包格式](docs/PACK_FORMAT.md) · [部署](docs/DEPLOYMENT.md) · [网关协议](docs/GATEWAY_CONTRACT.md) · [网关说明](server/README.md) · [更新日志](CHANGELOG.md)。
 
 如果 LingoLoom 让你的下一次开口轻松了一点，欢迎点个 Star，或者写一篇你自己的语言包。  
 *Made for curious mouths. 把语言，织进生活。*

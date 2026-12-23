@@ -527,7 +527,10 @@ export async function analyzeLearnerTurn(args: {
       },
     ],
     temperature: 0.15,
-    maxTokens: 800,
+    // Reasoning models on free/open gateways can spend several hundred tokens
+    // before emitting the JSON object. A higher cap keeps the coach result
+    // usable without changing the prompt for providers that do not reason.
+    maxTokens: 1600,
     signal,
   });
   const parsed = parseJsonObject<Record<string, unknown>>(raw);

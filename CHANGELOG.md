@@ -7,6 +7,11 @@
   `qwen3.6-plus` / `lingdt-3.0-flash`), mirrored in the gateway provider list.
   The endpoint does not send CORS headers; use the self-hosted gateway on
   GitHub Pages.
+- Added a **Cloudflare Worker** gateway (`cloudflare-worker/`) that relays
+  Ant Digital AI chat with CORS + normalized SSE, plus a comparison of
+  self-hosted gateway options in [docs/SELF_HOSTED_GATEWAY.md](docs/SELF_HOSTED_GATEWAY.md).
+- Raised the coach token cap for reasoning-capable free/open models (so they
+  can finish JSON after internal reasoning).
 
 ## 0.1.0 — 2026-12-23
 
