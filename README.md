@@ -32,7 +32,7 @@
 - [功能](#功能)
 - [界面速览](#界面速览)
 - [快速开始](#快速开始)
-- [BYOK：接入 15 家 AI 模型](#byok接入-15-家-ai-模型)
+- [BYOK：接入 16 家 AI 模型](#byok接入-16-家-ai-模型)
 - [语音、词典与翻译来源（诚实清单）](#语音词典与翻译来源诚实清单)
 - [离线数据包](#离线数据包)
 - [国内外都能用](#国内外都能用)
@@ -104,7 +104,7 @@
 
 ### 6. 设置与数据
 
-- **15 家模型**：卡片式选择、Key（密码框可切换显示）、模型、Base URL、测试连接、每轮自动分析、纠错风格、自动翻译、网关地址/令牌与检测。
+- **16 家模型**：卡片式选择、Key（密码框可切换显示）、模型、Base URL、测试连接、每轮自动分析、纠错风格、自动翻译、网关地址/令牌与检测。
 - **语音**：浏览器 / Edge TTS / gTTS / eSpeak NG；自动朗读、语速、试听；明确的语音来源与规划状态。
 - **词典**：dictionaryapi.dev、Wiktionary 开关；本地词库/语境释义始终可用；来源与署名。
 - **学习偏好**：昵称、界面语言（中/英）、学习语言（9 种）、等级、口音、每日目标、主题（日/夜）。
@@ -166,7 +166,7 @@ pnpm start          # http://127.0.0.1:8787
 
 ```bash
 pnpm typecheck
-pnpm test              # 19 个 Vitest 单元测试
+pnpm test              # 20 个 Vitest 单元测试
 pnpm build
 pnpm exec playwright install chromium
 pnpm test:e2e          # 7 个 Playwright E2E；自动启动 mock AI + gateway（若端口空闲）
@@ -177,11 +177,11 @@ node server/smoke-test.mjs          # 网关 37 项冒烟检查（需要 PYTHON_
 - `pnpm test:e2e` 需要先 `pnpm build`（使用 `dist/`）。测试会覆盖：离线示范完整对话→复盘、内容库→播放器→查词→完成、复习/错题本、翻译台、主题/移动端/404、真实 BYOK 路径（经网关 + mock OpenAI 兼容服务：流式对话、教练 JSON、AI 翻译、AI 复盘）、离线包安装→断网→Blob 音频播放。
 - 重新生成音频（需要网络与 `edge-tts`）：`python scripts/generate_audio.py`；重新打包：`node scripts/build_packs.mjs`；图标：`python scripts/make_icons.py`；口音映射：`node scripts/export_voices.mjs`。
 
-## BYOK：接入 15 家 AI 模型
+## BYOK：接入 16 家 AI 模型
 
 | 类型 | 供应商 |
 |---|---|
-| 国内直连 | DeepSeek、通义千问 Qwen（DashScope）、月之暗面 Kimi、智谱 GLM、MiniMax、SiliconFlow 硅基流动 |
+| 国内直连 | DeepSeek、通义千问 Qwen（DashScope）、月之暗面 Kimi、智谱 GLM、MiniMax、SiliconFlow 硅基流动、蚂蚁数科 DTMaaS |
 | 海外 | OpenAI、Anthropic Claude（原生 Messages API）、Google Gemini、OpenRouter、Groq、xAI Grok |
 | 本地 | Ollama、LM Studio |
 | 任意 | Custom endpoint（任何 OpenAI 兼容接口） |
@@ -189,6 +189,7 @@ node server/smoke-test.mjs          # 网关 37 项冒烟检查（需要 PYTHON_
 - **密钥只保存在本机浏览器**（`localStorage`）；不随备份导出，不经过 LingoLoom 服务器，不写入日志。
 - **网关模式**：自托管时自动检测同源网关，AI / TTS / 词典请求经它转发；也可在设置中填自定义网关 URL 与 `GATEWAY_TOKEN`。网关仅在内存中转发 Key，不落盘、不记录请求体。
 - **静态模式**：浏览器直连供应商；若遇到 CORS 限制，界面会解释原因并建议自建网关或换供应商（DeepSeek / OpenRouter 等通常可直连）。
+- **蚂蚁数科 DTMaaS**：内置供应商 `antdigital`，OpenAI 兼容，Base URL 为 `https://maas-api.antdigital.com/v1`，推荐模型 `qwen3.6-plus` / `lingdt-3.0-flash`。该接口当前不返回 CORS 头，**GitHub Pages 上必须通过自建网关使用**（内置白名单已包含该主机）；本地 `pnpm start` / Docker 同源网关即可。若 Key 报 `Invalid API key: apikey not registered`，请先在 [maas.antdigital.com](https://maas.antdigital.com/) 完成手机验证并创建有效的 API Key。
 - **模型名可编辑**：供应商的模型列表会变；设置里的模型输入框接受任意当前可用的模型 id。
 - **无 Key 也能用**：离线示范剧本、内容库、播放器、复习、错题本、离线短语库、离线包全部可用。
 - 更详细的适配矩阵、网关 SSRF 规则与“如何新增供应商”见 [docs/PROVIDERS.md](docs/PROVIDERS.md)。
@@ -281,7 +282,7 @@ lingoloom/
 ## 测试与质量
 
 - **内容校验**：`node scripts/validate_content.mjs` → 18 lessons · 55 lexicon · 31 phrases · 10 scenarios，0 error / 0 warning；检查 ID 唯一、双语、glossary、任务覆盖、demo 纠错子串等。
-- **单元测试**：19 项（日期/连续学习、内容与音频/包完整性、语言目录/提示词/词典分词）。
+- **单元测试**：20 项（日期/连续学习、内容与音频/包完整性、语言目录/提示词/词典分词、供应商目录）。
 - **Playwright E2E**：7 项，真实 Chromium 无头运行：
   - 首页→内容库筛选→A1 课程→字幕切换→点词查义→收藏→完成；
   - 离线示范 5 轮→纠错/任务→复盘；
@@ -369,7 +370,7 @@ Requirements: Node 20+ (developed on 24), pnpm 11; optional Python 3 with `edge-
 
 ### Verification
 
-- `pnpm typecheck` clean; `pnpm test` → 19 unit tests pass; `pnpm test:e2e` → 7 Playwright tests pass (demo flow, library/player/lookup/completion, SRS/errors, translate, theme/mobile/404, real BYOK path through gateway + mock OpenAI-compatible upstream, offline pack install → offline reload → blob audio).
+- `pnpm typecheck` clean; `pnpm test` → 20 unit tests pass; `pnpm test:e2e` → 7 Playwright tests pass (demo flow, library/player/lookup/completion, SRS/errors, translate, theme/mobile/404, real BYOK path through gateway + mock OpenAI-compatible upstream, offline pack install → offline reload → blob audio).
 - Content validator: 18 lessons / 55 lexicon / 31 phrases / 10 scenarios, 0 errors, 0 warnings.
 - Gateway: 37/37 smoke checks, including real Edge TTS MP3 and live dictionaryapi.dev; Docker stages simulated (no Docker CLI available here).
 

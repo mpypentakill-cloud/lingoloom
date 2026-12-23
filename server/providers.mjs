@@ -98,6 +98,14 @@ export const PROVIDERS = [
     requiresKey: true,
   },
   {
+    id: 'antdigital',
+    name: '蚂蚁数科 DTMaaS',
+    kind: 'openai',
+    baseUrl: 'https://maas-api.antdigital.com/v1',
+    defaultModel: 'qwen3.6-plus',
+    requiresKey: true,
+  },
+  {
     id: 'openrouter',
     name: 'OpenRouter',
     kind: 'openai',

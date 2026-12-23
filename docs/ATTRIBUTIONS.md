@@ -32,7 +32,7 @@ No provider is bundled with a key. LingoLoom ships adapters for:
 
 - **OpenAI-compatible Chat Completions:** DeepSeek, OpenAI, Google Gemini
   (OpenAI compatibility endpoint), Qwen / DashScope, Moonshot Kimi, Zhipu GLM,
-  MiniMax, SiliconFlow, OpenRouter, Groq, xAI Grok, Ollama, LM Studio, and any
+  MiniMax, SiliconFlow, 蚂蚁数科 DTMaaS (Ant Digital), OpenRouter, Groq, xAI Grok, Ollama, LM Studio, and any
   custom OpenAI-compatible endpoint.
 - **Native Anthropic Messages API:** Claude models, including the
   `anthropic-dangerous-direct-browser-access` header for direct browser calls.

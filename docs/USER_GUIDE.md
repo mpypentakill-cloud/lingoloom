@@ -148,8 +148,8 @@ LingoLoom 不提供默认 API Key，也不提供平台额度。你需要在“�
 ## 4. 配置 AI：BYOK 一步一步来
 
 1. 打开 **设置 → AI 模型**。
-2. 从 15 家供应商里选一个：
-   - **国内直连**：DeepSeek、通义千问 Qwen、月之暗面 Kimi、智谱 GLM、MiniMax、SiliconFlow；
+2. 从 16 家供应商里选一个：
+   - **国内直连**：DeepSeek、通义千问 Qwen、月之暗面 Kimi、智谱 GLM、MiniMax、SiliconFlow、蚂蚁数科 DTMaaS；
    - **海外**：OpenAI、Anthropic Claude、Google Gemini、OpenRouter、Groq、xAI Grok；
    - **本地**：Ollama、LM Studio（通常无需 Key）；
    - **任意**：Custom endpoint（OpenAI 兼容接口）。
@@ -165,6 +165,12 @@ LingoLoom 不提供默认 API Key，也不提供平台额度。你需要在“�
   - 在设置里填写自建网关的地址与令牌；或
   - 换用支持浏览器直连的供应商（如 DeepSeek / OpenRouter 等通常可以）。
 - **Ollama / LM Studio**：填好本地地址（如 `http://localhost:11434/v1`）即可；使用自定义主机时，自托管网关可能需要在环境变量中允许该主机。
+
+### 使用蚂蚁数科 DTMaaS（Ant Digital）
+
+- 供应商选择 **蚂蚁数科 DTMaaS**；Base URL 为 `https://maas-api.antdigital.com/v1`；可用模型以控制台为准，内置建议为 `qwen3.6-plus` 与 `lingdt-3.0-flash`。
+- 先在 [maas.antdigital.com](https://maas.antdigital.com/) 完成手机验证并创建 API Key；如果接口返回 `Invalid API key: apikey not registered`，说明 Key 未注册/未激活，需要重新生成。
+- **GitHub Pages 不能直接调用该接口**：它当前不返回 CORS 响应头，浏览器会在预检阶段拦截。请用本地 `pnpm start` / Docker 的同源网关，或在设置中填写已部署的网关地址；网关内置白名单已包含 `maas-api.antdigital.com`。
 
 ### 如何确认 AI 真的在工作
 

@@ -87,6 +87,16 @@ export function friendlyAiError(error: unknown, locale: UiLocale): string {
         : 'The model did not return the expected format. Try again, or switch to a model that follows instructions more reliably.';
     }
     if (error.code === 'ABORT') return zh ? '已停止生成。' : 'Generation stopped.';
+    const providerMessage = error.message.toLowerCase();
+    if (
+      providerMessage.includes('invalid api key') ||
+      providerMessage.includes('apikey not registered') ||
+      providerMessage.includes('authentication_error')
+    ) {
+      return zh
+        ? 'API Key 无效或未在平台注册。请到对应供应商控制台确认 Key 已启用、属于当前接口，或重新生成一个 Key。'
+        : 'The API key is invalid or not registered on this platform. Confirm it is active and belongs to this endpoint, or generate a new key in the provider console.';
+    }
     if (error.status === 401 || error.status === 403) {
       return zh
         ? 'API Key 无效、已过期或没有权限。请到「设置 → AI 模型」检查 Key 与模型名。'

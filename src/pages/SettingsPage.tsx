@@ -1105,8 +1105,8 @@ export default function SettingsPage() {
               <h2>{L('先选一个合拍的 AI 教练。', 'Pick a mind to think with.')}</h2>
               <p>
                 {L(
-                  '15 家供应商，自带 Key，随用随换；也可以不配置任何模型，先用离线剧本练习。',
-                  'Fifteen providers, bring your own key, switch whenever you like — or skip models entirely and practise with offline scripts.',
+                  '16 家供应商，自带 Key，随用随换；也可以不配置任何模型，先用离线剧本练习。',
+                  'Sixteen providers, bring your own key, switch whenever you like — or skip models entirely and practise with offline scripts.',
                 )}
               </p>
             </div>
@@ -1717,6 +1717,14 @@ export default function SettingsPage() {
                 'LingoLoom is a local-first static app. Without a gateway, requests go straight from your browser to the chosen provider, and some providers block that with CORS. A self-hosted gateway (Node service) can relay AI chat, TTS and online dictionaries. Same-origin deployments are detected automatically — leave the URL empty.',
               )}
             </p>
+            {provider.id === 'antdigital' ? (
+              <p className="set-gateway__desc" role="note">
+                {L(
+                  '注意：蚂蚁数科 DTMaaS 当前不返回 CORS 头。在 GitHub Pages 上直连会被浏览器拦截；请使用自建网关（本地 pnpm start / Docker），或填写已部署的网关地址。该主机已在网关内置白名单中。',
+                  'Note: Ant Digital DTMaaS does not currently send CORS headers. Direct calls from GitHub Pages will be blocked by the browser. Use a self-hosted gateway (local pnpm start / Docker) or enter a deployed gateway URL. The host is already in the gateway allowlist.',
+                )}
+              </p>
+            ) : null}
 
             <div className="set-gateway__form">
               <div className="set-field">

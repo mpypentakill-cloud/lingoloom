@@ -1018,7 +1018,7 @@ function SessionExperience({ scenario }: { scenario: Scenario }) {
               <div className="session-connect__icon"><Sparkles size={20} /></div>
               <div>
                 <strong>{L('接入一个 AI 模型，就能开始自由对话。', 'Connect an AI model to start talking freely.')}</strong>
-                <p>{L('支持 DeepSeek、OpenAI、Claude、Gemini、通义千问、Kimi、Ollama 等 15 家。你的 Key 只保存在本机。', 'Works with DeepSeek, OpenAI, Claude, Gemini, Qwen, Kimi, Ollama and more — your key stays on this device.')}</p>
+                <p>{L('支持 DeepSeek、OpenAI、Claude、Gemini、通义千问、Kimi、蚂蚁数科 DTMaaS、Ollama 等 16 家。你的 Key 只保存在本机。', 'Works with DeepSeek, OpenAI, Claude, Gemini, Qwen, Kimi, Ant Digital DTMaaS, Ollama and more — your key stays on this device.')}</p>
               </div>
               <Link to="/settings" className="btn btn--primary btn--sm">
                 <Settings size={14} /> {L('去设置 AI', 'Set up AI')}

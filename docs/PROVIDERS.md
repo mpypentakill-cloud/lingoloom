@@ -23,6 +23,7 @@ the gateway or a provider that allows browser requests.
 | `zhipu` | `https://open.bigmodel.cn/api/paas/v4` | `glm-4-flash` | Zhipu GLM. |
 | `minimax` | `https://api.minimaxi.com/v1` | `MiniMax-Text-01` | MiniMax; base URL can differ by region/account — edit if needed. |
 | `siliconflow` | `https://api.siliconflow.cn/v1` | `deepseek-ai/DeepSeek-V3` | One key for many open models. |
+| `antdigital` | `https://maas-api.antdigital.com/v1` | `qwen3.6-plus` | 蚂蚁数科 DTMaaS；OpenAI 兼容，也可用 `lingdt-3.0-flash`。需在 [maas.antdigital.com](https://maas.antdigital.com/) 完成手机验证并创建 Key。**接口不返回 CORS 头，GitHub Pages 上必须走自建网关**；内置网关白名单已包含该主机。 |
 | `openrouter` | `https://openrouter.ai/api/v1` | `openai/gpt-4.1-mini` | Aggregator; sends `X-Title: LingoLoom`. |
 | `groq` | `https://api.groq.com/openai/v1` | `llama-3.3-70b-versatile` | Fast inference. |
 | `xai` | `https://api.x.ai/v1` | `grok-4-fast` | xAI Grok. |
@@ -33,6 +34,23 @@ the gateway or a provider that allows browser requests.
 > Model names change fast. The list in Settings is a set of suggestions; the
 > model field is editable. If a model is retired, type the current model id from
 > your provider's dashboard.
+
+### Ant Digital DTMaaS notes
+
+- Base URL: `https://maas-api.antdigital.com/v1`; protocol: OpenAI Chat
+  Completions (the platform also offers an Anthropic-compatible endpoint, but
+  LingoLoom's built-in preset uses OpenAI compatibility).
+- Suggested models at the time of this release: `qwen3.6-plus`,
+  `lingdt-3.0-flash`. Model names can change; check the MaaS console.
+- The API requires a phone-verified account and a valid API Key created in the
+  console. `401 Invalid API key: apikey not registered` means the key is not
+  active/registered on this deployment; regenerate it in the console.
+- **CORS**: the endpoint did not return `Access-Control-Allow-Origin` on
+  preflight (`OPTIONS /v1/chat/completions` → 401), so a browser on GitHub Pages
+  cannot call it directly. Use a self-hosted gateway (`pnpm start` / Docker) or
+  a custom gateway URL in Settings. `maas-api.antdigital.com` is part of the
+  gateway's built-in provider allowlist (`server/providers.mjs`), so no extra
+  `EXTRA_AI_HOSTS` entry is needed for the built-in provider.
 
 ### How requests are made
 

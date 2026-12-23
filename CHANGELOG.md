@@ -1,5 +1,13 @@
 # Changelog
 
+## Unreleased
+
+- Added **Ant Digital DTMaaS (蚂蚁数科)** as a built-in OpenAI-compatible provider
+  (`antdigital`, `https://maas-api.antdigital.com/v1`, suggested models
+  `qwen3.6-plus` / `lingdt-3.0-flash`), mirrored in the gateway provider list.
+  The endpoint does not send CORS headers; use the self-hosted gateway on
+  GitHub Pages.
+
 ## 0.1.0 — 2026-12-23
 
 First public release of **LingoLoom 语织**.
@@ -40,7 +48,7 @@ First public release of **LingoLoom 语织**.
 - **Optional self-hosted gateway**: OpenAI-compatible + native Anthropic chat
   relay with normalized SSE, Edge TTS/gTTS/eSpeak worker, dictionary proxy,
   static serving, CORS, optional token, SSRF allowlist, Dockerfile + compose.
-- **Docs and QA**: content validator, 19 unit tests, 7 Playwright E2E tests,
+- **Docs and QA**: content validator, 20 unit tests, 7 Playwright E2E tests,
   37 gateway smoke checks, screenshots, deployment/provider/pack docs.
 
 ### Known limitations

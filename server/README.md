@@ -127,7 +127,7 @@ Request / response details are specified in [`docs/GATEWAY_CONTRACT.md`](../docs
 ## Behaviour notes
 
 - **AI chat**: provider defaults mirror `src/data/providers.ts` (`deepseek`, `openai`,
-  `anthropic`, `gemini`, `qwen`, `moonshot`, `zhipu`, `minimax`, `siliconflow`, `openrouter`,
+  `anthropic`, `gemini`, `qwen`, `moonshot`, `zhipu`, `minimax`, `siliconflow`, `antdigital`, `openrouter`,
   `groq`, `xai`, `ollama`, `lmstudio`, `custom`). Only `anthropic` uses the native
   `/v1/messages` protocol; all others are OpenAI-compatible.
   - `system` is prepended as a `system` message for OpenAI-compatible providers and sent

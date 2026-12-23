@@ -3,6 +3,7 @@ import { getLocalLookup, isLookupableToken, normalizeToken, tokenizeLine } from 
 import { buildCoachSystem, buildRoleplaySystem, buildTranslateSystem } from '../../src/lib/prompts';
 import { EMOTION_MAP, EMOTIONS } from '../../src/data/catalog';
 import { getAccent, getLanguage, LANGUAGES } from '../../src/data/languages';
+import { PROVIDERS } from '../../src/data/providers';
 import type { Scenario } from '../../src/types';
 import scenarios from '../../src/data/scenarios.json';
 
@@ -27,6 +28,16 @@ describe('language catalogue', () => {
     expect(EMOTIONS).toHaveLength(10);
     expect(new Set(EMOTIONS.map((emotion) => emotion.id)).size).toBe(10);
     expect(EMOTION_MAP.dramatic.prompt).toContain('Dramatic');
+  });
+
+  it('includes the Ant Digital DTMaaS OpenAI-compatible provider', () => {
+    const ant = PROVIDERS.find((provider) => provider.id === 'antdigital');
+    expect(PROVIDERS).toHaveLength(16);
+    expect(ant?.baseUrl).toBe('https://maas-api.antdigital.com/v1');
+    expect(ant?.kind).toBe('openai');
+    expect(ant?.region).toBe('cn');
+    expect(ant?.models).toEqual(expect.arrayContaining(['qwen3.6-plus', 'lingdt-3.0-flash']));
+    expect(ant?.requiresKey).toBe(true);
   });
 });
 
