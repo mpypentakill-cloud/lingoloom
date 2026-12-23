@@ -1,2 +1,7 @@
+# pnpm 11 settings (pnpm no longer reads the "pnpm" field in package.json).
+# The lockfile is fully pinned, so we do not need a release-age gate here.
+# Without this, a transitive package published <24h ago (e.g. serialize-javascript
+# pulled in by workbox-build) fails frozen-lockfile installs in CI.
+minimumReleaseAge: 0
 allowBuilds:
   esbuild: true
