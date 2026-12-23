@@ -1,0 +1,3 @@
+# LingoLoom
+
+Initializing repository...
