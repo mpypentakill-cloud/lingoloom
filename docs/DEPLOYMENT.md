@@ -16,6 +16,10 @@ The repo includes `.github/workflows/deploy-pages.yml`. On push to `main` it
 installs with pnpm 11, typechecks, builds with `VITE_BASE=/lingoloom/`, and
 publishes `dist/` to GitHub Pages.
 
+The Pages build also sets `VITE_STATIC_MODE=true`: the app skips the same-origin
+`/api/health` probe (there is no gateway on GitHub Pages, so this avoids a
+console 404). A custom gateway URL configured in Settings still works normally.
+
 1. Create a public repo named `lingoloom` (or adjust `VITE_BASE` in the workflow
    to `/<your-repo>/`).
 2. Push this repository to `main`.
