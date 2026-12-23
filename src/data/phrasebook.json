@@ -1,0 +1,436 @@
+[
+  {
+    "id": "en-bill-please",
+    "language": "en",
+    "text": "Could we have the bill, please?",
+    "translations": {
+      "zh": "麻烦结账。",
+      "en": "Could we have the bill, please?"
+    },
+    "context": {
+      "zh": "在餐厅或咖啡馆吃完后，请服务员结账。英式说 bill，美式常说 check。",
+      "en": "Ask for the bill after a meal in a café or restaurant. British English uses 'bill'; Americans usually say 'check'."
+    },
+    "tags": ["food"]
+  },
+  {
+    "id": "en-seat-taken",
+    "language": "en",
+    "text": "Is this seat taken?",
+    "translations": {
+      "zh": "这个位子有人吗？",
+      "en": "Is this seat taken?"
+    },
+    "context": {
+      "zh": "在满座的咖啡馆、火车或候车室，想坐到别人旁边时先问一句。",
+      "en": "Ask before sitting next to someone in a busy café, on a train or in a waiting room."
+    },
+    "tags": ["daily", "travel"]
+  },
+  {
+    "id": "en-didnt-catch",
+    "language": "en",
+    "text": "Sorry, I didn't catch that.",
+    "translations": {
+      "zh": "抱歉，我没听清。",
+      "en": "Sorry, I didn't catch that."
+    },
+    "context": {
+      "zh": "没听清对方的话时，请对方再说一遍；比只说 “What?” 礼貌得多。",
+      "en": "Use it when you didn't hear or understand something — much politer than a bare 'What?'"
+    },
+    "tags": ["daily"]
+  },
+  {
+    "id": "en-how-get-station",
+    "language": "en",
+    "text": "How do I get to the station from here?",
+    "translations": {
+      "zh": "请问从这里怎么去车站？",
+      "en": "How do I get to the station from here?"
+    },
+    "context": {
+      "zh": "在街上问路时用；把 station 换成 museum、market 等地名即可。",
+      "en": "Ask for directions; swap 'station' for 'museum', 'market' or any other place."
+    },
+    "tags": ["travel", "city"]
+  },
+  {
+    "id": "en-take-card",
+    "language": "en",
+    "text": "Do you take card?",
+    "translations": {
+      "zh": "可以刷卡吗？",
+      "en": "Do you take card?"
+    },
+    "context": {
+      "zh": "在小店或市场问能不能刷卡；也可以说 “Can I pay by card?”。",
+      "en": "Ask whether a small shop or market stall accepts cards. 'Can I pay by card?' is a common alternative."
+    },
+    "tags": ["travel", "daily"]
+  },
+  {
+    "id": "en-just-looking",
+    "language": "en",
+    "text": "I'm just looking, thanks.",
+    "translations": {
+      "zh": "我先随便看看，谢谢。",
+      "en": "I'm just looking, thanks."
+    },
+    "context": {
+      "zh": "店员问你想买什么时，礼貌地说“只是看看”。",
+      "en": "A polite reply when a shop assistant asks if they can help."
+    },
+    "tags": ["daily"]
+  },
+  {
+    "id": "en-more-slowly",
+    "language": "en",
+    "text": "Could you say that more slowly?",
+    "translations": {
+      "zh": "您能说慢一点吗？",
+      "en": "Could you say that more slowly?"
+    },
+    "context": {
+      "zh": "对方说得太快时用；也可以说 “Could you slow down a little?”。",
+      "en": "Use it when someone is speaking too fast. 'Could you slow down a little?' is another natural option."
+    },
+    "tags": ["daily"]
+  },
+  {
+    "id": "en-last-ferry",
+    "language": "en",
+    "text": "What time does the last ferry leave?",
+    "translations": {
+      "zh": "末班渡轮几点开？",
+      "en": "What time does the last ferry leave?"
+    },
+    "context": {
+      "zh": "在码头问末班船的时间；把 ferry 换成 bus、train 就能问别的交通工具。",
+      "en": "Ask at a ticket office about the last boat; swap 'ferry' for 'bus' or 'train' to ask about other transport."
+    },
+    "tags": ["travel"]
+  },
+  {
+    "id": "en-same-please",
+    "language": "en",
+    "text": "I'll have the same, please.",
+    "translations": {
+      "zh": "我要一样的，谢谢。",
+      "en": "I'll have the same, please."
+    },
+    "context": {
+      "zh": "点餐时，想跟同桌的人点一样的，可以这样说。",
+      "en": "Order the same dish or drink as someone at your table."
+    },
+    "tags": ["food", "daily"]
+  },
+  {
+    "id": "en-no-worries",
+    "language": "en",
+    "text": "No worries.",
+    "translations": {
+      "zh": "没事儿；不客气。",
+      "en": "No worries."
+    },
+    "context": {
+      "zh": "澳洲、新西兰口语里的万能回应，可以回答谢谢、道歉或请求。",
+      "en": "The all-purpose Australian and New Zealand reply to 'thanks', 'sorry' or a request."
+    },
+    "tags": ["daily", "culture"]
+  },
+  {
+    "id": "en-pharmacy-near",
+    "language": "en",
+    "text": "Is there a pharmacy near here?",
+    "translations": {
+      "zh": "这附近有药店吗？",
+      "en": "Is there a pharmacy near here?"
+    },
+    "context": {
+      "zh": "身体不舒服、需要买药时问路；美式英语里 pharmacy 也常说 drugstore。",
+      "en": "Ask when you need medicine; in the US people also say 'drugstore'."
+    },
+    "tags": ["travel", "health"]
+  },
+  {
+    "id": "en-let-me-get",
+    "language": "en",
+    "text": "Let me get this one.",
+    "translations": {
+      "zh": "这顿我来吧。",
+      "en": "Let me get this one."
+    },
+    "context": {
+      "zh": "想请朋友喝咖啡或吃饭、主动付钱时说的客气话。",
+      "en": "Offer to pay for a friend's coffee or meal."
+    },
+    "tags": ["food", "relationships"]
+  },
+  {
+    "id": "es-cuanto-cuesta",
+    "language": "es",
+    "text": "¿Cuánto cuesta?",
+    "translations": {
+      "zh": "多少钱？",
+      "en": "How much is it?"
+    },
+    "context": {
+      "zh": "在市场或小店问价钱；指着东西说更自然，也可以说 “¿Cuánto cuesta esto?”。",
+      "en": "Ask the price at a market or small shop; point at the item, or say '¿Cuánto cuesta esto?'"
+    },
+    "tags": ["travel", "food", "daily"]
+  },
+  {
+    "id": "es-para-llevar",
+    "language": "es",
+    "text": "¿Me lo pone para llevar, por favor?",
+    "translations": {
+      "zh": "麻烦帮我打包，谢谢。",
+      "en": "Could I have it to take away, please?"
+    },
+    "context": {
+      "zh": "在咖啡馆或小吃店想把食物带走时用；在店里吃则说 “para tomar”。",
+      "en": "Ask for food or drink to take away; to eat in, say 'para tomar'."
+    },
+    "tags": ["food"]
+  },
+  {
+    "id": "es-me-hace-favor",
+    "language": "es",
+    "text": "¿Me hace un favor?",
+    "translations": {
+      "zh": "能帮我个忙吗？",
+      "en": "Could you do me a favour?"
+    },
+    "context": {
+      "zh": "用 usted 客气地请陌生人帮忙；后面可以接 “¿Me ayuda con esta maleta?”。",
+      "en": "A polite (usted) way to ask a stranger for help; follow it with '¿Me ayuda con esta maleta?'"
+    },
+    "tags": ["daily", "travel"]
+  },
+  {
+    "id": "es-estacion-tren",
+    "language": "es",
+    "text": "¿Dónde está la estación de tren?",
+    "translations": {
+      "zh": "火车站在哪里？",
+      "en": "Where is the train station?"
+    },
+    "context": {
+      "zh": "在街上问火车站在哪儿；问路时先加一句 “Perdone” 会更礼貌。",
+      "en": "Ask where the train station is; starting with 'Perdone' makes it more polite."
+    },
+    "tags": ["travel", "city"]
+  },
+  {
+    "id": "es-la-cuenta",
+    "language": "es",
+    "text": "La cuenta, por favor.",
+    "translations": {
+      "zh": "麻烦结账。",
+      "en": "The bill, please."
+    },
+    "context": {
+      "zh": "在酒吧或餐厅吃完后请人结账；想分开付可以说 “Por separado, por favor.”。",
+      "en": "Ask for the bill in a bar or restaurant; to pay separately, say 'Por separado, por favor.'"
+    },
+    "tags": ["food"]
+  },
+  {
+    "id": "es-pagar-tarjeta",
+    "language": "es",
+    "text": "¿Puedo pagar con tarjeta?",
+    "translations": {
+      "zh": "可以刷卡吗？",
+      "en": "Can I pay by card?"
+    },
+    "context": {
+      "zh": "在商店或餐厅问能不能刷卡；不少小店只收现金，可以先问一句。",
+      "en": "Ask whether you can pay by card; many small places are cash only, so it's worth checking."
+    },
+    "tags": ["daily", "travel"]
+  },
+  {
+    "id": "es-no-entiendo",
+    "language": "es",
+    "text": "Lo siento, no entiendo.",
+    "translations": {
+      "zh": "抱歉，我没听懂。",
+      "en": "Sorry, I don't understand."
+    },
+    "context": {
+      "zh": "没听懂对方的话时用；可以接着请对方慢一点说。",
+      "en": "Say it when you don't understand; follow up by asking the person to speak more slowly."
+    },
+    "tags": ["daily"]
+  },
+  {
+    "id": "es-mas-despacio",
+    "language": "es",
+    "text": "¿Me lo puede decir más despacio?",
+    "translations": {
+      "zh": "您能说慢一点吗？",
+      "en": "Could you say that more slowly?"
+    },
+    "context": {
+      "zh": "对方说得太快时，用这句客气地请对方放慢语速。",
+      "en": "A polite way to ask someone to slow down when they speak too fast."
+    },
+    "tags": ["daily"]
+  },
+  {
+    "id": "zh-how-much",
+    "language": "zh",
+    "text": "这个多少钱？",
+    "translations": {
+      "zh": "这个多少钱？",
+      "en": "How much is this?"
+    },
+    "context": {
+      "zh": "在市场或小店指着东西问价；在菜市场也常听到“怎么卖？”。",
+      "en": "Point at something and ask the price at a market or small shop; in a wet market you'll also hear 怎么卖？"
+    },
+    "tags": ["food", "daily", "travel"]
+  },
+  {
+    "id": "zh-scan-code",
+    "language": "zh",
+    "text": "可以扫码吗？",
+    "translations": {
+      "zh": "可以扫码吗？",
+      "en": "Can I pay by QR code?"
+    },
+    "context": {
+      "zh": "问店家能不能用手机扫码付款；中国城市里大多数摊位都支持。",
+      "en": "Ask whether you can pay by phone QR code — most stalls in Chinese cities accept it."
+    },
+    "tags": ["daily", "travel"]
+  },
+  {
+    "id": "zh-pack-up",
+    "language": "zh",
+    "text": "麻烦帮我打包。",
+    "translations": {
+      "zh": "麻烦帮我打包。",
+      "en": "Could you pack this up for me, please?"
+    },
+    "context": {
+      "zh": "在餐厅请服务员把没吃完的菜装盒带走；也可以只说“打包”。",
+      "en": "Ask for leftovers to be boxed up to take home; 打包 alone works too."
+    },
+    "tags": ["food"]
+  },
+  {
+    "id": "zh-metro-directions",
+    "language": "zh",
+    "text": "请问，地铁站怎么走？",
+    "translations": {
+      "zh": "请问，地铁站怎么走？",
+      "en": "Excuse me, how do I get to the metro station?"
+    },
+    "context": {
+      "zh": "在街上客气地问路；以“请问”开头会显得更有礼貌。",
+      "en": "Politely ask the way to the metro; starting with 请问 sounds more courteous."
+    },
+    "tags": ["travel", "city"]
+  },
+  {
+    "id": "zh-slow-down",
+    "language": "zh",
+    "text": "我听不太懂，能说慢一点吗？",
+    "translations": {
+      "zh": "我听不太懂，能说慢一点吗？",
+      "en": "I don't quite understand — could you speak more slowly?"
+    },
+    "context": {
+      "zh": "没完全听懂、请对方放慢语速时说；比只说“听不懂”更客气。",
+      "en": "Say it when you don't quite follow and want the other person to slow down — gentler than a bare 听不懂."
+    },
+    "tags": ["daily"]
+  },
+  {
+    "id": "zh-pharmacy-near",
+    "language": "zh",
+    "text": "这附近有药店吗？",
+    "translations": {
+      "zh": "这附近有药店吗？",
+      "en": "Is there a pharmacy near here?"
+    },
+    "context": {
+      "zh": "需要买药时向路人或店员打听附近的药店。",
+      "en": "Ask a passer-by or shop assistant where the nearest pharmacy is."
+    },
+    "tags": ["travel", "health"]
+  },
+  {
+    "id": "zh-no-need",
+    "language": "zh",
+    "text": "不用了，谢谢。",
+    "translations": {
+      "zh": "不用了，谢谢。",
+      "en": "No need, thanks."
+    },
+    "context": {
+      "zh": "礼貌地谢绝别人的好意，比如有人要帮你拎东西或给你添茶。",
+      "en": "Politely decline an offer — help with your bag, or more tea."
+    },
+    "tags": ["daily"]
+  },
+  {
+    "id": "zh-ill-have-this",
+    "language": "zh",
+    "text": "我要这个，谢谢。",
+    "translations": {
+      "zh": "我要这个，谢谢。",
+      "en": "I'll have this one, thanks."
+    },
+    "context": {
+      "zh": "指着菜单或柜台上的东西点单；也可以说“来一个这个”。",
+      "en": "Order by pointing at the menu or counter; 来一个这个 works too."
+    },
+    "tags": ["food", "daily"]
+  },
+  {
+    "id": "zh-table-for-two",
+    "language": "zh",
+    "text": "请问还有位子吗？我们两个人。",
+    "translations": {
+      "zh": "请问还有位子吗？我们两个人。",
+      "en": "Excuse me, do you have a table for two?"
+    },
+    "context": {
+      "zh": "走进餐厅时问有没有位子，并说明人数。",
+      "en": "Ask for a table when you walk into a restaurant and say how many you are."
+    },
+    "tags": ["food", "travel"]
+  },
+  {
+    "id": "zh-where-toilet",
+    "language": "zh",
+    "text": "请问，洗手间在哪儿？",
+    "translations": {
+      "zh": "请问，洗手间在哪儿？",
+      "en": "Excuse me, where is the restroom?"
+    },
+    "context": {
+      "zh": "在餐厅、商场或车站问洗手间的位置；口语里也常说“厕所”。",
+      "en": "Ask where the restroom is in a restaurant, mall or station; in speech people also say 厕所."
+    },
+    "tags": ["travel", "daily"]
+  },
+  {
+    "id": "zh-big-help",
+    "language": "zh",
+    "text": "谢谢你，帮大忙了。",
+    "translations": {
+      "zh": "谢谢你，帮大忙了。",
+      "en": "Thank you — that's a big help."
+    },
+    "context": {
+      "zh": "别人帮了你一个大忙之后，真诚地道谢。",
+      "en": "Thank someone warmly after they've helped you out of a tricky spot."
+    },
+    "tags": ["daily", "relationships"]
+  }
+]

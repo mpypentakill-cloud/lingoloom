@@ -1,0 +1,137 @@
+{
+  "en-US": {
+    "speechLang": "en-US",
+    "voiceA": "en-US-AvaMultilingualNeural",
+    "voiceB": "en-US-AndrewMultilingualNeural"
+  },
+  "en-GB": {
+    "speechLang": "en-GB",
+    "voiceA": "en-GB-HollieNeural",
+    "voiceB": "en-GB-OliverNeural"
+  },
+  "en-AU": {
+    "speechLang": "en-AU",
+    "voiceA": "en-AU-NatashaNeural",
+    "voiceB": "en-AU-WilliamMultilingualNeural"
+  },
+  "en-IE": {
+    "speechLang": "en-IE",
+    "voiceA": "en-IE-EmilyNeural",
+    "voiceB": "en-IE-ConnorNeural"
+  },
+  "en-IN": {
+    "speechLang": "en-IN",
+    "voiceA": "en-IN-NeerjaNeural",
+    "voiceB": "en-IN-PrabhatNeural"
+  },
+  "en-CA": {
+    "speechLang": "en-CA",
+    "voiceA": "en-CA-ClaraNeural",
+    "voiceB": "en-CA-LiamNeural"
+  },
+  "en-ZA": {
+    "speechLang": "en-ZA",
+    "voiceA": "en-ZA-LeahNeural",
+    "voiceB": "en-ZA-LukeNeural"
+  },
+  "en-NG": {
+    "speechLang": "en-NG",
+    "voiceA": "en-NG-EzinneNeural",
+    "voiceB": "en-NG-AbeoNeural"
+  },
+  "es-ES": {
+    "speechLang": "es-ES",
+    "voiceA": "es-ES-ElviraNeural",
+    "voiceB": "es-ES-AlvaroNeural"
+  },
+  "es-MX": {
+    "speechLang": "es-MX",
+    "voiceA": "es-MX-DaliaNeural",
+    "voiceB": "es-MX-JorgeNeural"
+  },
+  "es-AR": {
+    "speechLang": "es-AR",
+    "voiceA": "es-AR-ElenaNeural",
+    "voiceB": "es-AR-TomasNeural"
+  },
+  "es-CO": {
+    "speechLang": "es-CO",
+    "voiceA": "es-CO-SalomeNeural",
+    "voiceB": "es-CO-GonzaloNeural"
+  },
+  "zh-CN": {
+    "speechLang": "zh-CN",
+    "voiceA": "zh-CN-XiaoxiaoNeural",
+    "voiceB": "zh-CN-YunxiNeural"
+  },
+  "zh-CN-northeast": {
+    "speechLang": "zh-CN",
+    "voiceA": "zh-CN-liaoning-XiaobeiNeural",
+    "voiceB": "zh-CN-YunxiNeural"
+  },
+  "zh-TW": {
+    "speechLang": "zh-TW",
+    "voiceA": "zh-TW-HsiaoChenNeural",
+    "voiceB": "zh-TW-YunJheNeural"
+  },
+  "ja-JP": {
+    "speechLang": "ja-JP",
+    "voiceA": "ja-JP-NanamiNeural",
+    "voiceB": "ja-JP-KeitaNeural"
+  },
+  "ja-JP-kansai": {
+    "speechLang": "ja-JP",
+    "voiceA": "ja-JP-NanamiNeural",
+    "voiceB": "ja-JP-KeitaNeural"
+  },
+  "fr-FR": {
+    "speechLang": "fr-FR",
+    "voiceA": "fr-FR-YvetteNeural",
+    "voiceB": "fr-FR-YvesNeural"
+  },
+  "fr-CA": {
+    "speechLang": "fr-CA",
+    "voiceA": "fr-CA-SylvieNeural",
+    "voiceB": "fr-CA-AntoineNeural"
+  },
+  "de-DE": {
+    "speechLang": "de-DE",
+    "voiceA": "de-DE-TanjaNeural",
+    "voiceB": "de-DE-ChristophNeural"
+  },
+  "de-AT": {
+    "speechLang": "de-AT",
+    "voiceA": "de-AT-IngridNeural",
+    "voiceB": "de-AT-JonasNeural"
+  },
+  "ko-KR": {
+    "speechLang": "ko-KR",
+    "voiceA": "ko-KR-SunHiNeural",
+    "voiceB": "ko-KR-InJoonNeural"
+  },
+  "ko-KR-busan": {
+    "speechLang": "ko-KR",
+    "voiceA": "ko-KR-SunHiNeural",
+    "voiceB": "ko-KR-InJoonNeural"
+  },
+  "it-IT": {
+    "speechLang": "it-IT",
+    "voiceA": "it-IT-IsabellaNeural",
+    "voiceB": "it-IT-DiegoNeural"
+  },
+  "it-IT-toscana": {
+    "speechLang": "it-IT",
+    "voiceA": "it-IT-IsabellaNeural",
+    "voiceB": "it-IT-DiegoNeural"
+  },
+  "pt-BR": {
+    "speechLang": "pt-BR",
+    "voiceA": "pt-BR-FranciscaNeural",
+    "voiceB": "pt-BR-AntonioNeural"
+  },
+  "pt-PT": {
+    "speechLang": "pt-PT",
+    "voiceA": "pt-PT-RaquelNeural",
+    "voiceB": "pt-PT-DuarteNeural"
+  }
+}

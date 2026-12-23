@@ -1,0 +1,37 @@
+# Dependencies and build output are produced inside the image.
+node_modules
+dist
+.vite
+
+# Version control / editors / local OS noise.
+.git
+.gitignore
+.github
+.vscode
+.idea
+.DS_Store
+Thumbs.db
+
+# Local environment files and logs (never bake secrets into the image).
+.env
+.env.*
+*.log
+.node-path.txt
+
+# Tests, reports and caches.
+test-results
+playwright-report
+.playwright
+coverage
+server/smoke-test.mjs
+_offline-harness*
+scripts/qa_*
+__pycache__
+*.pyc
+.venv
+scripts/.audio-cache
+
+# Documentation / operator notes are not needed inside the image.
+docs
+README.md
+server/README.md

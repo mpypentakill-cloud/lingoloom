@@ -1,0 +1,32 @@
+services:
+  lingoloom:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    image: lingoloom:latest
+    ports:
+      - "8787:8787"
+    environment:
+      PORT: "8787"
+      HOST: "0.0.0.0"
+      # Optional shared secret. When set, /api/ai/* and /api/tts require the
+      # X-Gateway-Token header. Leave empty (default) to keep the gateway open.
+      GATEWAY_TOKEN: ${GATEWAY_TOKEN:-}
+      # Optional: "1" allows arbitrary OpenAI-compatible base URLs (widens the
+      # SSRF surface; only for trusted users / private deployments).
+      ALLOW_CUSTOM_AI_HOSTS: ${ALLOW_CUSTOM_AI_HOSTS:-}
+      # Optional: comma-separated extra allowed AI hosts, e.g. "host.docker.internal".
+      EXTRA_AI_HOSTS: ${EXTRA_AI_HOSTS:-}
+    restart: unless-stopped
+    healthcheck:
+      test:
+        [
+          "CMD",
+          "node",
+          "-e",
+          "fetch('http://127.0.0.1:8787/api/health').then(r => process.exit(r.ok ? 0 : 1)).catch(() => process.exit(1))",
+        ]
+      interval: 30s
+      timeout: 5s
+      retries: 3
+      start_period: 15s

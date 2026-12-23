@@ -1,0 +1,38 @@
+[
+  {
+    "id": "en-starter",
+    "language": "en",
+    "name": { "zh": "英语 · 从开口到自如", "en": "English · From Hello to Flow" },
+    "description": {
+      "zh": "12 篇原创分级内容，覆盖短视频、播客、故事、日常对话、新闻与影视片段；含逐句离线音频、语境词表与 6 个 AI 角色扮演剧本。",
+      "en": "12 original graded pieces across short video, podcast, story, dialogue, news and film — with offline audio, contextual glossaries and 6 AI roleplay scripts."
+    },
+    "author": "LingoLoom",
+    "license": "CC BY 4.0",
+    "packVersion": "1.0.0"
+  },
+  {
+    "id": "es-starter",
+    "language": "es",
+    "name": { "zh": "西班牙语 · 街角与餐桌", "en": "Spanish · Street Corners & Tables" },
+    "description": {
+      "zh": "3 篇原创西语分级内容与 2 个角色扮演：逛市场、吃 tapas，把课本里的句子说成生活。含离线音频与语境词表。",
+      "en": "3 original Spanish lessons and 2 roleplays — browse a market, order tapas, and turn textbook lines into everyday speech. Offline audio included."
+    },
+    "author": "LingoLoom",
+    "license": "CC BY 4.0",
+    "packVersion": "1.0.0"
+  },
+  {
+    "id": "zh-starter",
+    "language": "zh",
+    "name": { "zh": "中文 · 一杯茶的时间", "en": "Chinese · Time for Tea" },
+    "description": {
+      "zh": "3 篇原创中文分级内容与 2 个角色扮演：茶馆闲聊、打车问路。含拼音提示、英中双语字幕、离线音频与词表。",
+      "en": "3 original Chinese lessons and 2 roleplays — tea-house chat, taxi rides and directions, with bilingual subtitles, offline audio and glossaries."
+    },
+    "author": "LingoLoom",
+    "license": "CC BY 4.0",
+    "packVersion": "1.0.0"
+  }
+]

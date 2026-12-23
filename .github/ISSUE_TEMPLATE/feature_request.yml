@@ -1,0 +1,26 @@
+name: Feature request
+description: An idea for a better way to learn.
+labels: [enhancement]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: What are you trying to do?
+    validations:
+      required: true
+  - type: textarea
+    id: solution
+    attributes:
+      label: What would help?
+  - type: dropdown
+    id: area
+    attributes:
+      label: Area
+      options:
+        - AI roleplay / coach
+        - Content library / player
+        - Review / error notebook
+        - Offline packs
+        - Translation desk
+        - Providers / voice / dictionary
+        - Docs / deployment

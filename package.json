@@ -1,0 +1,52 @@
+{
+  "name": "lingoloom",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "description": "LingoLoom 语织 — a local-first, BYOK AI language studio for curious mouths.",
+  "license": "MIT",
+  "scripts": {
+    "dev": "vite",
+    "gateway": "node server/index.mjs",
+    "dev:full": "concurrently -k -n gateway,web -c green,cyan \"pnpm gateway\" \"pnpm dev\"",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "start": "node server/index.mjs",
+    "typecheck": "tsc --noEmit --pretty false",
+    "test": "vitest run",
+    "test:e2e": "playwright test",
+    "audio": "python scripts/generate_audio.py",
+    "packs": "node scripts/build_packs.mjs",
+    "build:packs": "node scripts/build_packs.mjs",
+    "build:audio": "python scripts/generate_audio.py",
+    "build:icons": "python scripts/make_icons.py",
+    "build:voices": "node scripts/export_voices.mjs"
+  },
+  "dependencies": {
+    "@fontsource-variable/fraunces": "^5.2.8",
+    "@fontsource-variable/manrope": "^5.2.8",
+    "express": "^5.1.0",
+    "fflate": "^0.8.2",
+    "idb": "^8.0.3",
+    "lucide-react": "^0.468.0",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "react-router-dom": "^7.1.1",
+    "zustand": "^5.0.2"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.66.1",
+    "@types/node": "^22.10.2",
+    "@types/react": "^19.0.2",
+    "@types/react-dom": "^19.0.2",
+    "@vitejs/plugin-react": "^4.3.4",
+    "concurrently": "^9.1.0",
+    "typescript": "^5.7.2",
+    "vite": "^6.0.5",
+    "vite-plugin-pwa": "^0.21.1",
+    "vitest": "^2.1.8"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

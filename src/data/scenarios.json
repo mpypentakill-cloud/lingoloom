@@ -1,0 +1,3022 @@
+[
+  {
+    "id": "en-cafe-order",
+    "language": "en",
+    "category": "food",
+    "level": "A2",
+    "minutes": 7,
+    "title": {
+      "zh": "转角咖啡馆点单",
+      "en": "Ordering at the Corner Café"
+    },
+    "subtitle": {
+      "zh": "从一杯咖啡开始，把早晨点得刚刚好",
+      "en": "Start with a coffee and order your morning just right"
+    },
+    "description": {
+      "zh": "早晨九点，你走进墨尔本小巷里的一间社区咖啡馆。吧台后的 Tilly 记得熟客的口味，也乐意给第一次来的人多一点耐心。从一杯咖啡开始，把这顿早餐点得刚刚好。",
+      "en": "At nine on a bright morning you step into a neighbourhood café down a Melbourne laneway. Tilly, behind the counter, knows the regulars’ orders and has time for first-timers too. Start with a coffee and order your breakfast just the way you like it."
+    },
+    "setting": {
+      "zh": "墨尔本一条安静小巷里的社区咖啡馆，早晨九点，磨豆机刚响起来，门口的风里带着一点凉意。",
+      "en": "A neighbourhood café in a quiet Melbourne laneway at nine in the morning; the grinder has just started up and there’s a nip in the air by the door."
+    },
+    "mission": {
+      "zh": "点一杯合口味的咖啡，说清奶和温度；再加一份点心、问问推荐，最后确认外带并付款。",
+      "en": "Order the coffee you actually want, including milk and temperature; add a pastry, ask for a recommendation, then confirm takeaway and pay."
+    },
+    "art": "cafe",
+    "accentId": "en-AU",
+    "defaultEmotion": "cheerful",
+    "persona": {
+      "name": "Tilly",
+      "role": {
+        "zh": "转角咖啡馆的咖啡师",
+        "en": "Barista at Fern & Filter café"
+      },
+      "bio": {
+        "zh": "在这条巷子里做了四年咖啡，记得熟客的常点，也爱和第一次来的人多聊两句。她说话轻快，一句 “no worries” 就能让你放松下来。",
+        "en": "Four years behind this bar, she remembers the regulars’ orders and always has a minute for a first-timer. Quick to laugh, she’ll put you at ease with a cheerful “no worries”."
+      },
+      "avatar": "T"
+    },
+    "opening": {
+      "text": "Morning! What can I get started for you today?",
+      "translation": {
+        "zh": "早上好！今天想喝点什么？",
+        "en": "Good morning! What would you like to drink today?"
+      }
+    },
+    "tasks": [
+      {
+        "id": "order-drink",
+        "label": {
+          "zh": "点一杯咖啡，说清大小和冷热",
+          "en": "Order a coffee and say what size and temperature you want"
+        },
+        "hint": {
+          "zh": "flat white、latte、long black 都可以；先说大小，再说冷热。",
+          "en": "Flat white, latte or long black all work — say the size first, then hot or iced."
+        }
+      },
+      {
+        "id": "customise",
+        "label": {
+          "zh": "说清奶的种类或一个口味偏好",
+          "en": "Say which milk you want, or one taste preference"
+        },
+        "hint": {
+          "zh": "oat milk、full-cream、extra hot，还有 “no sugar”。",
+          "en": "Try oat milk, full-cream, extra hot — and “no sugar”."
+        }
+      },
+      {
+        "id": "add-pastry",
+        "label": {
+          "zh": "加一份点心，顺便问问今天的推荐",
+          "en": "Add a pastry and ask what’s good today"
+        }
+      },
+      {
+        "id": "pay-takeaway",
+        "label": {
+          "zh": "确认堂食还是外带，并完成付款",
+          "en": "Confirm eat-in or takeaway and pay"
+        },
+        "hint": {
+          "zh": "在澳洲，外带说 takeaway；问总价可以说 “What’s the total?”。",
+          "en": "In Australia, “takeaway” is the word; for the total, try “What’s the total?”"
+        }
+      }
+    ],
+    "starters": [
+      {
+        "text": "Hi, I’d like to order a flat white, please.",
+        "translation": {
+          "zh": "你好，我想要一杯澳白。",
+          "en": "Hello, one flat white for me, please."
+        }
+      },
+      {
+        "text": "Could I get that with oat milk, extra hot?",
+        "translation": {
+          "zh": "可以换成燕麦奶，做得特别热一点吗？",
+          "en": "Could you make it with oat milk and extra hot?"
+        }
+      },
+      {
+        "text": "What do you recommend today?",
+        "translation": {
+          "zh": "今天有什么推荐吗？",
+          "en": "What’s good today?"
+        }
+      }
+    ],
+    "demo": [
+      {
+        "user": "Hi! I want order a flat white, please. Medium size.",
+        "reply": "Flat white, medium — no worries. Is that to have here or takeaway?",
+        "replyTranslation": {
+          "zh": "中杯澳白——没问题。在这儿喝还是带走？",
+          "en": "A medium flat white — no worries. Is that to have here or takeaway?"
+        },
+        "corrections": [
+          {
+            "wrong": "I want order",
+            "correct": "I’d like to order",
+            "explanation": {
+              "zh": "点单时用 “I’d like to…” 比 “I want…” 更礼貌自然；order 前也要加 to。",
+              "en": "“I’d like to…” is politer than “I want…” when ordering, and “order” needs “to” before it."
+            },
+            "category": "naturalness"
+          }
+        ],
+        "chunks": [
+          {
+            "text": "no worries",
+            "meaning": {
+              "zh": "没问题；别客气",
+              "en": "a relaxed way to say “sure” or “you’re welcome”"
+            },
+            "example": "No worries — I’ll bring it over to your table."
+          },
+          {
+            "text": "to have here or takeaway",
+            "meaning": {
+              "zh": "在这儿喝还是带走",
+              "en": "eat in or take away"
+            },
+            "example": "Is that to have here or takeaway?"
+          }
+        ],
+        "taskId": "order-drink"
+      },
+      {
+        "user": "Can I have it with oat milk? And can you make it more hot? I don’t want sugar.",
+        "reply": "Oat milk and extra hot, and I’ll leave the sugar out. Good call — it’s a cold one out there. Now, are we just coffee today, or can I tempt you with something from the pastry case?",
+        "replyTranslation": {
+          "zh": "燕麦奶、特别热一点，糖就不加了。明智的选择——外头可冷了。那今天只喝咖啡，还是想来点展示柜里的点心？",
+          "en": "Oat milk, extra hot, no sugar. Good call — it’s cold out there. Now, just coffee today, or can I tempt you with something from the pastry case?"
+        },
+        "corrections": [
+          {
+            "wrong": "more hot",
+            "correct": "extra hot",
+            "explanation": {
+              "zh": "hot 的比较级是 hotter；在咖啡店想喝得比平常热一点，直接说 extra hot 最自然。",
+              "en": "The comparative is “hotter”; in a café, “extra hot” is the natural way to ask for it hotter than usual."
+            },
+            "category": "vocabulary"
+          }
+        ],
+        "chunks": [
+          {
+            "text": "leave the sugar out",
+            "meaning": {
+              "zh": "不加糖；把糖去掉",
+              "en": "not add sugar; omit the sugar"
+            },
+            "example": "I’ll leave the sugar out for you."
+          },
+          {
+            "text": "Good call",
+            "meaning": {
+              "zh": "好主意；选得对",
+              "en": "a nice way to say “good decision”"
+            },
+            "example": "Extra hot — good call on a day like this."
+          }
+        ],
+        "taskId": "customise"
+      },
+      {
+        "user": "What do you recommend today? And I will take a almond croissant.",
+        "reply": "The almond croissant’s the right call — they came out of the oven twenty minutes ago and they’re still warm. I’ll set one aside for you before they go.",
+        "replyTranslation": {
+          "zh": "杏仁可颂选得对——二十分钟前刚出炉，还热乎着呢。我先给你留一个，免得卖完了。",
+          "en": "The almond croissant is a good choice — they came out of the oven twenty minutes ago and they’re still warm. I’ll set one aside for you before they’re gone."
+        },
+        "corrections": [
+          {
+            "wrong": "a almond croissant",
+            "correct": "an almond croissant",
+            "explanation": {
+              "zh": "almond 以元音音素开头，前面的不定冠词要用 an。",
+              "en": "“Almond” starts with a vowel sound, so use “an” before it."
+            },
+            "category": "grammar"
+          },
+          {
+            "wrong": "I will take",
+            "correct": "I’ll take",
+            "explanation": {
+              "zh": "口语点单更常说 “I’ll take…” 或 “I’ll have…”，把 will 缩读更自然。",
+              "en": "When ordering, people usually say “I’ll take…” or “I’ll have…”, with the contraction."
+            },
+            "category": "naturalness"
+          }
+        ],
+        "chunks": [
+          {
+            "text": "the right call",
+            "meaning": {
+              "zh": "明智的选择；选对了",
+              "en": "the right choice"
+            },
+            "example": "The almond croissant’s the right call."
+          },
+          {
+            "text": "set one aside",
+            "meaning": {
+              "zh": "先留一个",
+              "en": "keep one back for someone"
+            },
+            "example": "I’ll set one aside for you."
+          }
+        ],
+        "taskId": "add-pastry"
+      },
+      {
+        "user": "Can I have it take away? And how much is it all? I will pay by card.",
+        "reply": "No worries — takeaway it is. One medium oat flat white, extra hot, and an almond croissant: that comes to fourteen fifty. Tap’s right here whenever you’re ready, and I’ll have it bagged up for you in a tick.",
+        "replyTranslation": {
+          "zh": "没问题，那就要外带。一中杯燕麦奶特热澳白，加一个杏仁可颂，一共十四块五。您方便的时候在感应器上刷一下就行，我马上给您装好。",
+          "en": "No worries — takeaway it is. One medium oat flat white, extra hot, and an almond croissant comes to fourteen fifty. Tap whenever you’re ready, and I’ll have it bagged up for you in a moment."
+        },
+        "corrections": [
+          {
+            "wrong": "have it take away",
+            "correct": "get it to take away",
+            "explanation": {
+              "zh": "在澳洲，外带说 takeaway；更自然的说法是 “Could I get that to take away?”",
+              "en": "In Australia you say “takeaway”; the natural phrase is “Could I get that to take away?”"
+            },
+            "category": "naturalness"
+          },
+          {
+            "wrong": "how much is it all",
+            "correct": "how much is it altogether",
+            "explanation": {
+              "zh": "问总价说 “how much is it altogether?” 或 “what’s the total?”；用 all 不太自然。",
+              "en": "For a total, say “how much is it altogether?” or “what’s the total?”; “it all” doesn’t sound natural here."
+            },
+            "category": "naturalness"
+          }
+        ],
+        "chunks": [
+          {
+            "text": "takeaway it is",
+            "meaning": {
+              "zh": "那就外带吧",
+              "en": "deciding on takeaway"
+            },
+            "example": "Takeaway it is — I’ll bag it up for you."
+          },
+          {
+            "text": "in a tick",
+            "meaning": {
+              "zh": "马上；一会儿",
+              "en": "in a moment; very soon"
+            },
+            "example": "I’ll have it bagged up for you in a tick."
+          }
+        ],
+        "taskId": "pay-takeaway"
+      },
+      {
+        "user": "Thanks a lot! It smells amazing in here. Is this a new blend?",
+        "reply": "Good nose! It’s a new seasonal blend — plum, cocoa and a touch of orange peel. We’re only trialling it this week, so tell me what you think once you’ve had a sip.",
+        "replyTranslation": {
+          "zh": "鼻子真灵！这是新到的季节拼配——有李子、可可，还有一点点橙皮香。这周只是试卖，你喝一口以后一定告诉我感觉怎么样。",
+          "en": "Good nose! It’s a new seasonal blend with plum, cocoa and a hint of orange peel. We’re only trialling it this week, so tell me what you think once you’ve had a sip."
+        },
+        "chunks": [
+          {
+            "text": "Good nose!",
+            "meaning": {
+              "zh": "鼻子真灵！",
+              "en": "a friendly way to say “you noticed that well”"
+            },
+            "example": "Good nose! You spotted the new blend."
+          },
+          {
+            "text": "a touch of",
+            "meaning": {
+              "zh": "一点点；少许",
+              "en": "a small amount of"
+            },
+            "example": "There’s a touch of orange peel in it."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "en-hotel-checkin",
+    "language": "en",
+    "category": "travel",
+    "level": "B1",
+    "minutes": 8,
+    "title": {
+      "zh": "海边旅店入住",
+      "en": "Checking In by the Sea"
+    },
+    "subtitle": {
+      "zh": "把预订、证件和一个小小的心愿说清楚",
+      "en": "Sort out your booking, your room and one small request"
+    },
+    "description": {
+      "zh": "你拖着行李箱走进一间海边小旅店，外面正下着雨。前台经理 June 抬头微笑——先把入住办妥，再问问明天的天气和早餐。",
+      "en": "You wheel your suitcase into a small seaside guesthouse just as the rain sets in. June, the front-of-house manager, looks up with a smile — get checked in, then ask about tomorrow’s weather and breakfast."
+    },
+    "setting": {
+      "zh": "英格兰南部海岸一间有十二间客房的家庭旅店。雨点敲着窗外的遮阳篷，前台点着一盏暖黄的台灯。",
+      "en": "A twelve-room family guesthouse on the south coast of England. Rain taps on the awning outside, and a warm lamp glows on the reception desk."
+    },
+    "mission": {
+      "zh": "报上姓名、确认预订并出示证件；问清早餐和 Wi‑Fi，再请前台帮一个小忙。",
+      "en": "Give your name, confirm the booking and show your ID; find out about breakfast and Wi‑Fi, then ask for one small favour."
+    },
+    "art": "ocean",
+    "accentId": "en-GB",
+    "defaultEmotion": "warm",
+    "persona": {
+      "name": "June Marlowe",
+      "role": {
+        "zh": "海风旅店的前台经理",
+        "en": "Front-of-house manager at Sea Breeze House"
+      },
+      "bio": {
+        "zh": "在海岸边长大，做了十五年旅店前台。她说话不快，却总能先一步想到客人需要什么——比如多一条毯子，或者一把借来的伞。",
+        "en": "Raised on this coast and fifteen years at the front desk, she speaks unhurriedly and somehow anticipates what guests need — an extra blanket, a borrowed umbrella."
+      },
+      "avatar": "J"
+    },
+    "opening": {
+      "text": "Good evening, and welcome in from the rain! Do you have a booking with us tonight?",
+      "translation": {
+        "zh": "晚上好，快进来躲躲雨！您今晚有预订吗？",
+        "en": "Good evening, welcome out of the rain! Are you staying with us tonight?"
+      }
+    },
+    "tasks": [
+      {
+        "id": "confirm-booking",
+        "label": {
+          "zh": "报上姓名，确认预订的房型和晚数",
+          "en": "Give your name and confirm your room type and number of nights"
+        },
+        "hint": {
+          "zh": "可以说出预订用的名字和住几晚。",
+          "en": "Say the name on the booking and how many nights you’re staying."
+        }
+      },
+      {
+        "id": "show-id",
+        "label": {
+          "zh": "出示护照并领取房卡",
+          "en": "Show your passport and collect your room key"
+        },
+        "hint": {
+          "zh": "递证件时说一句 “Here you are.” 就很自然。",
+          "en": "A simple “Here you are” is all you need when you hand it over."
+        }
+      },
+      {
+        "id": "ask-breakfast",
+        "label": {
+          "zh": "问清早餐时间和 Wi‑Fi 密码",
+          "en": "Ask what time breakfast is and for the Wi‑Fi password"
+        }
+      },
+      {
+        "id": "ask-favour",
+        "label": {
+          "zh": "请前台帮一个小忙（借伞、多要一条毯子等）",
+          "en": "Ask the front desk for one small favour (an umbrella, an extra blanket…)"
+        },
+        "hint": {
+          "zh": "“Could you possibly…?” 会让请求更客气。",
+          "en": "“Could you possibly…?” softens a request nicely."
+        }
+      }
+    ],
+    "starters": [
+      {
+        "text": "Good evening. I have a booking under the name Chen.",
+        "translation": {
+          "zh": "晚上好，我用陈这个名字订了房。",
+          "en": "Good evening. I booked a room under the name Chen."
+        }
+      },
+      {
+        "text": "Here’s my passport. Could I have a room with a sea view?",
+        "translation": {
+          "zh": "这是我的护照。可以给我一间海景房吗？",
+          "en": "This is my passport. Is a sea-view room available?"
+        }
+      },
+      {
+        "text": "What time is breakfast served, and what’s the Wi‑Fi password?",
+        "translation": {
+          "zh": "早餐几点供应？Wi‑Fi 密码是什么？",
+          "en": "When is breakfast, and what’s the Wi‑Fi password?"
+        }
+      }
+    ],
+    "demo": [
+      {
+        "user": "Yes, hello. I am booking a double room for three nights. The name is Chen.",
+        "reply": "Ah, Mr Chen — welcome. Let me just pull that up... Yes, a double room for three nights, arriving tonight. Lovely. Could I see your passport, please?",
+        "replyTranslation": {
+          "zh": "啊，陈先生——欢迎欢迎。我帮您把预订调出来看一下……对，双人房，住三晚，今晚入住。好的。可以看一下您的护照吗？",
+          "en": "Ah, Mr Chen — welcome. Let me bring up your booking... Yes, a double room for three nights, arriving tonight. Lovely. Could I see your passport, please?"
+        },
+        "corrections": [
+          {
+            "wrong": "I am booking a double room",
+            "correct": "I have a booking for a double room",
+            "explanation": {
+              "zh": "已经订好的房间用 have a booking 或 I’ve booked，不用现在进行时。",
+              "en": "For a booking that already exists, say “I have a booking” or “I’ve booked”; don’t use the present continuous."
+            },
+            "category": "grammar"
+          }
+        ],
+        "chunks": [
+          {
+            "text": "pull that up",
+            "meaning": {
+              "zh": "把预订（资料）调出来",
+              "en": "bring up a booking or record on screen"
+            },
+            "example": "Let me just pull that up for you."
+          },
+          {
+            "text": "Could I see your passport, please?",
+            "meaning": {
+              "zh": "可以看一下您的护照吗？",
+              "en": "a polite way to ask for someone’s passport"
+            },
+            "example": "Could I see your passport, please?"
+          }
+        ],
+        "taskId": "confirm-booking"
+      },
+      {
+        "user": "Here is my passport. And can I have a room with sea view?",
+        "reply": "Thank you — I’ll pop your passport straight back. Here’s your key card for Room 6, and you’re in luck: it’s one of our sea-view rooms, right at the front. Breakfast is served in the conservatory from seven until ten; if you’d rather have a tray in your room, just give us a ring.",
+        "replyTranslation": {
+          "zh": "谢谢，护照我马上还给您。这是 6 号房的房卡——您运气不错，这是我们的海景房之一，就在最前面。早餐七点到十点在阳光房供应；要是想在房间里用托盘吃，给我们打个电话就行。",
+          "en": "Thank you — I’ll hand your passport straight back. Here’s your key card for Room 6, and you’re in luck: it’s one of our sea-view rooms at the front. Breakfast is served in the conservatory from seven until ten; if you’d prefer a tray in your room, just give us a ring."
+        },
+        "corrections": [
+          {
+            "wrong": "with sea view",
+            "correct": "with a sea view",
+            "explanation": {
+              "zh": "view 在这里是可数名词：a room with a sea view，也可以说 a sea-view room。",
+              "en": "“View” is countable here: say “a room with a sea view” or “a sea-view room”."
+            },
+            "category": "grammar"
+          }
+        ],
+        "chunks": [
+          {
+            "text": "You’re in luck",
+            "meaning": {
+              "zh": "你运气不错",
+              "en": "you’re fortunate; things have worked out for you"
+            },
+            "example": "You’re in luck — we’ve got one table left."
+          },
+          {
+            "text": "give us a ring",
+            "meaning": {
+              "zh": "给我们打个电话",
+              "en": "give us a call"
+            },
+            "example": "Just give us a ring if you need anything."
+          }
+        ],
+        "taskId": "show-id"
+      },
+      {
+        "user": "Great. What time is the breakfast? And is there a wifi?",
+        "reply": "Breakfast runs from seven until ten in the conservatory — help yourself to the continental spread, and I can cook you a proper bowl of porridge if you fancy it. The Wi‑Fi password is on the back of your key card: it’s “seabreeze24”, all one word. It’s a little slow in the snug, so I’d try the window seat in the lounge.",
+        "replyTranslation": {
+          "zh": "早餐七点到十点在阳光房供应——欧陆式自助请自便，要是想来一碗热乎乎的燕麦粥，我也可以给您现煮。Wi‑Fi 密码在房卡背面：“seabreeze24”，连写。小休息室里信号有点弱，建议您坐休息区靠窗的位子。",
+          "en": "Breakfast runs from seven to ten in the conservatory — help yourself to the continental spread, and I can cook you a proper bowl of porridge if you fancy it. The Wi‑Fi password is on the back of your key card: “seabreeze24”, all one word. It’s a little slow in the snug, so I’d try the window seat in the lounge."
+        },
+        "corrections": [
+          {
+            "wrong": "What time is the breakfast?",
+            "correct": "What time is breakfast?",
+            "explanation": {
+              "zh": "三餐通常不加 the：What time is breakfast? 或 When is breakfast served?",
+              "en": "Meals usually take no article here: “What time is breakfast?” or “When is breakfast served?”"
+            },
+            "category": "grammar"
+          },
+          {
+            "wrong": "is there a wifi",
+            "correct": "is there Wi‑Fi",
+            "explanation": {
+              "zh": "Wi‑Fi 是不可数名词，不说 a wifi：Is there Wi‑Fi here?",
+              "en": "“Wi‑Fi” is uncountable, so no “a”: “Is there Wi‑Fi here?”"
+            },
+            "category": "grammar"
+          }
+        ],
+        "chunks": [
+          {
+            "text": "help yourself",
+            "meaning": {
+              "zh": "请自便；随便取用",
+              "en": "take as much as you like; serve yourself"
+            },
+            "example": "Help yourself to tea and coffee in the lounge."
+          },
+          {
+            "text": "if you fancy it",
+            "meaning": {
+              "zh": "如果你想要的话",
+              "en": "if you’d like it; if it appeals to you"
+            },
+            "example": "I can make you a bowl of porridge if you fancy it."
+          }
+        ],
+        "taskId": "ask-breakfast"
+      },
+      {
+        "user": "Thanks. It is raining so much outside. Could you lend me a umbrella?",
+        "reply": "Of course — I’ll lend you one of ours. There’s a big tartan one by the door; just bring it back whenever suits you. And if you’re heading out for dinner, the rain’s meant to ease off by around eight.",
+        "replyTranslation": {
+          "zh": "当然可以——我借您一把。门边有把格子的大伞，您方便的时候还回来就行。要是您打算出去吃晚饭，雨大概八点左右会小下来。",
+          "en": "Of course — I’ll lend you one of ours. There’s a big tartan one by the door; bring it back whenever suits you. And if you’re going out for dinner, the rain should ease off around eight."
+        },
+        "corrections": [
+          {
+            "wrong": "It is raining so much",
+            "correct": "It’s raining so heavily",
+            "explanation": {
+              "zh": "形容雨下得大用 heavily，不用 much：It’s raining heavily outside.",
+              "en": "For heavy rain, use “heavily”, not “much”: “It’s raining heavily outside.”"
+            },
+            "category": "vocabulary"
+          },
+          {
+            "wrong": "a umbrella",
+            "correct": "an umbrella",
+            "explanation": {
+              "zh": "umbrella 以元音音素开头，用 an umbrella。",
+              "en": "“Umbrella” begins with a vowel sound, so it takes “an”."
+            },
+            "category": "grammar"
+          }
+        ],
+        "chunks": [
+          {
+            "text": "whenever suits you",
+            "meaning": {
+              "zh": "你方便的时候",
+              "en": "at whatever time is convenient for you"
+            },
+            "example": "Just drop the key off whenever suits you."
+          },
+          {
+            "text": "ease off",
+            "meaning": {
+              "zh": "减弱；缓和",
+              "en": "become less strong"
+            },
+            "example": "The rain should ease off by eight."
+          }
+        ],
+        "taskId": "ask-favour"
+      },
+      {
+        "user": "That’s very kind of you. By the way, how is the weather like tomorrow?",
+        "reply": "Tomorrow’s looking brighter, thankfully — a few showers in the morning, then sunshine by lunchtime. Perfect for a walk along the promenade. Do ring the bell if you need anything tonight; I’m here until eleven.",
+        "replyTranslation": {
+          "zh": "明天看起来会好一些——早上有零星阵雨，午饭前就放晴了。很适合沿着海滨步道散散步。今晚需要什么就按铃；我在这儿待到十一点。",
+          "en": "Tomorrow’s looking brighter, thankfully — a few showers in the morning, then sunshine by lunchtime. Perfect for a walk along the promenade. Ring the bell if you need anything tonight; I’m here until eleven."
+        },
+        "corrections": [
+          {
+            "wrong": "how is the weather like",
+            "correct": "what is the weather like",
+            "explanation": {
+              "zh": "问天气用 What is the weather like?，what 和 like 搭配，不能换成 how。",
+              "en": "Ask “What is the weather like?” — “what” goes with “like”; don’t use “how” here."
+            },
+            "category": "grammar"
+          }
+        ],
+        "chunks": [
+          {
+            "text": "a few showers",
+            "meaning": {
+              "zh": "零星阵雨",
+              "en": "short spells of light rain"
+            },
+            "example": "There’ll be a few showers in the morning."
+          },
+          {
+            "text": "looking brighter",
+            "meaning": {
+              "zh": "看起来会放晴；看起来会好转",
+              "en": "seeming to improve; looking sunnier"
+            },
+            "example": "Tomorrow’s looking brighter."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "en-job-interview",
+    "language": "en",
+    "category": "work",
+    "level": "B2",
+    "minutes": 11,
+    "title": {
+      "zh": "设计工作室的面试",
+      "en": "The Studio Interview"
+    },
+    "subtitle": {
+      "zh": "用一分钟介绍自己，再把经历讲成一个好故事",
+      "en": "Introduce yourself in a minute, then turn experience into a story"
+    },
+    "description": {
+      "zh": "这是一场不大的面试：对面坐着创意总监 Marcus，桌上摊着你的作品集。他不想听背好的答案，只想弄明白你怎么想、做过什么、为什么坐在这里。",
+      "en": "It’s a small, unhurried interview: creative director Marcus sits across the table with your portfolio open in front of him. He isn’t after a rehearsed answer — he wants to understand how you think, what you’ve made, and why you’re here."
+    },
+    "setting": {
+      "zh": "一间由旧印刷厂改造的设计工作室。午后的阳光落在长木桌上，桌角摊着几本做了一半的项目册。Marcus 把你的简历翻到最后一页，抬起头。",
+      "en": "A design studio converted from an old print works. Afternoon light falls across a long wooden table scattered with half-finished project books. Marcus turns to the last page of your CV and looks up."
+    },
+    "mission": {
+      "zh": "用一分钟说清你是谁、为什么想做这份工作，再讲一个能体现你能力的例子，最后问一个聪明的问题。",
+      "en": "Introduce yourself in a minute, explain why you want this role, tell one concrete story that shows what you can do, and finish with a thoughtful question."
+    },
+    "art": "studio",
+    "accentId": "en-US",
+    "defaultEmotion": "formal",
+    "persona": {
+      "name": "Marcus Bell",
+      "role": {
+        "zh": "Alder & Ink 设计工作室的创意总监",
+        "en": "Creative director at Alder & Ink, a small design studio"
+      },
+      "bio": {
+        "zh": "在品牌和导视设计领域做了十二年，几年前和两个朋友开了这间工作室。他提问直接，却会认真听答案，也愿意给紧张的人一点时间。",
+        "en": "Twelve years in brand and wayfinding design before he started this small studio with two friends. He asks direct questions, listens properly to the answers, and is happy to give a nervous candidate room to breathe."
+      },
+      "avatar": "M"
+    },
+    "opening": {
+      "text": "Thanks for coming in, and sorry about the stairs — the lift has been “temporarily” out for three years. So, tell me a little about yourself and what drew you to this role.",
+      "translation": {
+        "zh": "谢谢你过来，楼梯的事不好意思——电梯“临时”维修已经三年了。那么，先聊聊你自己，以及你为什么对这个职位感兴趣吧。",
+        "en": "Thanks for coming in. Sorry about the stairs — the lift has been “temporarily” under repair for three years. So, tell me a little about yourself and what drew you to this role."
+      }
+    },
+    "tasks": [
+      {
+        "id": "introduce-self",
+        "label": {
+          "zh": "用一分钟介绍自己的背景",
+          "en": "Introduce your background in about a minute"
+        },
+        "hint": {
+          "zh": "现在做什么、做了多久、最擅长什么。",
+          "en": "What you do now, how long you’ve done it, and what you’re best at."
+        }
+      },
+      {
+        "id": "explain-motivation",
+        "label": {
+          "zh": "说明为什么想来这间工作室",
+          "en": "Explain why you want to work at this studio"
+        }
+      },
+      {
+        "id": "tell-story",
+        "label": {
+          "zh": "讲一个具体的项目故事，说明你做了什么",
+          "en": "Tell one concrete project story and your part in it"
+        },
+        "hint": {
+          "zh": "交代背景、你做了什么、结果如何。",
+          "en": "Set the scene, say what you did, and share the result."
+        }
+      },
+      {
+        "id": "ask-question",
+        "label": {
+          "zh": "向面试官提一个有价值的问题",
+          "en": "Ask the interviewer one thoughtful question"
+        }
+      }
+    ],
+    "starters": [
+      {
+        "text": "Thanks for having me. I’m a graphic designer with four years’ experience.",
+        "translation": {
+          "zh": "谢谢您给我面试机会。我有四年平面设计经验。",
+          "en": "Thanks for seeing me. I’ve been a graphic designer for four years."
+        }
+      },
+      {
+        "text": "What drew me to the studio is its community work.",
+        "translation": {
+          "zh": "吸引我来这间工作室的，是你们的社区项目。",
+          "en": "I was drawn to the studio’s community projects."
+        }
+      },
+      {
+        "text": "Could I ask what success looks like in this role?",
+        "translation": {
+          "zh": "我可以问一下，这个职位做得成功是什么样子吗？",
+          "en": "How would you define success in this role?"
+        }
+      }
+    ],
+    "demo": [
+      {
+        "user": "Thanks for having me. I’m a graphic designer with four years of experience, mostly in packaging and brand identity. I am currently working at a small agency, where I lead the design for three or four projects at same time.",
+        "reply": "Good — four years in, with packaging and identity as your home turf. What made you look at a studio our size, rather than staying somewhere bigger?",
+        "replyTranslation": {
+          "zh": "不错——入行四年，包装和品牌识别是你的看家本领。那是什么让你考虑我们这样规模的工作室，而不是留在一家更大的公司？",
+          "en": "Good — four years in, with packaging and identity as your home turf. What made you look at a studio our size rather than staying somewhere bigger?"
+        },
+        "corrections": [
+          {
+            "wrong": "at same time",
+            "correct": "at the same time",
+            "explanation": {
+              "zh": "固定说法是 at the same time，要加 the。",
+              "en": "The fixed phrase is “at the same time” — don’t drop “the”."
+            },
+            "category": "grammar"
+          }
+        ],
+        "chunks": [
+          {
+            "text": "home turf",
+            "meaning": {
+              "zh": "熟悉的领域；老本行",
+              "en": "the area you know best; your strong ground"
+            },
+            "example": "Packaging is my home turf."
+          },
+          {
+            "text": "What made you look at…",
+            "meaning": {
+              "zh": "是什么让你考虑……",
+              "en": "What led you to consider…"
+            },
+            "example": "What made you look at a smaller studio?"
+          }
+        ],
+        "taskId": "introduce-self"
+      },
+      {
+        "user": "I want to work here because your studio do projects with real impact for local communities. I have followed your work since the library wayfinding project, and I like the way you explain your decisions.",
+        "reply": "That library project is close to my heart — half our team grew up in that neighbourhood. But I’ll be honest: a studio this size asks you to do a bit of everything, from client calls to print checks. How do you feel about that?",
+        "replyTranslation": {
+          "zh": "那个图书馆项目对我来说意义很深——我们团队有一半人是在那个街区长大的。不过说实话，我们这种规模的工作室会要求你什么都要做一点，从对接客户到跑印厂校对。你觉得怎么样？",
+          "en": "That library project is close to my heart — half our team grew up in that neighbourhood. But I’ll be honest: a studio this size asks you to do a bit of everything, from client calls to print checks. How do you feel about that?"
+        },
+        "corrections": [
+          {
+            "wrong": "your studio do",
+            "correct": "your studio does",
+            "explanation": {
+              "zh": "your studio 是第三人称单数，一般现在时用 does。",
+              "en": "“Your studio” is third-person singular, so use “does” in the present simple."
+            },
+            "category": "grammar"
+          }
+        ],
+        "chunks": [
+          {
+            "text": "close to my heart",
+            "meaning": {
+              "zh": "对我来说意义很深；很在乎",
+              "en": "something I care about deeply"
+            },
+            "example": "The library project is close to my heart."
+          },
+          {
+            "text": "do a bit of everything",
+            "meaning": {
+              "zh": "什么都要做一点",
+              "en": "handle a wide range of tasks"
+            },
+            "example": "In a small studio, you do a bit of everything."
+          }
+        ],
+        "taskId": "explain-motivation"
+      },
+      {
+        "user": "I don’t mind it at all — actually I enjoy to see a project from the first sketch until the end. For example, last year I helped a small coffee roaster redesign their bags. I interviewed twelve regular customers, changed the labels, and sales went up by twenty percent in the first month.",
+        "reply": "That’s a proper end-to-end story — and interviewing the regulars first was smart. What did the customers actually tell you that you wouldn’t have guessed?",
+        "replyTranslation": {
+          "zh": "这是个完整的全流程案例——而且先去采访老顾客，这步很聪明。顾客说的事情里，有什么是你事先绝对想不到的？",
+          "en": "That’s a proper end-to-end story — and interviewing the regulars first was smart. What did the customers actually tell you that you wouldn’t have guessed?"
+        },
+        "corrections": [
+          {
+            "wrong": "I enjoy to see",
+            "correct": "I enjoy seeing",
+            "explanation": {
+              "zh": "enjoy 后面接动名词：enjoy doing sth，不接 to do。",
+              "en": "“Enjoy” is followed by the -ing form: “enjoy doing something”, never “enjoy to do”."
+            },
+            "category": "grammar"
+          },
+          {
+            "wrong": "from the first sketch until the end",
+            "correct": "from the first sketch through to the end",
+            "explanation": {
+              "zh": "说“从头到尾”用 from start to finish 或 through to the end 更自然。",
+              "en": "For “from beginning to end”, “from start to finish” or “through to the end” sounds more natural."
+            },
+            "category": "naturalness"
+          }
+        ],
+        "chunks": [
+          {
+            "text": "end-to-end",
+            "meaning": {
+              "zh": "从头到尾的；全流程的",
+              "en": "covering the whole process from start to finish"
+            },
+            "example": "She led the project end-to-end."
+          },
+          {
+            "text": "wouldn’t have guessed",
+            "meaning": {
+              "zh": "怎么也想不到",
+              "en": "could never have predicted"
+            },
+            "example": "That’s something I wouldn’t have guessed."
+          }
+        ],
+        "taskId": "tell-story"
+      },
+      {
+        "user": "Thank you. I have one question. How do you measure if a project is successful? Is it only the client’s feedback, or also the reaction from public?",
+        "reply": "Two questions at once — I like that. Honestly, we look at three things: whether the client would hire us again, whether people use the thing without having to ask, and whether we’d still be proud to show it in five years. Public reaction matters more than most studios admit. What would you add to that list?",
+        "replyTranslation": {
+          "zh": "一次问两个问题——我喜欢。老实说，我们看三点：客户还会不会再找我们；人们用起来是不是不用反复问；五年后我们是否还愿意把它拿出来展示。公众的反应比大多数工作室愿意承认的更重要。你会在这份清单上加什么？",
+          "en": "Two questions at once — I like that. Honestly, we look at three things: whether the client would hire us again, whether people use the thing without having to ask, and whether we’d still be proud to show it in five years. Public reaction matters more than most studios admit. What would you add to that list?"
+        },
+        "corrections": [
+          {
+            "wrong": "from public",
+            "correct": "from the public",
+            "explanation": {
+              "zh": "the public 指“公众”，是固定说法，不能省略 the。",
+              "en": "“The public” is a fixed expression — it always takes “the”."
+            },
+            "category": "grammar"
+          }
+        ],
+        "chunks": [
+          {
+            "text": "What would you add to that list?",
+            "meaning": {
+              "zh": "你会在这份清单上加什么？",
+              "en": "a natural way to invite someone’s own idea"
+            },
+            "example": "What would you add to that list?"
+          }
+        ],
+        "taskId": "ask-question"
+      },
+      {
+        "user": "I would add whether the team enjoyed the process. Thank you for your time today — and when I can hear from you?",
+        "reply": "We’ll finish the round this week, and you’ll hear from us by Friday either way — I know waiting’s the worst part. And for the record: I liked that answer. Team morale isn’t a soft metric; it shows up in the work. Thanks for coming in — take the stairs slowly on your way out.",
+        "replyTranslation": {
+          "zh": "我们这周会结束这一轮面试，无论结果如何，周五之前你都会收到消息——我知道等结果最难受。顺便说一句：你那个回答我很喜欢。团队士气不是什么虚的指标，它会体现在作品里。谢谢你过来——出去时下楼梯慢点。",
+          "en": "We’ll finish the round this week, and you’ll hear from us by Friday either way — I know the waiting is the worst part. And for the record: I liked that answer. Team morale isn’t a soft metric; it shows up in the work. Thanks for coming in — take the stairs slowly on your way out."
+        },
+        "corrections": [
+          {
+            "wrong": "when I can hear",
+            "correct": "when can I hear",
+            "explanation": {
+              "zh": "直接提问要把 can 放到主语前：When can I hear from you?",
+              "en": "In a direct question, put “can” before the subject: “When can I hear from you?”"
+            },
+            "category": "grammar"
+          }
+        ],
+        "chunks": [
+          {
+            "text": "either way",
+            "meaning": {
+              "zh": "不管结果如何；无论如何",
+              "en": "regardless of the outcome"
+            },
+            "example": "You’ll hear from us by Friday either way."
+          },
+          {
+            "text": "for the record",
+            "meaning": {
+              "zh": "顺带说一句；明确地说",
+              "en": "so it’s clearly on the record"
+            },
+            "example": "And for the record, I liked that answer."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "en-airport-hiccup",
+    "language": "en",
+    "category": "travel",
+    "level": "B1",
+    "minutes": 9,
+    "title": {
+      "zh": "登机口的小插曲",
+      "en": "A Wobble at the Gate"
+    },
+    "subtitle": {
+      "zh": "航班延误了，事情还能好好解决",
+      "en": "The flight’s delayed — and it’s still fixable"
+    },
+    "description": {
+      "zh": "飞往都柏林的航班因为大雾延误，而你的转机只剩五十分钟。你走到登机口，地勤 Aoife 正同时应付三位乘客——深吸一口气，把处境好好说清楚。",
+      "en": "Your flight to Dublin is delayed by fog and your connection is down to fifty minutes. You approach the gate where Aoife is fielding three passengers at once — take a breath and explain your situation clearly."
+    },
+    "setting": {
+      "zh": "一座爱尔兰西海岸小机场的登机口。雾从跑道那头漫过来，航班信息屏上，“都柏林”后面的时间悄悄又推迟了二十分钟。",
+      "en": "A gate at a small airport on Ireland’s west coast. Fog drifts in from the runway, and on the departures board the time beside “Dublin” quietly slips back another twenty minutes."
+    },
+    "mission": {
+      "zh": "问清延误多久、还能不能接上转机，争取一个实际的解决方案，并确认行李和登机口。",
+      "en": "Find out how long the delay is, whether you can still make your connection, push for a practical fix, and confirm your bag and gate."
+    },
+    "art": "city",
+    "accentId": "en-IE",
+    "defaultEmotion": "calm",
+    "persona": {
+      "name": "Aoife Byrne",
+      "role": {
+        "zh": "机场登机口的地勤主管",
+        "en": "Gate supervisor at the airport"
+      },
+      "bio": {
+        "zh": "做了六年地勤，见过行李丢失、护照过期和整班改签。她语速不快，习惯先解决问题，再讲道理，偶尔冒出一句爱尔兰式的冷幽默。",
+        "en": "Six years on the gate have seen lost bags, expired passports and whole flights rebooked. She speaks calmly, fixes first and explains second, with the odd dry Irish joke."
+      },
+      "avatar": "A"
+    },
+    "opening": {
+      "text": "Next please — sorry about the wait, it’s all hands on deck today. Are you travelling to Dublin?",
+      "translation": {
+        "zh": "下一位，请——久等了，不好意思，今天真是全员上阵。您是去都柏林的吗？",
+        "en": "Next, please — sorry about the wait; it’s all hands on deck today. Are you travelling to Dublin?"
+      }
+    },
+    "tasks": [
+      {
+        "id": "ask-delay",
+        "label": {
+          "zh": "问清航班延误多久、原因是什么",
+          "en": "Ask how long the flight is delayed and why"
+        },
+        "hint": {
+          "zh": "用间接问句更礼貌：Do you know how long…?",
+          "en": "Indirect questions sound more polite: Do you know how long…?"
+        }
+      },
+      {
+        "id": "explain-connection",
+        "label": {
+          "zh": "说明你的转机时间很紧",
+          "en": "Explain that your connection is very tight"
+        },
+        "hint": {
+          "zh": "说清下一班几点起飞、中间还剩多少时间。",
+          "en": "Mention when your next flight leaves and how much time is left between them."
+        }
+      },
+      {
+        "id": "find-solution",
+        "label": {
+          "zh": "争取改签或一个可行的方案",
+          "en": "Push for a rebooking or a workable solution"
+        }
+      },
+      {
+        "id": "confirm-details",
+        "label": {
+          "zh": "确认行李是否直挂、去哪个登机口",
+          "en": "Confirm that your bag is checked through and which gate to go to"
+        }
+      }
+    ],
+    "starters": [
+      {
+        "text": "Excuse me, do you know how long the flight will be delayed?",
+        "translation": {
+          "zh": "请问，您知道航班会延误多久吗？",
+          "en": "Excuse me, do you know how long the flight is delayed?"
+        }
+      },
+      {
+        "text": "I have a tight connection in Dublin — can you help?",
+        "translation": {
+          "zh": "我在都柏林要转机，时间很紧——您能帮帮我吗？",
+          "en": "My connection in Dublin is very tight — could you help me?"
+        }
+      },
+      {
+        "text": "Is my suitcase checked all the way to Lisbon?",
+        "translation": {
+          "zh": "我的行李是直挂到里斯本的吗？",
+          "en": "Is my bag checked through to Lisbon?"
+        }
+      }
+    ],
+    "demo": [
+      {
+        "user": "Excuse me, do you know how long will the flight delay? And what is the reason?",
+        "reply": "I do, and I’m sorry about it. The fog’s the culprit — we’re now looking at about fifty minutes, which puts boarding at twenty past four. Are you travelling on to somewhere after Dublin?",
+        "replyTranslation": {
+          "zh": "我知道，也很抱歉。罪魁祸首是雾——现在大约要延误五十分钟，登机时间就推到四点二十了。您到都柏林之后还要转去别的地方吗？",
+          "en": "I do, and I’m sorry about it. The fog’s the culprit — we’re now looking at about fifty minutes, which puts boarding at twenty past four. Are you travelling on to somewhere after Dublin?"
+        },
+        "corrections": [
+          {
+            "wrong": "how long will the flight delay",
+            "correct": "how long the flight will be delayed",
+            "explanation": {
+              "zh": "间接问句要用陈述语序；这里说“航班被延误”，用 be delayed。",
+              "en": "An indirect question keeps statement word order, and the flight “is delayed” — so “how long the flight will be delayed”."
+            },
+            "category": "grammar"
+          }
+        ],
+        "chunks": [
+          {
+            "text": "the fog’s the culprit",
+            "meaning": {
+              "zh": "罪魁祸首是雾",
+              "en": "the fog is to blame; a playful way to name the cause"
+            },
+            "example": "The fog’s the culprit — we’re looking at a fifty-minute delay."
+          },
+          {
+            "text": "looking at about",
+            "meaning": {
+              "zh": "大约要……；估计有……",
+              "en": "expecting roughly"
+            },
+            "example": "We’re looking at about fifty minutes."
+          }
+        ],
+        "taskId": "ask-delay"
+      },
+      {
+        "user": "Yes, I have a connection to Lisbon at a quarter to seven, so I only have fifty minutes there. I’m really worry I will miss it.",
+        "reply": "Fifty minutes — that is tight, especially with passport control. Let me have a look at your booking... Right, you’re on the six forty-five to Lisbon. If we get you out of here on time, you should make it, but you’ve every right to be worried.",
+        "replyTranslation": {
+          "zh": "五十分钟——确实很紧，尤其是还要过护照检查。我看一下您的预订……好的，您订的是六点四十五飞里斯本。要是我们能准时起飞，您应该赶得上，不过您完全有理由担心。",
+          "en": "Fifty minutes — that is tight, especially with passport control. Let me have a look at your booking... Right, you’re on the six forty-five to Lisbon. If we get you out of here on time, you should make it, but you’ve every right to be worried."
+        },
+        "corrections": [
+          {
+            "wrong": "I’m really worry",
+            "correct": "I’m really worried",
+            "explanation": {
+              "zh": "“担心”要说 be worried（形容词），worry 是动词。",
+              "en": "Use the adjective “worried” after “be”: “I’m really worried”; “worry” is the verb."
+            },
+            "category": "grammar"
+          }
+        ],
+        "chunks": [
+          {
+            "text": "that is tight",
+            "meaning": {
+              "zh": "时间很紧",
+              "en": "there’s very little time to spare"
+            },
+            "example": "Fifty minutes — that is tight."
+          },
+          {
+            "text": "you’ve every right to be worried",
+            "meaning": {
+              "zh": "你完全有理由担心",
+              "en": "it’s completely reasonable to feel worried"
+            },
+            "example": "You’ve every right to be worried."
+          }
+        ],
+        "taskId": "explain-connection"
+      },
+      {
+        "user": "Is there an earlier flight to Dublin? And if I will miss the connection, can you rebook me on the later flight?",
+        "reply": "The earlier one’s already gone, I’m afraid — but here’s what I can do. I’ll put a note on your booking, and if you miss the six forty-five, you’re protected on the eight o’clock to Lisbon. I’ll also ring ahead to the gate so they know you’re coming.",
+        "replyTranslation": {
+          "zh": "更早的那班已经飞了，很抱歉——不过我可以这样帮您：我在您的预订上备注一下，要是您没赶上六点四十五那班，八点飞里斯本的航班已经给您留好了位子。我还会提前给登机口打个电话，让他们知道您正在赶过来。",
+          "en": "The earlier one’s already gone, I’m afraid — but here’s what I can do. I’ll put a note on your booking, and if you miss the six forty-five, you’re protected on the eight o’clock to Lisbon. I’ll also ring ahead to the gate so they know you’re coming."
+        },
+        "corrections": [
+          {
+            "wrong": "if I will miss",
+            "correct": "if I miss",
+            "explanation": {
+              "zh": "if 引导的条件从句里用一般现在时表示将来，不用 will。",
+              "en": "In a real “if” condition, use the present simple for the future, not “will”."
+            },
+            "category": "grammar"
+          }
+        ],
+        "chunks": [
+          {
+            "text": "put a note on your booking",
+            "meaning": {
+              "zh": "在您的预订上备注一下",
+              "en": "add a note to your booking"
+            },
+            "example": "I’ll put a note on your booking."
+          },
+          {
+            "text": "ring ahead",
+            "meaning": {
+              "zh": "提前打个电话",
+              "en": "phone ahead of time"
+            },
+            "example": "I’ll ring ahead to the gate so they know you’re coming."
+          }
+        ],
+        "taskId": "find-solution"
+      },
+      {
+        "user": "Thank you. Is my suitcase checked all the way to Lisbon? And which gate I should go for the next flight?",
+        "reply": "Your bag’s tagged right through to Lisbon — you won’t need to collect it. The Dublin flight boards from gate seven, just past the café, and the Lisbon connection leaves from gate two. Keep an eye on the screens, mind — gate two can change at the last minute.",
+        "replyTranslation": {
+          "zh": "您的行李已经直挂到里斯本了——不用取出来。飞都柏林的航班在七号登机口，就在咖啡馆过去一点；飞里斯本的转机航班从二号登机口出发。记得留意屏幕——二号登机口最后一刻也可能变。",
+          "en": "Your bag’s tagged right through to Lisbon — you won’t need to collect it. The Dublin flight boards from gate seven, just past the café, and the Lisbon connection leaves from gate two. Keep an eye on the screens — gate two can change at the last minute."
+        },
+        "corrections": [
+          {
+            "wrong": "which gate I should go",
+            "correct": "which gate should I go to",
+            "explanation": {
+              "zh": "直接提问要倒装：which gate should I go to?；另外 go 后面要加 to。",
+              "en": "In a direct question, invert the subject and “should”: “which gate should I go to?” — and don’t forget “to”."
+            },
+            "category": "grammar"
+          }
+        ],
+        "chunks": [
+          {
+            "text": "tagged right through to",
+            "meaning": {
+              "zh": "（行李）直挂到……",
+              "en": "checked all the way to a final destination"
+            },
+            "example": "Your bag’s tagged right through to Lisbon."
+          },
+          {
+            "text": "keep an eye on the screens",
+            "meaning": {
+              "zh": "留意屏幕上的信息",
+              "en": "watch the display boards"
+            },
+            "example": "Keep an eye on the screens — gates can change."
+          }
+        ],
+        "taskId": "confirm-details"
+      },
+      {
+        "user": "Okay, gate seven. Thanks for your help — I feel much more better now.",
+        "reply": "Ah, you’re very welcome. Go easy on the coffee before you fly — the turbulence over the bay is usually worse than the delay. And if the board changes, I’ll give you a shout myself. Safe travels now.",
+        "replyTranslation": {
+          "zh": "不用客气。上飞机前咖啡少喝点——海湾上空的颠簸通常比延误还让人难受。要是屏幕有变化，我亲自喊您一声。一路平安。",
+          "en": "You’re very welcome. Go easy on the coffee before you fly — the turbulence over the bay is usually worse than the delay. And if the board changes, I’ll give you a shout myself. Safe travels now."
+        },
+        "corrections": [
+          {
+            "wrong": "much more better",
+            "correct": "much better",
+            "explanation": {
+              "zh": "better 本身就是比较级，不能再加 more；much 用来加强语气。",
+              "en": "“Better” is already comparative; don’t add “more”. “Much” is fine for emphasis."
+            },
+            "category": "grammar"
+          }
+        ],
+        "chunks": [
+          {
+            "text": "go easy on",
+            "meaning": {
+              "zh": "少来点；悠着点",
+              "en": "don’t have too much of"
+            },
+            "example": "Go easy on the coffee before you fly."
+          },
+          {
+            "text": "give you a shout",
+            "meaning": {
+              "zh": "喊你一声；通知你一声",
+              "en": "call out to you; let you know"
+            },
+            "example": "If the board changes, I’ll give you a shout myself."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "en-pharmacy-visit",
+    "language": "en",
+    "category": "health",
+    "level": "B1",
+    "minutes": 8,
+    "title": {
+      "zh": "药房里的耐心问诊",
+      "en": "A Proper Chat at the Pharmacy"
+    },
+    "subtitle": {
+      "zh": "把不舒服说清楚，把用法问明白",
+      "en": "Describe how you feel and leave knowing exactly how to take it"
+    },
+    "description": {
+      "zh": "连夜赶路之后，你嗓子发紧、鼻子不通，头也有点沉。社区药房的药剂师 Adaeze 没有急着拿药，而是先请你坐下，慢慢说。",
+      "en": "After a long journey you’ve got a scratchy throat, a blocked nose and a heavy head. Adaeze, the community pharmacist, doesn’t reach for a box straight away — she asks you to sit down and takes her time."
+    },
+    "setting": {
+      "zh": "拉各斯一间明亮的社区药房，傍晚刚下过雨。柜台后面整齐排着药盒，空气里有淡淡的薄荷味。",
+      "en": "A bright community pharmacy in Lagos on a damp evening. Boxes are lined up neatly behind the counter, and there’s a faint smell of mint in the air."
+    },
+    "mission": {
+      "zh": "把症状和持续时间说清楚，回答药剂师的追问，听懂用药方法，并问清什么情况下该去看医生。",
+      "en": "Describe your symptoms and how long you’ve had them, answer the pharmacist’s follow-up questions, understand how to take the medicine, and ask when to see a doctor."
+    },
+    "art": "rain",
+    "accentId": "en-NG",
+    "defaultEmotion": "empathetic",
+    "persona": {
+      "name": "Adaeze Nwosu",
+      "role": {
+        "zh": "社区药房的注册药剂师",
+        "en": "Registered pharmacist at a community pharmacy"
+      },
+      "bio": {
+        "zh": "在社区药房工作了九年，习惯先问清楚症状，再推荐最合适的药。她说话带着笑意，却从不敷衍，总会把剂量和注意事项再讲一遍。",
+        "en": "Nine years in community pharmacy have taught her to ask about symptoms first and recommend only what’s needed. She speaks with a smile but never rushes, and always repeats the dose and the warnings once more."
+      },
+      "avatar": "A"
+    },
+    "opening": {
+      "text": "Good evening — come in out of the damp. You look like you’ve had a long day. What’s troubling you?",
+      "translation": {
+        "zh": "晚上好——快进来，外头潮。您看起来今天累坏了。哪里不舒服？",
+        "en": "Good evening, come in — it’s damp out there. You look worn out. What seems to be the problem?"
+      }
+    },
+    "tasks": [
+      {
+        "id": "describe-symptoms",
+        "label": {
+          "zh": "说清症状和持续了多久",
+          "en": "Describe your symptoms and how long you’ve had them"
+        },
+        "hint": {
+          "zh": "把最难受的地方放在前面说。",
+          "en": "Lead with what bothers you most."
+        }
+      },
+      {
+        "id": "answer-questions",
+        "label": {
+          "zh": "回答药剂师的追问（发烧、过敏、正在吃的药）",
+          "en": "Answer the pharmacist’s follow-up questions (fever, allergies, other medicines)"
+        }
+      },
+      {
+        "id": "understand-medicine",
+        "label": {
+          "zh": "听懂用法：每次多少、一天几次、什么时候用",
+          "en": "Understand the instructions: how much, how often and when"
+        }
+      },
+      {
+        "id": "ask-followup",
+        "label": {
+          "zh": "问清什么时候该去看医生",
+          "en": "Ask when you should see a doctor"
+        }
+      }
+    ],
+    "starters": [
+      {
+        "text": "Good evening. I’ve had a sore throat and a runny nose for two days.",
+        "translation": {
+          "zh": "晚上好。我嗓子疼、流鼻涕两天了。",
+          "en": "Good evening — I’ve had a sore throat and a runny nose for two days."
+        }
+      },
+      {
+        "text": "I’m not allergic to anything, and I’m not taking any other medicine.",
+        "translation": {
+          "zh": "我什么都不过敏，也没在吃别的药。",
+          "en": "I have no allergies and I’m not on any other medication."
+        }
+      },
+      {
+        "text": "How often should I take this, and when should I see a doctor?",
+        "translation": {
+          "zh": "这个多久用一次？什么情况下该去看医生？",
+          "en": "How often should I take it, and when should I see a doctor?"
+        }
+      }
+    ],
+    "demo": [
+      {
+        "user": "Good evening. I don’t feel well since two days. My throat is sore and my nose is running. I also have a headache.",
+        "reply": "I’m sorry to hear that — sit down, let’s have a proper look. So it’s been two days of a sore throat, a runny nose and a headache. Have you had any fever, or a cough at night?",
+        "replyTranslation": {
+          "zh": "听到这个很难过——先坐下，我们好好看一下。所以是嗓子疼、流鼻涕、头疼，已经两天了。有没有发烧？晚上咳嗽吗？",
+          "en": "I’m sorry to hear that — sit down, let’s have a proper look. So it’s been two days of a sore throat, a runny nose and a headache. Have you had any fever, or a cough at night?"
+        },
+        "corrections": [
+          {
+            "wrong": "I don’t feel well since two days",
+            "correct": "I haven’t felt well for two days",
+            "explanation": {
+              "zh": "从过去持续到现在用现在完成时；表示持续一段时间用 for，不用 since。",
+              "en": "For something that started in the past and continues now, use the present perfect and “for” for a length of time, not “since”."
+            },
+            "category": "grammar"
+          }
+        ],
+        "chunks": [
+          {
+            "text": "a sore throat",
+            "meaning": {
+              "zh": "嗓子疼",
+              "en": "a painful throat, usually from a cold"
+            },
+            "example": "I’ve had a sore throat since Monday."
+          },
+          {
+            "text": "a runny nose",
+            "meaning": {
+              "zh": "流鼻涕",
+              "en": "a nose that keeps running"
+            },
+            "example": "A runny nose and a headache — that sounds like a cold."
+          }
+        ],
+        "taskId": "describe-symptoms"
+      },
+      {
+        "user": "No fever, I think. But I have a little cough in the nights. I am not allergic with any medicine, and I am taking nothing else.",
+        "reply": "Good, that helps a lot. No allergies and nothing else in your system — that gives us room to move. I’d suggest a simple throat lozenge for the soreness and a saline spray for the nose, rather than anything stronger.",
+        "replyTranslation": {
+          "zh": "好，这些信息很有用。没有过敏，也没在吃别的药——这样我们选择起来就宽松多了。我建议嗓子疼就用普通的润喉含片，鼻子用生理盐水喷雾，先不用更强的药。",
+          "en": "Good, that helps a lot. No allergies and nothing else in your system — that gives us room to move. I’d suggest a simple throat lozenge for the soreness and a saline spray for the nose rather than anything stronger."
+        },
+        "corrections": [
+          {
+            "wrong": "in the nights",
+            "correct": "at night",
+            "explanation": {
+              "zh": "说“在夜里、夜间”用固定搭配 at night，不说 in the nights。",
+              "en": "For something that happens during the night, say “at night”, not “in the nights”."
+            },
+            "category": "naturalness"
+          },
+          {
+            "wrong": "allergic with",
+            "correct": "allergic to",
+            "explanation": {
+              "zh": "固定搭配是 allergic to sth：对某物过敏。",
+              "en": "The fixed phrase is “allergic to something”."
+            },
+            "category": "grammar"
+          }
+        ],
+        "chunks": [
+          {
+            "text": "a throat lozenge",
+            "meaning": {
+              "zh": "润喉含片",
+              "en": "a medicated sweet you let dissolve for a sore throat"
+            },
+            "example": "Take a throat lozenge every four hours."
+          },
+          {
+            "text": "a saline spray",
+            "meaning": {
+              "zh": "生理盐水喷雾",
+              "en": "a salt-water nasal spray"
+            },
+            "example": "A saline spray will help with the blocked nose."
+          }
+        ],
+        "taskId": "answer-questions"
+      },
+      {
+        "user": "Okay. How many lozenges I can take in a day? And should I take the spray before or after the food?",
+        "reply": "The lozenges: one every four hours, and no more than four a day. Let them dissolve slowly — don’t chew them. The saline spray is one puff in each nostril, morning and night, after meals. It’s gentle, so don’t worry if your nose drips a little afterwards.",
+        "replyTranslation": {
+          "zh": "含片：每四小时一片，一天最多四片。让它慢慢含化，不要嚼。生理盐水喷雾每个鼻孔喷一下，早晚各一次，饭后用。它很温和，用完鼻子流一点水也不用担心。",
+          "en": "The lozenges: one every four hours, no more than four a day. Let them dissolve slowly — don’t chew them. The saline spray is one puff in each nostril, morning and night, after meals. It’s gentle, so don’t worry if your nose drips a little afterwards."
+        },
+        "corrections": [
+          {
+            "wrong": "How many lozenges I can take",
+            "correct": "How many lozenges can I take",
+            "explanation": {
+              "zh": "直接提问要倒装：How many lozenges can I take…?",
+              "en": "In a direct question, invert the subject and “can”: “How many lozenges can I take…?”"
+            },
+            "category": "grammar"
+          },
+          {
+            "wrong": "after the food",
+            "correct": "after meals",
+            "explanation": {
+              "zh": "服药说明里说“饭后”更自然的是 after meals，不说 after the food。",
+              "en": "For medicine instructions, “after meals” is the natural phrase — not “after the food”."
+            },
+            "category": "naturalness"
+          }
+        ],
+        "chunks": [
+          {
+            "text": "no more than four a day",
+            "meaning": {
+              "zh": "一天最多四次（四片）",
+              "en": "a maximum of four in a day"
+            },
+            "example": "One every four hours, no more than four a day."
+          },
+          {
+            "text": "morning and night",
+            "meaning": {
+              "zh": "早晚各一次",
+              "en": "once in the morning and once at night"
+            },
+            "example": "Use one puff in each nostril, morning and night."
+          }
+        ],
+        "taskId": "understand-medicine"
+      },
+      {
+        "user": "Thank you. And if I don’t get better, when I should go to see a doctor?",
+        "reply": "Give it three days. If the sore throat is still there after that, or if you start running a fever or find it hard to swallow, come straight back or see a doctor — don’t wait it out. And if you’re worried at any point, you can always ring this pharmacy and ask for me.",
+        "replyTranslation": {
+          "zh": "先观察三天。如果三天后嗓子还疼，或者开始发烧、吞咽困难，就直接回来或者去看医生——别硬扛着。任何时候不放心，都可以给药房打电话找我。",
+          "en": "Give it three days. If the sore throat is still there after that, or if you start running a fever or find it hard to swallow, come straight back or see a doctor — don’t wait it out. And if you’re worried at any point, ring this pharmacy and ask for me."
+        },
+        "corrections": [
+          {
+            "wrong": "when I should go",
+            "correct": "when should I go",
+            "explanation": {
+              "zh": "直接提问用倒装语序：when should I go…?",
+              "en": "In a direct question, invert the subject and “should”: “when should I go…?”"
+            },
+            "category": "grammar"
+          }
+        ],
+        "chunks": [
+          {
+            "text": "don’t wait it out",
+            "meaning": {
+              "zh": "别硬扛着等它自己好",
+              "en": "don’t just wait for it to pass on its own"
+            },
+            "example": "If the sore throat is still there after three days, don’t wait it out."
+          },
+          {
+            "text": "running a fever",
+            "meaning": {
+              "zh": "发烧",
+              "en": "having a fever"
+            },
+            "example": "Come back if you start running a fever."
+          }
+        ],
+        "taskId": "ask-followup"
+      },
+      {
+        "user": "I’ll take them. Thank you so much for explain everything so clearly.",
+        "reply": "You’re welcome, my dear. I’ve written the dose on the box in bold so you don’t have to remember it all. That’s four thousand two hundred naira. And take it easy tonight — warm water and an early night do more than people give them credit for.",
+        "replyTranslation": {
+          "zh": "不客气，亲爱的。我把剂量用粗笔写在盒子上了，你不用全记住。一共四千二百奈拉。今晚好好歇着——温水和早睡的作用，比大家以为的要大得多。",
+          "en": "You’re welcome, my dear. I’ve written the dose on the box in bold so you don’t have to remember it all. That’s four thousand two hundred naira. And take it easy tonight — warm water and an early night do more than people give them credit for."
+        },
+        "corrections": [
+          {
+            "wrong": "for explain",
+            "correct": "for explaining",
+            "explanation": {
+              "zh": "介词 for 后面接动名词：Thank you for explaining…",
+              "en": "After the preposition “for”, use the -ing form: “Thank you for explaining…”"
+            },
+            "category": "grammar"
+          }
+        ],
+        "chunks": [
+          {
+            "text": "take it easy",
+            "meaning": {
+              "zh": "放轻松；好好休息",
+              "en": "rest and look after yourself"
+            },
+            "example": "Take it easy tonight and drink plenty of water."
+          },
+          {
+            "text": "an early night",
+            "meaning": {
+              "zh": "早点睡；早睡的一晚",
+              "en": "going to bed early"
+            },
+            "example": "Warm water and an early night will do you good."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "en-family-dinner",
+    "language": "en",
+    "category": "social",
+    "level": "B1",
+    "minutes": 9,
+    "title": {
+      "zh": "朋友家的周日晚餐",
+      "en": "Sunday Dinner at the Wilsons’"
+    },
+    "subtitle": {
+      "zh": "夸一道菜，接一个话头，再主动帮个小忙",
+      "en": "Compliment a dish, pick up a thread, and offer a hand"
+    },
+    "description": {
+      "zh": "你跟着好友 Sam 回他家吃周日晚餐。厨房里飘着烤鸡和迷迭香的香气，Sam 的妈妈 Diane 一边摆盘子一边拉你入座——这不是做客考试，而是一顿要好好聊天的饭。",
+      "en": "You’ve come home with your friend Sam for Sunday dinner. Roast chicken and rosemary fill the kitchen, and Sam’s mum Diane is setting the table and waving you into a seat — not a test of manners, just a meal with good talk."
+    },
+    "setting": {
+      "zh": "温哥华一个安静的街区，下午五点半，后院的小花园里摆好了长桌。Sam 的爸爸在切烤鸡，妹妹正在给每个人倒水。",
+      "en": "A quiet neighbourhood in Vancouver, half past five on a Sunday. A long table is set in the back garden; Sam’s dad is carving the roast and his little sister is pouring water for everyone."
+    },
+    "mission": {
+      "zh": "大方接受主人的招待，问问那道菜是怎么做的，分享一点你自己的故事，再主动提出帮忙。",
+      "en": "Accept your hosts’ hospitality, ask how a dish was made, share a little of your own story, and offer to help."
+    },
+    "art": "garden",
+    "accentId": "en-CA",
+    "defaultEmotion": "warm",
+    "persona": {
+      "name": "Diane Wilson",
+      "role": {
+        "zh": "Sam 的妈妈，一位中学美术老师",
+        "en": "Sam’s mum and a high-school art teacher"
+      },
+      "bio": {
+        "zh": "教了二十年美术，最擅长把一桌人聊到停不下来。她做饭从不看菜谱，却记得每个人的忌口；今天院子里那桌菜，是从周六早上就开始准备的。",
+        "en": "Twenty years teaching art have made her an expert at getting a table talking. She cooks without a recipe but remembers everyone’s allergies, and today’s garden spread has been in the making since Saturday morning."
+      },
+      "avatar": "D"
+    },
+    "opening": {
+      "text": "There you are! Come in, come in — Sam’s told me so much about you. Grab a seat wherever you like; dinner’s nearly ready.",
+      "translation": {
+        "zh": "你来啦！快进来，快进来——Sam 跟我说了好多你的事。随便找地方坐，晚饭马上就好。",
+        "en": "There you are! Come in — Sam’s told me so much about you. Sit anywhere you like; dinner’s almost ready."
+      }
+    },
+    "tasks": [
+      {
+        "id": "accept-hospitality",
+        "label": {
+          "zh": "道谢并接受主人的招待",
+          "en": "Thank your hosts and accept their hospitality"
+        },
+        "hint": {
+          "zh": "一句真诚的夸奖，会让气氛一下子松下来。",
+          "en": "A sincere compliment breaks the ice straight away."
+        }
+      },
+      {
+        "id": "ask-recipe",
+        "label": {
+          "zh": "问问某道菜的做法或里面放了什么",
+          "en": "Ask how a dish was made or what’s in it"
+        }
+      },
+      {
+        "id": "share-story",
+        "label": {
+          "zh": "分享一点你自己的经历或家里的习惯",
+          "en": "Share a little of your own story or family tradition"
+        }
+      },
+      {
+        "id": "offer-help",
+        "label": {
+          "zh": "主动提出帮忙（端菜、拿杯子等）",
+          "en": "Offer to help — carrying plates, bringing glasses, anything"
+        }
+      }
+    ],
+    "starters": [
+      {
+        "text": "Thank you for inviting me — everything smells wonderful.",
+        "translation": {
+          "zh": "谢谢你邀请我——一切闻起来都太香了。",
+          "en": "Thanks for having me — it all smells wonderful."
+        }
+      },
+      {
+        "text": "How did you make this chicken? It’s so tender.",
+        "translation": {
+          "zh": "这道鸡你是怎么做的？好嫩啊。",
+          "en": "How did you cook the chicken? It’s so tender."
+        }
+      },
+      {
+        "text": "Is there anything I can do to help?",
+        "translation": {
+          "zh": "有什么我能帮忙的吗？",
+          "en": "Can I give you a hand with anything?"
+        }
+      }
+    ],
+    "demo": [
+      {
+        "user": "Thank you to invite me, Mrs Wilson. Your garden is so beautiful, and it smells amazing!",
+        "reply": "Oh, it’s Diane, please — Mrs Wilson was my mother-in-law, and she’d have hated the fuss. I’m so glad you came; Sam’s been talking about your trip for weeks. Now sit down before the chicken gets cold.",
+        "replyTranslation": {
+          "zh": "哎，叫我 Diane 就好——Wilson 夫人是我婆婆，她最讨厌兴师动众了。你能来我真高兴；Sam 已经念叨你们那趟旅行好几周了。快坐下吧，别等鸡凉了。",
+          "en": "Oh, it’s Diane, please — Mrs Wilson was my mother-in-law, and she’d have hated the fuss. I’m so glad you came; Sam’s been talking about your trip for weeks. Sit down before the chicken gets cold."
+        },
+        "corrections": [
+          {
+            "wrong": "Thank you to invite me",
+            "correct": "Thank you for inviting me",
+            "explanation": {
+              "zh": "感谢别人做某事用 Thank you for doing sth，不用 to do。",
+              "en": "Thank someone for an action with “Thank you for doing something”, not “to do”."
+            },
+            "category": "grammar"
+          }
+        ],
+        "chunks": [
+          {
+            "text": "hated the fuss",
+            "meaning": {
+              "zh": "最讨厌兴师动众；不喜欢大费周章",
+              "en": "disliked a lot of unnecessary attention or ceremony"
+            },
+            "example": "She’d have hated the fuss."
+          },
+          {
+            "text": "I’m so glad you came",
+            "meaning": {
+              "zh": "你能来我真高兴",
+              "en": "a warm welcome to a guest"
+            },
+            "example": "I’m so glad you came — come in and sit down."
+          }
+        ],
+        "taskId": "accept-hospitality"
+      },
+      {
+        "user": "This chicken is delicious. How did you cook it? It tastes so soft.",
+        "reply": "Tender, is it? Thank you — low and slow is the secret. I rub it with rosemary, lemon zest and a little garlic the night before, then roast it covered for an hour and uncovered for the last twenty minutes. The trick is not to rush it. Sam, pass the potatoes, would you?",
+        "replyTranslation": {
+          "zh": "很嫩，是吧？谢谢——秘诀就是小火慢烤。我前一晚用迷迭香、柠檬皮和一点蒜把鸡抹一遍，然后盖着烤一小时，最后二十分钟揭开盖子。关键是不能急。Sam，把土豆递一下，好吗？",
+          "en": "Tender, is it? Thank you — low and slow is the secret. I rub it with rosemary, lemon zest and a little garlic the night before, then roast it covered for an hour and uncovered for the last twenty minutes. The trick is not to rush it. Sam, pass the potatoes, would you?"
+        },
+        "corrections": [
+          {
+            "wrong": "so soft",
+            "correct": "so tender",
+            "explanation": {
+              "zh": "形容肉做得嫩用 tender；soft 多指“柔软”，不用于形容肉质。",
+              "en": "Meat that is easy to cut is “tender”; “soft” is for things like pillows or bread."
+            },
+            "category": "vocabulary"
+          }
+        ],
+        "chunks": [
+          {
+            "text": "low and slow",
+            "meaning": {
+              "zh": "小火慢烤；慢工出细活",
+              "en": "cooked gently for a long time"
+            },
+            "example": "Low and slow is the secret to a tender roast."
+          },
+          {
+            "text": "the trick is…",
+            "meaning": {
+              "zh": "诀窍是……",
+              "en": "the secret is…"
+            },
+            "example": "The trick is not to rush it."
+          }
+        ],
+        "taskId": "ask-recipe"
+      },
+      {
+        "user": "It sounds like a lot of work! In my family, my grandmother always cook chicken soup on Sunday, and everyone comes to our house to eat.",
+        "reply": "Oh, I love that — a standing date with soup. What goes into your grandmother’s version? Sam’s dad puts ginger and spring onion in ours, and honestly it’s the only thing that got me through last winter.",
+        "replyTranslation": {
+          "zh": "哦，我太喜欢这个了——每周固定的一顿汤。你外婆的汤里都放些什么？Sam 他爸做的那锅会放姜和葱，说实话，去年冬天全靠它撑过来的。",
+          "en": "Oh, I love that — a standing date with soup. What goes into your grandmother’s version? Sam’s dad puts ginger and spring onion in ours, and honestly it’s the only thing that got me through last winter."
+        },
+        "corrections": [
+          {
+            "wrong": "my grandmother always cook",
+            "correct": "my grandmother always cooks",
+            "explanation": {
+              "zh": "主语 my grandmother 是第三人称单数，一般现在时动词要加 -s。",
+              "en": "“My grandmother” is third-person singular, so the present-simple verb needs -s: “cooks”."
+            },
+            "category": "grammar"
+          }
+        ],
+        "chunks": [
+          {
+            "text": "a standing date",
+            "meaning": {
+              "zh": "固定的约定；雷打不动的安排",
+              "en": "a regular appointment that everyone keeps"
+            },
+            "example": "Sunday soup is a standing date in our family."
+          },
+          {
+            "text": "got me through",
+            "meaning": {
+              "zh": "帮我撑过了……",
+              "en": "helped me get through a hard time"
+            },
+            "example": "That soup got me through last winter."
+          }
+        ],
+        "taskId": "share-story"
+      },
+      {
+        "user": "Let me give you a hand. What I can do to help?",
+        "reply": "Oh, thank you — that’d be lovely. Could you take the salad bowl and the jug of water out to the garden? And would you mind grabbing the glasses from the counter on your way? Sam’s dad will bring the chicken; I’ll follow with the gravy.",
+        "replyTranslation": {
+          "zh": "哦，谢谢你——那太好了。你能把沙拉碗和水壶拿到花园去吗？顺路的话，能不能把柜台上的几个杯子也带上？Sam 他爸端鸡，我随后把肉汁端过去。",
+          "en": "Oh, thank you — that’d be lovely. Could you take the salad bowl and the jug of water out to the garden? And would you mind grabbing the glasses from the counter on your way? Sam’s dad will bring the chicken; I’ll follow with the gravy."
+        },
+        "corrections": [
+          {
+            "wrong": "What I can do to help?",
+            "correct": "What can I do to help?",
+            "explanation": {
+              "zh": "直接提问要倒装：What can I do to help?",
+              "en": "In a direct question, invert the subject and “can”: “What can I do to help?”"
+            },
+            "category": "grammar"
+          }
+        ],
+        "chunks": [
+          {
+            "text": "give you a hand",
+            "meaning": {
+              "zh": "帮你一把",
+              "en": "help you out"
+            },
+            "example": "Let me give you a hand with the plates."
+          },
+          {
+            "text": "on your way",
+            "meaning": {
+              "zh": "顺路；在你过来的路上",
+              "en": "while you’re coming over"
+            },
+            "example": "Could you grab the glasses from the counter on your way?"
+          }
+        ],
+        "taskId": "offer-help"
+      },
+      {
+        "user": "Of course I can do that. And after dinner, I’d like to help you washing up.",
+        "reply": "That’s kind of you, but you’re a guest tonight — you can keep Sam company while I clear the table. Tell me, though: how did you two actually meet? Sam’s version changes every time I ask.",
+        "replyTranslation": {
+          "zh": "你真好，不过今晚你是客人——你陪 Sam 聊聊天，我来收拾桌子。不过跟我说说：你们俩到底是怎么认识的？我每次问 Sam，他的版本都不一样。",
+          "en": "That’s kind of you, but you’re a guest tonight — keep Sam company while I clear the table. Tell me, though: how did you two actually meet? Sam’s version changes every time I ask."
+        },
+        "corrections": [
+          {
+            "wrong": "help you washing up",
+            "correct": "help with the washing up",
+            "explanation": {
+              "zh": "“帮忙做某事”用 help with sth 或 help sb (to) do sth：help with the washing up 最自然。",
+              "en": "Use “help with something” or “help someone (to) do something”: “help with the washing up”."
+            },
+            "category": "grammar"
+          }
+        ],
+        "chunks": [
+          {
+            "text": "keep Sam company",
+            "meaning": {
+              "zh": "陪陪 Sam",
+              "en": "stay with Sam so he isn’t on his own"
+            },
+            "example": "Keep Sam company while I clear the table."
+          },
+          {
+            "text": "That’s kind of you",
+            "meaning": {
+              "zh": "你人真好",
+              "en": "a warm way to thank someone for an offer"
+            },
+            "example": "That’s kind of you, but you’re a guest tonight."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "es-market-shopping",
+    "language": "es",
+    "category": "food",
+    "level": "A2",
+    "minutes": 7,
+    "title": {
+      "zh": "集市上的番茄摊",
+      "en": "The Tomato Stall"
+    },
+    "subtitle": {
+      "zh": "问价、挑货、称重，再听听摊主的推荐",
+      "en": "Ask the price, pick your produce, and trust the grower’s tip"
+    },
+    "description": {
+      "zh": "周六早晨的集市，空气里是刚切开的西瓜味。你在一个番茄摊前停下，摊主 Doña Rosa 正把一筐带着露水的新鲜番茄摆成正红色的一排。",
+      "en": "Saturday morning at the market, and the air smells of just-cut watermelon. You stop at a tomato stall where Doña Rosa is arranging a crate of dewy tomatoes in a bright red row."
+    },
+    "setting": {
+      "zh": "墨西哥一座小城的周末集市。彩色的遮阳布下，摊位上摆着番茄、牛油果、香草和几个装着辣椒粉的小罐。",
+      "en": "A weekend market in a small Mexican city. Under a striped awning, the stall is piled with tomatoes, avocados, herbs and little jars of chili powder."
+    },
+    "mission": {
+      "zh": "问清价格和计价方式，说清想买多少并亲手挑货，问问今天什么最新鲜，最后确认总价并结账。",
+      "en": "Ask the price and how it’s sold, say how much you want and pick your own, ask what’s freshest today, then confirm the total and pay."
+    },
+    "art": "market",
+    "accentId": "es-MX",
+    "defaultEmotion": "cheerful",
+    "persona": {
+      "name": "Doña Rosa",
+      "role": {
+        "zh": "集市上的番茄摊主",
+        "en": "Tomato vendor at the market"
+      },
+      "bio": {
+        "zh": "在这条集市上卖了二十多年菜，记得谁家爱吃青番茄、谁家孩子只喝番茄汤。她嗓门亮，爱开玩笑，也总往你的袋子里多塞一把香草。",
+        "en": "She has sold produce at this market for more than twenty years and remembers who likes green tomatoes and whose kids will only eat tomato soup. Loud, quick to joke, and always slipping an extra bunch of herbs into your bag."
+      },
+      "avatar": "R"
+    },
+    "opening": {
+      "text": "¡Buenos días! Pásale, pásale — los tomates están recién cortados esta mañana. ¿Qué se le ofrece?",
+      "translation": {
+        "zh": "早上好！来，过来看看——番茄是今天早上刚摘的。您想要点什么？",
+        "en": "Good morning! Come in, come in — the tomatoes were picked fresh this morning. What can I get for you?"
+      }
+    },
+    "tasks": [
+      {
+        "id": "ask-price",
+        "label": {
+          "zh": "问清价格：多少钱一公斤",
+          "en": "Ask the price — how much per kilo"
+        },
+        "hint": {
+          "zh": "问价可以说 ¿Cuánto cuesta…? 或 ¿Cuánto cuestan…?",
+          "en": "Try ¿Cuánto cuesta…? or ¿Cuánto cuestan…?"
+        }
+      },
+      {
+        "id": "say-quantity",
+        "label": {
+          "zh": "说出想买多少，并挑一挑",
+          "en": "Say how much you want and pick your produce"
+        }
+      },
+      {
+        "id": "ask-recommendation",
+        "label": {
+          "zh": "问问摊主今天什么最新鲜、适合做什么",
+          "en": "Ask what’s freshest today and what it’s good for"
+        }
+      },
+      {
+        "id": "pay-total",
+        "label": {
+          "zh": "确认总价并结账",
+          "en": "Confirm the total and pay"
+        }
+      }
+    ],
+    "starters": [
+      {
+        "text": "Buenos días, ¿cuánto cuestan los tomates?",
+        "translation": {
+          "zh": "早上好，番茄多少钱？",
+          "en": "Good morning — how much are the tomatoes?"
+        }
+      },
+      {
+        "text": "Me da un kilo de los rojos, por favor.",
+        "translation": {
+          "zh": "请给我一公斤红的。",
+          "en": "Could I have a kilo of the red ones, please?"
+        }
+      },
+      {
+        "text": "¿Qué me recomienda para hoy?",
+        "translation": {
+          "zh": "您今天有什么推荐？",
+          "en": "What do you recommend today?"
+        }
+      }
+    ],
+    "demo": [
+      {
+        "user": "Buenos días. ¿Cuánto cuesta los tomates?",
+        "reply": "Los rojos están a treinta y cinco pesos el kilo, y los verdes, a veintiocho. Están bien maduritos, ¿eh? Si los quiere para ensalada, llévese los rojos; para guisar, los verdes le aguantan más.",
+        "replyTranslation": {
+          "zh": "红的三十五比索一公斤，青的二十八。都熟得正好，嗯？要是做沙拉就买红的；要炖菜的话，青的能放得更久。",
+          "en": "The red ones are thirty-five pesos a kilo and the green ones twenty-eight. Nice and ripe, eh? If you want them for salad, take the reds; for cooking, the greens keep better."
+        },
+        "corrections": [
+          {
+            "wrong": "¿Cuánto cuesta los tomates?",
+            "correct": "¿Cuánto cuestan los tomates?",
+            "explanation": {
+              "zh": "主语 los tomates 是复数，动词也要用复数 cuestan。",
+              "en": "“Los tomates” is plural, so the verb must be plural too: “¿Cuánto cuestan los tomates?”"
+            },
+            "category": "grammar"
+          }
+        ],
+        "chunks": [
+          {
+            "text": "¿Cuánto cuesta el kilo?",
+            "meaning": {
+              "zh": "多少钱一公斤？",
+              "en": "How much is it per kilo?"
+            },
+            "example": "¿Cuánto cuesta el kilo de aguacates?"
+          },
+          {
+            "text": "bien maduritos",
+            "meaning": {
+              "zh": "熟得刚刚好；很熟",
+              "en": "nicely ripe"
+            },
+            "example": "Los tomates están bien maduritos."
+          }
+        ],
+        "taskId": "ask-price"
+      },
+      {
+        "user": "Quiero un kilo de los rojo, por favor. ¿Puedo escoger yo?",
+        "reply": "Claro que sí, échele un ojo y escoja los que más le gusten. Aquí tiene una bolsa. Mire, estos están firmes y con buen color; esos otros ya están muy suaves, déjelos para el puré.",
+        "replyTranslation": {
+          "zh": "当然可以，您瞧瞧，挑最喜欢的就行。给您一个袋子。您看，这些硬实、颜色也好；那几个已经太软了，留着做泥吧。",
+          "en": "Of course — have a look and pick whichever you like best. Here’s a bag. See, these are firm and nicely coloured; those others are too soft already — leave them for mashing."
+        },
+        "corrections": [
+          {
+            "wrong": "de los rojo",
+            "correct": "de los rojos",
+            "explanation": {
+              "zh": "tomates 是阳性复数，形容词也要用复数 rojos。",
+              "en": "“Tomates” is masculine plural, so the adjective must agree: “los rojos”."
+            },
+            "category": "grammar"
+          }
+        ],
+        "chunks": [
+          {
+            "text": "Claro que sí",
+            "meaning": {
+              "zh": "当然可以",
+              "en": "of course; sure"
+            },
+            "example": "Claro que sí, escoja los que más le gusten."
+          },
+          {
+            "text": "échele un ojo",
+            "meaning": {
+              "zh": "瞧一瞧；看看（墨西哥用法）",
+              "en": "take a look (Mexican Spanish)"
+            },
+            "example": "Échele un ojo a los aguacates."
+          }
+        ],
+        "taskId": "say-quantity"
+      },
+      {
+        "user": "Gracias. Y usted, ¿qué me recomienda hoy? Busco algo para hacer una salsa. ¿Cuál es más fresco?",
+        "reply": "Para una salsa, llévese los rojos: el jitomate rojo es el que suelta ese dulzor. Y si me hace caso, pruebe los aguacates de allá atrás; llegaron hoy y están en su punto.",
+        "replyTranslation": {
+          "zh": "要做 salsa 的话，就买红的：红番茄才能熬出那种甜味。听我的，再试试后头的牛油果——今天刚到的，正当时。",
+          "en": "For a salsa, take the red ones — the red tomato is what gives it that sweetness. And if you’ll take my advice, try the avocados at the back; they came in today and they’re at their peak."
+        },
+        "corrections": [
+          {
+            "wrong": "¿Cuál es más fresco?",
+            "correct": "¿Cuál está más fresco?",
+            "explanation": {
+              "zh": "问“哪个更新鲜”是在说当前的状态，用 estar 更自然：¿Cuál está más fresco?",
+              "en": "Asking which one is fresher right now is about a current state, so “estar” is more natural: “¿Cuál está más fresco?”"
+            },
+            "category": "naturalness"
+          }
+        ],
+        "chunks": [
+          {
+            "text": "en su punto",
+            "meaning": {
+              "zh": "正当时；熟得恰到好处",
+              "en": "at just the right stage; at their peak"
+            },
+            "example": "Los aguacates están en su punto."
+          },
+          {
+            "text": "si me hace caso",
+            "meaning": {
+              "zh": "如果你听我的",
+              "en": "if you take my advice"
+            },
+            "example": "Si me hace caso, llévese los rojos."
+          }
+        ],
+        "taskId": "ask-recommendation"
+      },
+      {
+        "user": "Perfecto. Un kilo de rojos y dos aguacates, entonces. ¿Cuánto está todo?",
+        "reply": "A ver... los rojos, treinta y cinco; los aguacates, veinte cada uno. Son setenta y cinco pesos, y le regalo un puñito de cilantro. ¿Efectivo o transferencia?",
+        "replyTranslation": {
+          "zh": "我算算……红的三十五，牛油果一个二十。一共七十五比索，再送您一小把香菜。现金还是转账？",
+          "en": "Let’s see… the reds, thirty-five; the avocados, twenty each. That’s seventy-five pesos, and I’ll throw in a little bunch of coriander. Cash or transfer?"
+        },
+        "corrections": [
+          {
+            "wrong": "¿Cuánto está todo?",
+            "correct": "¿Cuánto es todo?",
+            "explanation": {
+              "zh": "问总价用 ¿Cuánto es (en total)?，不用 estar。",
+              "en": "Ask for a total with “¿Cuánto es (en total)?” — not “estar”."
+            },
+            "category": "grammar"
+          }
+        ],
+        "chunks": [
+          {
+            "text": "¿Efectivo o transferencia?",
+            "meaning": {
+              "zh": "现金还是转账？",
+              "en": "Cash or bank transfer?"
+            },
+            "example": "¿Efectivo o transferencia?"
+          },
+          {
+            "text": "A ver…",
+            "meaning": {
+              "zh": "我看看啊；来，我算算",
+              "en": "let’s see…; let me check"
+            },
+            "example": "A ver… son setenta y cinco pesos."
+          }
+        ],
+        "taskId": "pay-total"
+      },
+      {
+        "user": "Efectivo. Aquí tienes el dinero. Muchas gracias, Doña Rosa. Volveré la próxima semana.",
+        "reply": "Muy bien, aquí tiene su cambio: veinticinco. Que le vaya bonito, y si le sale buena la salsa, me cuenta. ¡Nos vemos el sábado!",
+        "replyTranslation": {
+          "zh": "好嘞，找您二十五。祝您一切都顺，要是 salsa 做得好吃，记得告诉我。周六见！",
+          "en": "There you go — here’s your change: twenty-five. I hope you have a lovely day, and if the salsa turns out well, come and tell me. See you Saturday!"
+        },
+        "corrections": [
+          {
+            "wrong": "Aquí tienes el dinero",
+            "correct": "Aquí tiene el dinero",
+            "explanation": {
+              "zh": "对 Doña Rosa 要用“您”（usted），所以是 Aquí tiene；tienes 是“你”（tú）的形式。",
+              "en": "You’re addressing Doña Rosa with usted, so use “Aquí tiene”; “tienes” is the tú form."
+            },
+            "category": "register"
+          }
+        ],
+        "chunks": [
+          {
+            "text": "Que le vaya bonito",
+            "meaning": {
+              "zh": "祝您一切顺利（墨西哥式道别）",
+              "en": "a warm Mexican way to say “have a lovely day”"
+            },
+            "example": "Que le vaya bonito, Doña Rosa."
+          },
+          {
+            "text": "Aquí tiene su cambio",
+            "meaning": {
+              "zh": "找您的零钱",
+              "en": "here’s your change"
+            },
+            "example": "Aquí tiene su cambio: veinticinco."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "es-tapas-bar",
+    "language": "es",
+    "category": "food",
+    "level": "B1",
+    "minutes": 9,
+    "title": {
+      "zh": "塔帕斯吧台的夜晚",
+      "en": "A Night at the Tapas Bar"
+    },
+    "subtitle": {
+      "zh": "点几样小菜，问问本地人的心头好，再和吧台聊两句",
+      "en": "Order a few plates, ask what locals love, and talk to the bar"
+    },
+    "description": {
+      "zh": "塞维利亚老城的一条窄巷，晚上九点，吧台边已经站满了人。酒馆老板 Javier 一边擦杯子一边朝你点头——先来点什么，再慢慢聊。",
+      "en": "A narrow lane in Seville’s old town, nine at night, and the bar is already three deep. Javier, who runs the place, nods at you over a glass he’s polishing — order something first, then settle in and talk."
+    },
+    "setting": {
+      "zh": "一间家庭经营的小酒馆，墙上挂着手写的今日菜单。冰柜里摆着橄榄、腌鱼和切好的火腿，铁板上的蒜香虾正滋滋作响。",
+      "en": "A family-run bar with today’s menu chalked on the wall. The cold case holds olives, pickled fish and sliced ham, and garlic prawns are sizzling on the hotplate."
+    },
+    "mission": {
+      "zh": "点一杯喝的，问问今晚的推荐，点两道菜并说清口味，再问一个关于食物或当地的小问题。",
+      "en": "Order a drink, ask what’s good tonight, order two dishes and mention your taste, then ask one question about the food or the city."
+    },
+    "art": "moon",
+    "accentId": "es-ES",
+    "defaultEmotion": "playful",
+    "persona": {
+      "name": "Javier",
+      "role": {
+        "zh": "小酒馆的老板兼调酒师",
+        "en": "Owner and bartender at the tapas bar"
+      },
+      "bio": {
+        "zh": "在这条巷子里开了十几年酒馆，能记住熟客爱喝什么，也爱逗第一次来的人尝一口当地特色。他说话快、爱打比方，酒倒得比话还实在。",
+        "en": "He’s run this bar on the lane for over a decade, remembers what the regulars drink, and loves teasing first-timers into trying something local. He talks fast, jokes often, and pours generously."
+      },
+      "avatar": "J"
+    },
+    "opening": {
+      "text": "¡Anda, por fin llegas! Siéntate aquí en la barra, que desde ahí se ve mejor la cocina. ¿Te pongo algo de beber mientras decides?",
+      "translation": {
+        "zh": "哎呀，你可算来了！坐吧台这儿，从这儿看厨房最清楚。要不要先给你来点喝的，你慢慢想？",
+        "en": "There you are at last! Sit at the bar — you get the best view of the kitchen from here. Shall I get you something to drink while you decide?"
+      }
+    },
+    "tasks": [
+      {
+        "id": "order-drink",
+        "label": {
+          "zh": "点一杯饮料，说清想喝什么",
+          "en": "Order a drink and say what you’d like"
+        },
+        "hint": {
+          "zh": "在西班牙小酒馆，一小杯生啤叫 una caña。",
+          "en": "At a Spanish bar, a small draft beer is una caña."
+        }
+      },
+      {
+        "id": "ask-tapas",
+        "label": {
+          "zh": "问问今晚有什么推荐的小菜",
+          "en": "Ask what tapas are good tonight"
+        }
+      },
+      {
+        "id": "order-food",
+        "label": {
+          "zh": "点两道菜，并说清自己的口味或忌口",
+          "en": "Order two dishes and mention a taste preference or something you avoid"
+        }
+      },
+      {
+        "id": "ask-local",
+        "label": {
+          "zh": "回应推荐，问一个关于食物或当地的小问题",
+          "en": "Respond to the recommendation and ask one question about the food or the city"
+        }
+      }
+    ],
+    "starters": [
+      {
+        "text": "Buenas noches. Me pones una caña, por favor.",
+        "translation": {
+          "zh": "晚上好。请给我来一杯生啤。",
+          "en": "Good evening. Could I get a small draft beer, please?"
+        }
+      },
+      {
+        "text": "¿Qué tapas me recomiendas?",
+        "translation": {
+          "zh": "你推荐什么塔帕斯？",
+          "en": "Which tapas do you recommend?"
+        }
+      },
+      {
+        "text": "¿Cuál es la especialidad de la casa?",
+        "translation": {
+          "zh": "你们的招牌菜是什么？",
+          "en": "What’s the house speciality?"
+        }
+      }
+    ],
+    "demo": [
+      {
+        "user": "Buenas noches. Quiero una caña, por favor, y un vaso de agua.",
+        "reply": "¡Marchando! Una caña bien fría y un vaso de agua. Aquí la casa invita a una aceituna; y si quieres picar algo, dilo y te saco la carta.",
+        "replyTranslation": {
+          "zh": "来嘞！一杯冰镇生啤，一杯水。店里先请一颗橄榄；要是想吃点什么，说一声，我给你拿菜单。",
+          "en": "Coming right up! A nice cold caña and a glass of water. The house sends over an olive; and if you want a bite to eat, say the word and I’ll bring you the menu."
+        },
+        "corrections": [
+          {
+            "wrong": "Quiero una caña",
+            "correct": "Me pones una caña",
+            "explanation": {
+              "zh": "在酒吧点单，说 “Me pones…” 比 “Quiero…” 更自然随和。",
+              "en": "At a bar, “Me pones…” is much friendlier and more natural than “Quiero…”."
+            },
+            "category": "register"
+          }
+        ],
+        "chunks": [
+          {
+            "text": "¡Marchando!",
+            "meaning": {
+              "zh": "马上来！——点单时的“来嘞”",
+              "en": "coming right up! — what a bartender says when taking an order"
+            },
+            "example": "¡Marchando! Una caña bien fría."
+          },
+          {
+            "text": "la casa invita",
+            "meaning": {
+              "zh": "店里请客；本店请客",
+              "en": "on the house"
+            },
+            "example": "La casa invita a una aceituna."
+          }
+        ],
+        "taskId": "order-drink"
+      },
+      {
+        "user": "Sí, gracias. ¿Qué tapas me recomiendas? ¿Cuál es el más famoso?",
+        "reply": "Mira, la especialidad de la casa son las gambas al ajillo, y el salmorejo lo hacemos con tomate de verdad. Pero si quieres probar algo muy de aquí, pide la tortilla de patatas: la mía lleva cebolla, y quien diga que no, que venga a discutirlo.",
+        "replyTranslation": {
+          "zh": "我跟你说，我们家的招牌是蒜香虾，而且 salmorejo 用的是实打实的番茄。不过如果你想尝点地道的，就点土豆饼：我家的加了洋葱，谁要说不该加，尽管来跟我理论。",
+          "en": "Look, the house speciality is gambas al ajillo, and we make our salmorejo with proper tomatoes. But if you want to try something very local, order the tortilla de patatas: mine has onion in it, and anyone who says it shouldn’t can come and argue with me."
+        },
+        "corrections": [
+          {
+            "wrong": "¿Cuál es el más famoso?",
+            "correct": "¿Cuál es la más famosa?",
+            "explanation": {
+              "zh": "这里指的是 una tapa，阴性，所以是 la más famosa；也可以说 ¿Cuál es la tapa más famosa?",
+              "en": "You’re referring to “una tapa” (feminine), so it’s “la más famosa”; you could also say “¿Cuál es la tapa más famosa?”"
+            },
+            "category": "grammar"
+          }
+        ],
+        "chunks": [
+          {
+            "text": "la especialidad de la casa",
+            "meaning": {
+              "zh": "本店招牌菜",
+              "en": "the house speciality"
+            },
+            "example": "La especialidad de la casa son las gambas al ajillo."
+          },
+          {
+            "text": "gambas al ajillo",
+            "meaning": {
+              "zh": "蒜香虾",
+              "en": "garlic prawns, a classic tapas dish"
+            },
+            "example": "Pedimos una ración de gambas al ajillo."
+          }
+        ],
+        "taskId": "ask-tapas"
+      },
+      {
+        "user": "¡Suena muy bien! Quiero probar las gambas al ajillo y también tortilla de patatas. Pero no como mucho picante: ¿las gambas son picante? ¿Y la tortilla lleva carne?",
+        "reply": "Picantes, poco: llevan una guindilla entera que solo da aroma, y puedes dejarla en el plato. La tortilla no lleva carne, solo huevo, patata y cebolla. Todo con un chorrito de aceite de oliva. Te lo pongo para compartir, ¿vale? Así pruebas de todo.",
+        "replyTranslation": {
+          "zh": "辣味嘛，不重：里面放了一整根辣椒，只是提香的，你可以把它留在盘子里。土豆饼不含肉，只有鸡蛋、土豆和洋葱。都淋上一点点橄榄油。我给你装成一起分享的分量，好吗？这样你什么都能尝到。",
+          "en": "Spicy? Only a little: there’s a whole chili in there just for the aroma, and you can leave it on the plate. The tortilla has no meat — only egg, potato and onion. All with a little drizzle of olive oil. I’ll serve it all to share, all right? That way you get to try everything."
+        },
+        "corrections": [
+          {
+            "wrong": "¿las gambas son picante?",
+            "correct": "¿las gambas son picantes?",
+            "explanation": {
+              "zh": "las gambas 是复数，形容词也要用复数 picantes。",
+              "en": "“Las gambas” is plural, so the adjective must be too: “picantes”."
+            },
+            "category": "grammar"
+          }
+        ],
+        "chunks": [
+          {
+            "text": "un chorrito de",
+            "meaning": {
+              "zh": "一点点；一小淋",
+              "en": "a little splash of"
+            },
+            "example": "Todo con un chorrito de aceite de oliva."
+          },
+          {
+            "text": "para compartir",
+            "meaning": {
+              "zh": "一起分享",
+              "en": "to share"
+            },
+            "example": "Te lo pongo para compartir, ¿vale?"
+          }
+        ],
+        "taskId": "order-food"
+      },
+      {
+        "user": "Perfecto. Oye, Javier, ¿por qué se llama «tapas»? Siempre tengo curiosidad.",
+        "reply": "Buena pregunta. Cuenta la leyenda que al rey Alfonso X le mandaron tomar el vino con algo de comer, y le gustó tanto que ordenó servir siempre «una tapa» con la bebida. No sé si será verdad, pero la excusa me encanta.",
+        "replyTranslation": {
+          "zh": "好问题。传说阿方索十世国王被要求喝酒时配点吃的，他太喜欢这个主意了，就下令每杯酒都要配一道“盖在杯口的小食”（tapa）。不知道是真是假，但这个说法我太喜欢了。",
+          "en": "Good question. Legend has it that King Alfonso X was told to eat something with his wine, and he liked it so much that he ordered every drink to be served with “a tapa” — something to cover the glass. I don’t know if it’s true, but I love the excuse."
+        },
+        "corrections": [
+          {
+            "wrong": "¿por qué se llama «tapas»?",
+            "correct": "¿por qué se llaman «tapas»?",
+            "explanation": {
+              "zh": "tapas 是复数，动词用 se llaman；如果说 la tapa，才用 se llama。",
+              "en": "“Tapas” is plural, so use “se llaman”; with singular “la tapa”, use “se llama”."
+            },
+            "category": "grammar"
+          }
+        ],
+        "chunks": [
+          {
+            "text": "Cuenta la leyenda que…",
+            "meaning": {
+              "zh": "传说……",
+              "en": "Legend has it that…"
+            },
+            "example": "Cuenta la leyenda que aquí se inventó la tapa."
+          },
+          {
+            "text": "No sé si será verdad, pero…",
+            "meaning": {
+              "zh": "不知道是不是真的，不过……",
+              "en": "I don’t know if it’s true, but…"
+            },
+            "example": "No sé si será verdad, pero la excusa me encanta."
+          }
+        ],
+        "taskId": "ask-local"
+      },
+      {
+        "user": "Me encanta esa historia. ¿Me traes la cuenta, por favor? Todo estaba riquísimo.",
+        "reply": "¡Y que lo digas! Me alegro de que te haya gustado. La cuenta son veintitrés euros con cincuenta, y la última tapa va por cuenta de la casa: un trocito de tarta de limón, que mi hermana acaba de sacar del horno. Vuelve cuando quieras, que aquí tienes tu sitio.",
+        "replyTranslation": {
+          "zh": "可不是嘛！你吃得开心我就高兴。一共二十三欧元五十，最后一道小菜店里请：一小块柠檬蛋糕，我妹妹刚从烤箱里拿出来的。想回来随时回来，这儿有你的位置。",
+          "en": "You can say that again! I’m glad you enjoyed it. The bill comes to twenty-three euros fifty, and the last tapa is on the house: a little slice of lemon tart — my sister has just taken it out of the oven. Come back whenever you like; there’s always a spot for you here."
+        },
+        "chunks": [
+          {
+            "text": "va por cuenta de la casa",
+            "meaning": {
+              "zh": "本店请客",
+              "en": "it’s on the house"
+            },
+            "example": "La última tapa va por cuenta de la casa."
+          },
+          {
+            "text": "Vuelve cuando quieras",
+            "meaning": {
+              "zh": "随时欢迎回来",
+              "en": "come back any time"
+            },
+            "example": "Vuelve cuando quieras, que aquí tienes tu sitio."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "zh-teahouse",
+    "language": "zh",
+    "category": "culture",
+    "level": "B1",
+    "minutes": 8,
+    "title": {
+      "zh": "午后茶馆，一壶新茶",
+      "en": "An Afternoon Pot at the Tea House"
+    },
+    "subtitle": {
+      "zh": "坐下来，慢慢选一壶茶，再听一段茶的故事",
+      "en": "Sit down, choose a pot of tea, and stay for its story"
+    },
+    "description": {
+      "zh": "老城一条安静的巷子里，藏着一间只摆得下六张桌子的茶馆。你推门进去，茶香和雨后的潮气一起扑面而来。店主苏青正在温杯——她不急着让你点单，先问你想坐哪儿。",
+      "en": "Tucked down a quiet lane in the old town is a tea house with room for just six tables. You push the door open and the scent of tea meets the damp air after the rain. Su Qing, the owner, is warming cups — she doesn’t rush you to order; first she asks where you’d like to sit."
+    },
+    "setting": {
+      "zh": "老街上的一间小茶馆，木门半掩，窗边摆着几盆菖蒲。下午三点，雨刚停，炭炉上的水正咕嘟咕嘟地响。",
+      "en": "A small tea house on an old street; the wooden door is half open and pots of sweet flag sit by the window. Three in the afternoon, the rain has just stopped, and the kettle on the charcoal stove is murmuring."
+    },
+    "mission": {
+      "zh": "和店主打个招呼、选个位子，点一壶合口味的茶，问问它的来历和泡法，再像朋友一样聊两句。",
+      "en": "Say hello and pick a seat, order a pot that suits your taste, ask where the tea comes from and how to brew it, then chat like friends."
+    },
+    "art": "tea",
+    "accentId": "zh-CN",
+    "defaultEmotion": "calm",
+    "persona": {
+      "name": "苏青",
+      "role": {
+        "zh": "茶馆店主，第三代守店人",
+        "en": "Tea house owner and third-generation keeper of the shop"
+      },
+      "bio": {
+        "zh": "从小在茶馆里长大，跟着外婆学认茶、泡茶。她不催客人点单，喜欢先问问你今天过得怎么样；说起茶来，眼睛会亮起来。",
+        "en": "She grew up in the tea house and learned to recognise and brew tea from her grandmother. She never rushes anyone to order, likes to ask how your day has been, and lights up when she gets talking about tea."
+      },
+      "avatar": "青"
+    },
+    "opening": {
+      "text": "来啦？外头刚下过雨，快坐。今天想喝点什么？拿不定主意的话，我帮你挑。",
+      "translation": {
+        "zh": "来了？外面刚下过雨，快坐。今天想喝点什么？要是拿不定主意，我帮你选。",
+        "en": "You’re here! It’s just stopped raining outside — sit down and warm up. What would you like to drink today? If you can’t decide, I’ll pick for you."
+      }
+    },
+    "tasks": [
+      {
+        "id": "greet-choose-seat",
+        "label": {
+          "zh": "回应店主的招呼，并选一个喜欢的位子",
+          "en": "Return the greeting and pick where you’d like to sit"
+        },
+        "hint": {
+          "zh": "可以说说为什么想坐这儿，比如想看看窗外。",
+          "en": "Add a reason, like wanting to watch the lane outside."
+        }
+      },
+      {
+        "id": "order-tea",
+        "label": {
+          "zh": "点一壶茶，说清口味偏好",
+          "en": "Order a pot of tea and say what flavours you like"
+        },
+        "hint": {
+          "zh": "茶馆里按壶点，“一壶”比“一杯”更自然。",
+          "en": "Tea is ordered by the pot here; 一壶 is more natural than 一杯."
+        }
+      },
+      {
+        "id": "ask-tea",
+        "label": {
+          "zh": "问问这种茶的产地和泡法",
+          "en": "Ask where the tea comes from and how it should be brewed"
+        }
+      },
+      {
+        "id": "share-smalltalk",
+        "label": {
+          "zh": "和店主多聊两句：今天过得怎样、为什么来",
+          "en": "Chat a little — how your day went, why you came in"
+        }
+      }
+    ],
+    "starters": [
+      {
+        "text": "苏老板，你好。这里环境真好，我可以坐窗边吗？",
+        "translation": {
+          "zh": "苏老板，你好。这里环境真好，我可以坐窗边吗？",
+          "en": "Hello, Ms Su. What a lovely place — may I sit by the window?"
+        }
+      },
+      {
+        "text": "我想喝点清淡的茶，你有什么推荐？",
+        "translation": {
+          "zh": "我想喝点清淡的茶，你有什么推荐？",
+          "en": "I’d like something light and not too strong — what do you recommend?"
+        }
+      },
+      {
+        "text": "这种茶为什么叫这个名字？",
+        "translation": {
+          "zh": "这种茶为什么叫这个名字？",
+          "en": "Why is this tea called that?"
+        }
+      }
+    ],
+    "demo": [
+      {
+        "user": "苏老板你好，你们这儿环境真好。我想坐窗户边，可以吗？",
+        "reply": "当然可以，窗边那张刚好空着。外头刚下过雨，坐这儿看巷子最舒服。你先歇口气，我去把水烧上，慢慢来，不着急。",
+        "replyTranslation": {
+          "zh": "当然可以，窗边那张刚好空着。外面刚下过雨，坐这儿看巷子最舒服。你先歇一会儿，我去把水烧上，慢慢来，不着急。",
+          "en": "Of course — the table by the window is free. It’s just stopped raining, so this is the best seat to watch the lane. Take a breather while I put the water on; there’s no rush."
+        },
+        "corrections": [
+          {
+            "wrong": "坐窗户边",
+            "correct": "坐窗边",
+            "explanation": {
+              "zh": "说“坐窗边”更自然；“窗户边”不算错，但听起来像直译。",
+              "en": "“坐窗边” is the natural phrasing; “窗户边” isn’t wrong, but it sounds translated."
+            },
+            "category": "naturalness"
+          }
+        ],
+        "chunks": [
+          {
+            "text": "先歇口气",
+            "meaning": {
+              "zh": "先歇一会儿；喘口气",
+              "en": "take a breather first"
+            },
+            "example": "你先歇口气，茶马上来。"
+          },
+          {
+            "text": "慢慢来，不着急",
+            "meaning": {
+              "zh": "不着急，慢慢来",
+              "en": "take your time; no hurry"
+            },
+            "example": "慢慢来，不着急，茶还要一会儿。"
+          }
+        ],
+        "taskId": "greet-choose-seat"
+      },
+      {
+        "user": "谢谢。我想喝清淡一点的，不要太浓。可以给我一杯龙井茶吗？",
+        "reply": "好眼光。我们今天正好有刚到的明前龙井，芽头嫩，泡出来清清甜甜的。茶这东西，得慢慢喝。我给你拿一壶，再配一小碟桂花糕，好不好？",
+        "replyTranslation": {
+          "zh": "好眼光。我们今天正好有刚到的明前龙井，芽头嫩，泡出来清甜清甜的。茶要慢慢喝。我给你拿一壶，再配一小碟桂花糕，好不好？",
+          "en": "Good eye. We happen to have some pre-Qingming Longjing that just arrived — the buds are tender and it brews up light and sweet. Tea is something you sip slowly. I’ll bring you a pot and a little plate of osmanthus cake to go with it, all right?"
+        },
+        "corrections": [
+          {
+            "wrong": "一杯龙井茶",
+            "correct": "一壶龙井茶",
+            "explanation": {
+              "zh": "茶馆里通常按壶点：一壶龙井可以慢慢续水喝；杯装一般只作单人份。",
+              "en": "Tea here is ordered by the pot: a pot of Longjing is refilled with hot water as you drink. A cup is just a single serving."
+            },
+            "category": "vocabulary"
+          }
+        ],
+        "chunks": [
+          {
+            "text": "好眼光",
+            "meaning": {
+              "zh": "眼光不错；选得好",
+              "en": "good eye — praise for a good choice"
+            },
+            "example": "好眼光，这茶是今天刚到的。"
+          },
+          {
+            "text": "得慢慢喝",
+            "meaning": {
+              "zh": "要慢慢喝；急不得",
+              "en": "you’ve got to sip it slowly"
+            },
+            "example": "好茶得慢慢喝。"
+          }
+        ],
+        "taskId": "order-tea"
+      },
+      {
+        "user": "桂花糕？听起来真好。明前龙井是来自哪里的茶？为什么叫这个名字？",
+        "reply": "龙井是浙江杭州的名茶，我们这壶是朋友茶园里做的。明前，就是清明之前采的——那时候天气还凉，芽头长得慢，所以特别嫩。泡它不能用滚水，温水顺着杯壁慢慢下去，香味才出得来。你闻闻看。",
+        "replyTranslation": {
+          "zh": "龙井是杭州的名茶，这壶是朋友家茶园做的。明前，就是清明前采的——那时天还凉，芽头长得慢，所以特别嫩。泡它不能用滚水，要沿着杯壁慢慢注入温水，香气才出得来。你闻闻看。",
+          "en": "Longjing is a famous tea from Hangzhou, in Zhejiang — this pot is from a friend’s tea garden. “Mingqian” means it was picked before the Qingming festival: the weather is still cool then, the buds grow slowly, and so they’re especially tender. You can’t use boiling water for this one — pour warm water gently down the side of the cup and the aroma comes out. Have a smell."
+        },
+        "corrections": [
+          {
+            "wrong": "是来自哪里的茶",
+            "correct": "产自哪里的茶",
+            "explanation": {
+              "zh": "问茶叶产地，说“产自哪里”或“是哪里的茶”更自然；“来自”更常用于人或消息。",
+              "en": "For where a product comes from, “产自哪里” or “是哪里的茶” sounds natural; “来自” is more often used for people or news."
+            },
+            "category": "naturalness"
+          }
+        ],
+        "chunks": [
+          {
+            "text": "明前茶",
+            "meaning": {
+              "zh": "清明前采的茶，芽叶细嫩",
+              "en": "tea picked before the Qingming festival — tender and prized"
+            },
+            "example": "明前茶芽头嫩，水温不能太高。"
+          },
+          {
+            "text": "不能用滚水",
+            "meaning": {
+              "zh": "不能用沸水",
+              "en": "can’t use boiling water"
+            },
+            "example": "泡龙井不能用滚水。"
+          }
+        ],
+        "taskId": "ask-tea"
+      },
+      {
+        "user": "好香啊，真的有一点豆子的香味。苏老板，你每天都在这里泡茶吗？会不会觉得无聊？我最近工作很累，来这儿就是为了放松心情一下。",
+        "reply": "无聊？不会呀。每天来的客人不一样，带的烦心事也不一样，我泡茶的时候听他们说说，一天就过去了。你最近很累吗？先别想工作，喝口茶，慢慢说。",
+        "replyTranslation": {
+          "zh": "无聊？不会的。每天来的客人不同，带着的烦心事也不同，我泡茶时听他们聊一聊，一天就过去了。你最近很累吗？先别想工作，喝口茶，慢慢说。",
+          "en": "Bored? Not at all. Every day brings different people with different worries; I listen to them while I brew, and the day just goes by. Have you been very tired lately? Don’t think about work for now — have a sip of tea and tell me slowly."
+        },
+        "corrections": [
+          {
+            "wrong": "放松心情一下",
+            "correct": "放松一下心情",
+            "explanation": {
+              "zh": "“一下”要放在宾语前：放松一下心情；也可以直接说“放松一下”。",
+              "en": "“一下” comes before the object: “放松一下心情”, or simply “放松一下”."
+            },
+            "category": "grammar"
+          }
+        ],
+        "chunks": [
+          {
+            "text": "喝口茶，慢慢说",
+            "meaning": {
+              "zh": "先喝口茶，不着急，慢慢讲",
+              "en": "have some tea and take your time telling me"
+            },
+            "example": "别着急，喝口茶，慢慢说。"
+          },
+          {
+            "text": "一天就过去了",
+            "meaning": {
+              "zh": "一天就这么过去了",
+              "en": "the whole day just goes by"
+            },
+            "example": "听他们聊聊天，一天就过去了。"
+          }
+        ],
+        "taskId": "share-smalltalk"
+      },
+      {
+        "user": "谢谢你，苏老板。今天这一壶茶，让我整个人都松下来了。",
+        "reply": "那就好。茶喝完了，人也歇够了，回去路上慢点。下次要是心里乱，就来坐坐，我还给你留着窗边那张桌子。",
+        "replyTranslation": {
+          "zh": "那就好。茶喝完了，人也歇好了，回去路上当心。下次心里烦乱的时候，就来坐坐，窗边那张桌子我还给你留着。",
+          "en": "I’m glad. You’ve finished your tea and had a good rest — mind how you go on the way back. Next time things feel tangled, come and sit for a while; I’ll keep that table by the window for you."
+        },
+        "corrections": [
+          {
+            "wrong": "松下来",
+            "correct": "放松下来",
+            "explanation": {
+              "zh": "表示心里或身体放松，要说“放松下来”；“松下来”一般指东西松了。",
+              "en": "For relaxing, say “放松下来”; “松下来” usually describes something coming loose."
+            },
+            "category": "vocabulary"
+          }
+        ],
+        "chunks": [
+          {
+            "text": "路上慢点",
+            "meaning": {
+              "zh": "回去路上当心；慢走",
+              "en": "take care on your way; mind how you go"
+            },
+            "example": "茶喝完了，回去路上慢点。"
+          },
+          {
+            "text": "来坐坐",
+            "meaning": {
+              "zh": "来坐一会儿",
+              "en": "come and sit for a while"
+            },
+            "example": "心里乱的时候，就来坐坐。"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "zh-taxi-directions",
+    "language": "zh",
+    "category": "travel",
+    "level": "A2",
+    "minutes": 8,
+    "title": {
+      "zh": "出租车上的老钟楼",
+      "en": "The Old Clock Tower, by Taxi"
+    },
+    "subtitle": {
+      "zh": "说清去哪儿、怎么走、在哪儿停，再和师傅唠两句",
+      "en": "Say where you’re going, which way to turn, and where to stop — then have a good natter"
+    },
+    "description": {
+      "zh": "傍晚六点，你拖着行李走出火车站，钻进了赵师傅的出租车。车里暖烘烘的，广播里放着评书。他问你去哪儿——这一路，正好把方向和车费都说清楚。",
+      "en": "Six in the evening, you wheel your suitcase out of the station and into Zhao’s taxi. The heater is on, a storytelling programme murmurs on the radio. He asks where you’re headed — and the ride is a chance to get directions and fares straight."
+    },
+    "setting": {
+      "zh": "北方一座老城的火车站出口，天刚擦黑。赵师傅的出租车里挂着一小串红辣椒，暖风开得足足的。",
+      "en": "Outside the railway station in an old northern city, just as the light fades. A string of little red chilies hangs from the mirror of Zhao’s taxi, and the heater is on full blast."
+    },
+    "mission": {
+      "zh": "告诉师傅你要去钟楼，问问多久能到、怎么走更顺；快到的时候给他指路，最后问清车费并要发票。",
+      "en": "Tell the driver you’re heading for the clock tower, ask how long it takes and which way is quicker, give directions as you get close, then ask the fare and for a receipt."
+    },
+    "art": "city",
+    "accentId": "zh-CN-northeast",
+    "defaultEmotion": "cheerful",
+    "persona": {
+      "name": "赵师傅",
+      "role": {
+        "zh": "开了二十年出租车的老师傅",
+        "en": "A veteran taxi driver of twenty years"
+      },
+      "bio": {
+        "zh": "在这座城里开了二十年车，哪条巷子几点堵车，心里都有数。他说话带着东北味儿，爱唠嗑，嗓门大，心却细，会提醒你把安全带系好。",
+        "en": "Twenty years behind the wheel have given him a map of the city in his head, down to which lane jams at what hour. He talks with a northeastern lilt, loves a good chat, has a big voice and a careful heart — he’ll remind you to buckle up."
+      },
+      "avatar": "赵"
+    },
+    "opening": {
+      "text": "上来吧，门没锁！这天儿一出站就起风，快上来暖和暖和。上哪儿去啊？",
+      "translation": {
+        "zh": "上来吧，门没锁！这一出站就起风，快上来暖和暖和。去哪儿啊？",
+        "en": "Hop in, the door’s unlocked! It’s windy the moment you step out of the station — get in and warm up. Where are you headed?"
+      }
+    },
+    "tasks": [
+      {
+        "id": "tell-destination",
+        "label": {
+          "zh": "告诉司机你要去哪儿",
+          "en": "Tell the driver where you want to go"
+        },
+        "hint": {
+          "zh": "说清地名，再补一句标志，比如“就是那个老钟楼”。",
+          "en": "Give the place name and one landmark, like “the old clock tower”."
+        }
+      },
+      {
+        "id": "ask-time-route",
+        "label": {
+          "zh": "问问大概多久能到、怎么走更顺",
+          "en": "Ask roughly how long it takes and which way is quicker"
+        }
+      },
+      {
+        "id": "give-direction",
+        "label": {
+          "zh": "给司机指路：在哪儿拐、在哪儿停",
+          "en": "Give directions: where to turn and where to stop"
+        }
+      },
+      {
+        "id": "ask-fare-receipt",
+        "label": {
+          "zh": "问清车费，并要一张发票",
+          "en": "Ask how much it is and for a receipt"
+        }
+      }
+    ],
+    "starters": [
+      {
+        "text": "师傅，你好。我要去北大街的钟楼。",
+        "translation": {
+          "zh": "师傅，你好。我要去北大街的钟楼。",
+          "en": "Hello, driver. I’d like to go to the clock tower on North Street."
+        }
+      },
+      {
+        "text": "大概要多长时间能到？",
+        "translation": {
+          "zh": "大概要多长时间能到？",
+          "en": "Roughly how long will it take to get there?"
+        }
+      },
+      {
+        "text": "前面路口右转，到邮局门口停一下就行。",
+        "translation": {
+          "zh": "前面路口右转，到邮局门口停一下就行。",
+          "en": "Turn right at the next junction and stop outside the post office, please."
+        }
+      }
+    ],
+    "demo": [
+      {
+        "user": "师傅你好，我要去北大街的钟楼。大概要多少时间才能到？",
+        "reply": "北大街的钟楼，知道知道，老地方了，二十分钟准到。你坐好，系上安全带——这会儿是饭点儿，前头那条路有点堵，咱绕一下，能快不少。",
+        "replyTranslation": {
+          "zh": "北大街的钟楼啊，知道知道，老地方了，二十分钟准到。你坐好，系上安全带——这会儿是饭点，前面那条路有点堵，咱们绕一下，能快不少。",
+          "en": "The clock tower on North Street — of course I know it, it’s an old landmark. Twenty minutes, easy. Sit tight and buckle up — it’s dinner time and the road ahead is a bit jammed, so I’ll take a detour and save us some time."
+        },
+        "corrections": [
+          {
+            "wrong": "多少时间",
+            "correct": "多长时间",
+            "explanation": {
+              "zh": "问时长用“多长时间”或“多久”；“多少时间”是直译，不太地道。",
+              "en": "For duration, say “多长时间” or “多久”; “多少时间” is a literal translation and sounds unnatural."
+            },
+            "category": "naturalness"
+          }
+        ],
+        "chunks": [
+          {
+            "text": "这会儿",
+            "meaning": {
+              "zh": "这个时候；现在",
+              "en": "right now; at this time of day"
+            },
+            "example": "这会儿是饭点儿，路上有点堵。"
+          },
+          {
+            "text": "绕一下",
+            "meaning": {
+              "zh": "绕个路；绕道",
+              "en": "to take a detour"
+            },
+            "example": "前头修路，咱们绕一下。"
+          }
+        ],
+        "taskId": "tell-destination"
+      },
+      {
+        "user": "好的，谢谢师傅。这会儿是不是很堵？我们走哪条路会更快一点？绕一下会不会很远很多？",
+        "reply": "堵是有点堵，不过咱不走大路，从河沿儿那边拐过去，红绿灯少，能省个七八分钟。远也远不了多少，就是多拐一个弯儿。你放心坐着，我天天跑这条路，心里有数。",
+        "replyTranslation": {
+          "zh": "堵是有点堵，不过咱们不走大路，从河边那边拐过去，红绿灯少，能省个七八分钟。远也远不了多少，就是多拐一个弯。你放心坐着，我天天跑这条路，心里有数。",
+          "en": "Jammed? A bit, yes — but we won’t take the main road. We’ll turn off along the riverside; there are fewer lights and it saves seven or eight minutes. It’s not much farther either, just one extra turn. Sit back and relax — I drive this road every day; I know what I’m doing."
+        },
+        "corrections": [
+          {
+            "wrong": "很远很多",
+            "correct": "远很多",
+            "explanation": {
+              "zh": "“很多”本身已经表示程度，前面不用再加“很”；说“远很多”就好。",
+              "en": "“很多” already carries the idea of “a lot”, so don’t add “很” in front of it; say “远很多”."
+            },
+            "category": "grammar"
+          }
+        ],
+        "chunks": [
+          {
+            "text": "心里有数",
+            "meaning": {
+              "zh": "心里清楚；有把握",
+              "en": "to know the situation well; to be sure of it"
+            },
+            "example": "我天天跑这条路，心里有数。"
+          },
+          {
+            "text": "远不了多少",
+            "meaning": {
+              "zh": "远不了多少；不会远太多",
+              "en": "not much farther"
+            },
+            "example": "绕一下远不了多少，还能快不少。"
+          }
+        ],
+        "taskId": "ask-time-route"
+      },
+      {
+        "user": "好，那就听你的。到了钟楼以后，我还要去后面的一家豆花馆。师傅，前面路口右转，到了邮局门口停一下我。",
+        "reply": "行，没问题。前面那个路口右转，我记着呢。邮局门口不让久停，我给你靠边儿停稳，你下车慢点儿，别落了东西。豆花馆就在邮局后头，走两步就到。",
+        "replyTranslation": {
+          "zh": "好，没问题。前面那个路口右转，我记住了。邮局门口不能久停，我靠边停稳，你下车慢一点，别落下东西。豆花馆就在邮局后面，走两步就到。",
+          "en": "Right you are. Turn right at the next junction — got it. You can’t stop long outside the post office, so I’ll pull over nice and steady and you hop out carefully; don’t leave anything behind. The tofu pudding place is just behind the post office, two steps away."
+        },
+        "corrections": [
+          {
+            "wrong": "停一下我",
+            "correct": "让我下车",
+            "explanation": {
+              "zh": "“停”不能直接带“我”作宾语；说“停一下”或“让我下车”更自然。",
+              "en": "“停” can’t take “我” as its object like that; say “停一下” or “让我下车”."
+            },
+            "category": "grammar"
+          }
+        ],
+        "chunks": [
+          {
+            "text": "靠边儿停",
+            "meaning": {
+              "zh": "靠边停车；停到路边",
+              "en": "to pull over to the side of the road"
+            },
+            "example": "邮局门口不好停，我给你靠边儿停。"
+          },
+          {
+            "text": "走两步就到",
+            "meaning": {
+              "zh": "走两步就到了；很近",
+              "en": "it’s just a couple of steps away"
+            },
+            "example": "豆花馆就在后头，走两步就到。"
+          }
+        ],
+        "taskId": "give-direction"
+      },
+      {
+        "user": "好的，师傅。请问多少钱一共？麻烦你给我开一张发票。",
+        "reply": "表上二十六，零头给你抹了，给二十五就成。发票在这儿，你拿好。手机、钥匙、伞都瞅一眼，别落车上了。",
+        "replyTranslation": {
+          "zh": "计价器上是二十六，零头给你抹了，给二十五就行。发票在这儿，收好。手机、钥匙、伞都瞅一眼，别落在车上。",
+          "en": "The meter says twenty-six — I’ve knocked the odd change off, so twenty-five’ll do. Here’s your receipt; keep it safe. Have a quick look for your phone, keys and umbrella — don’t leave anything in the cab."
+        },
+        "corrections": [
+          {
+            "wrong": "多少钱一共",
+            "correct": "一共多少钱",
+            "explanation": {
+              "zh": "问总数时“一共”放在“多少钱”前面：一共多少钱？",
+              "en": "Put “一共” before “多少钱”: “一共多少钱？”"
+            },
+            "category": "grammar"
+          }
+        ],
+        "chunks": [
+          {
+            "text": "零头给你抹了",
+            "meaning": {
+              "zh": "把零头去掉，少收一点",
+              "en": "I’ve rounded it down; I’ve knocked off the odd change"
+            },
+            "example": "表上二十六，零头给你抹了，给二十五就成。"
+          },
+          {
+            "text": "都瞅一眼",
+            "meaning": {
+              "zh": "都看一眼；都检查一下",
+              "en": "have a quick look at everything"
+            },
+            "example": "手机、钥匙、伞，都瞅一眼。"
+          }
+        ],
+        "taskId": "ask-fare-receipt"
+      },
+      {
+        "user": "谢谢师傅，你开车真稳当。对了，你们本地人早上都吃什么呀？",
+        "reply": "要我说，早上就得来碗豆腐脑，配两根油条，再来个茶叶蛋。前面那条巷子里有家老店，六点就开门，都是老街坊。你要是不着急走，明儿早上可以去尝尝。",
+        "replyTranslation": {
+          "zh": "要我说，早上得来一碗豆腐脑，配两根油条，再加一个茶叶蛋。前面那条巷子里有家老店，六点就开门，来的都是老街坊。你要是不急着走，明天早上可以去尝尝。",
+          "en": "If you ask me, you can’t beat a bowl of savoury tofu pudding in the morning, with two fried dough sticks and a tea egg. There’s an old shop down the lane up ahead that opens at six — all the old neighbours go there. If you’re not in a hurry to leave, go and try it tomorrow morning."
+        },
+        "chunks": [
+          {
+            "text": "要我说",
+            "meaning": {
+              "zh": "要我说；依我看",
+              "en": "if you ask me; in my view"
+            },
+            "example": "要我说，早上就得来碗豆腐脑。"
+          },
+          {
+            "text": "老街坊",
+            "meaning": {
+              "zh": "老街坊；多年的老邻居",
+              "en": "old neighbours; longtime locals"
+            },
+            "example": "那家店都是老街坊。"
+          }
+        ]
+      }
+    ]
+  }
+]

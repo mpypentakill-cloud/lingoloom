@@ -1,0 +1,2439 @@
+[
+  {
+    "id": "en-windowsill-tomato",
+    "language": "en",
+    "accentId": "en-GB",
+    "type": "video",
+    "level": "A1",
+    "title": "The Tomato on the Windowsill",
+    "subtitle": {
+      "zh": "窗台上的番茄 · 一个关于等待、浇水和一颗番茄变红的小视频",
+      "en": "A tiny video about waiting, watering and one tomato turning red"
+    },
+    "summary": {
+      "zh": "一段安静的窗台日记：用一般现在时说说浇水、晒太阳和等一颗番茄慢慢变红的小事，句子短、重复多，A1 也能轻松听完。",
+      "en": "A quiet windowsill diary for practising the present simple — watering, waiting and one tomato slowly turning red — with short sentences and gentle repetition that make it easy going for A1."
+    },
+    "durationMin": 3,
+    "topics": [
+      "daily",
+      "nature",
+      "food"
+    ],
+    "art": "garden",
+    "featured": true,
+    "credit": "LingoLoom Original · 原创",
+    "segments": [
+      {
+        "text": "This is my kitchen window. It faces south, so the afternoon sun lands right here. In March, I plant one small tomato seed in a red pot.",
+        "translations": {
+          "zh": "这是我厨房的窗。窗户朝南，下午的阳光正好落在这儿。三月，我在一只红陶盆里种下一颗小小的番茄种子。",
+          "en": "This is my kitchen window. It faces south, so the afternoon sun lands right here. In March, I plant one small tomato seed in a red pot."
+        },
+        "glossary": {
+          "faces south": {
+            "zh": "朝南（窗户的朝向）",
+            "en": "looks towards the south"
+          }
+        }
+      },
+      {
+        "text": "Every morning I fill a blue jug with water. I say good morning to the pot, and I water the soil. Not too much — just enough.",
+        "translations": {
+          "zh": "每天早上，我把蓝色水壶灌满，跟花盆道一声早安，再给泥土浇水。不多，刚刚好。",
+          "en": "Every morning I fill a blue jug with water. I say good morning to the pot, and I water the soil. Not too much — just enough."
+        },
+        "glossary": {
+          "soil": {
+            "zh": "泥土；土壤",
+            "en": "the earth that plants grow in"
+          }
+        }
+      },
+      {
+        "text": "For three weeks, nothing happens. The soil looks like chocolate cake. Then one morning — two tiny green leaves.",
+        "translations": {
+          "zh": "有三个星期，什么也没发生。泥土看起来像巧克力蛋糕。然后，一天早上——两片小小的绿叶。",
+          "en": "For three weeks, nothing happens. The soil looks like chocolate cake. Then one morning — two tiny green leaves."
+        }
+      },
+      {
+        "text": "In May, a yellow flower opens. I touch it with a paintbrush, very gently. Bees are busy, but this flower lives on the third floor.",
+        "translations": {
+          "zh": "五月，一朵黄色的小花开了。我用画笔轻轻碰了碰它。蜜蜂都忙着呢，可这朵花开在三楼。",
+          "en": "In May, a yellow flower opens. I touch it with a paintbrush, very gently. Bees are busy, but this flower lives on the third floor."
+        },
+        "glossary": {
+          "paintbrush": {
+            "zh": "画笔；小刷子",
+            "en": "a small brush used for painting"
+          }
+        },
+        "note": {
+          "zh": "番茄花自带雄蕊和雌蕊，轻轻摇一摇花枝通常就能授粉。在三楼没有蜜蜂帮忙，用画笔碰一碰是个温和的小办法。",
+          "en": "A tomato flower has both male and female parts, so a gentle shake is often enough to pollinate it. On a third-floor windowsill there are no bees to help, and a paintbrush is a gentle stand-in."
+        }
+      },
+      {
+        "text": "Then the tomatoes come. First they are green and hard. Then one turns orange. Then — red! Only one, but it is mine.",
+        "translations": {
+          "zh": "接着，番茄长出来了。起初又绿又硬，后来有一颗变成橙色，再后来——红了！只有一颗，但它是我的。",
+          "en": "Then the tomatoes come. First they are green and hard. Then one turns orange. Then — red! Only one, but it is mine."
+        }
+      },
+      {
+        "text": "On Sunday, I pick it and cut it in half. My neighbour, Mrs. Ellis, brings warm bread. We eat the tomato on the steps, with salt. It tastes like summer.",
+        "translations": {
+          "zh": "星期天，我把它摘下来，切成两半。邻居埃利斯太太带来热面包。我们坐在门前台阶上，撒点盐，把番茄吃掉。它有夏天的味道。",
+          "en": "On Sunday, I pick it and cut it in half. My neighbour, Mrs. Ellis, brings warm bread. We eat the tomato on the steps, with salt. It tastes like summer."
+        },
+        "glossary": {
+          "steps": {
+            "zh": "门前的台阶",
+            "en": "the small stairs outside a door"
+          }
+        },
+        "note": {
+          "zh": "“taste like + 名词”表示“尝起来像……”：It tastes like summer. 注意 like 后面接名词，不接形容词。",
+          "en": "'Taste like + noun' compares a flavour to something: It tastes like summer. Notice that 'like' is followed by a noun, not an adjective."
+        }
+      }
+    ],
+    "keyPhrases": [
+      {
+        "text": "faces south",
+        "meaning": {
+          "zh": "朝南",
+          "en": "looks towards the south"
+        },
+        "example": "Our bedroom faces south, so it's warm in the morning."
+      },
+      {
+        "text": "just enough",
+        "meaning": {
+          "zh": "刚刚好；不多不少",
+          "en": "exactly the right amount"
+        },
+        "example": "Add a little salt — just enough to bring out the flavour."
+      },
+      {
+        "text": "It tastes like summer.",
+        "meaning": {
+          "zh": "它有夏天的味道。",
+          "en": "It tastes the way summer feels."
+        },
+        "example": "This soup tastes like my grandmother's kitchen."
+      }
+    ]
+  },
+  {
+    "id": "en-typewriter-doctor",
+    "language": "en",
+    "accentId": "en-IN",
+    "type": "video",
+    "level": "B1",
+    "title": "The Typewriter Doctor",
+    "subtitle": {
+      "zh": "打字机医生 · 班加罗尔一条小巷里，一间比公交车门还窄的修理铺",
+      "en": "A short film about ink, oil and the last repair shop on a Bengaluru lane"
+    },
+    "summary": {
+      "zh": "在班加罗尔的小巷里，米拉守着一间修打字机的小铺，修好的不只是机器，还有别人舍不得丢掉的记忆——B1 级短视频，练习描述手艺、故障和一句让人记住的话。",
+      "en": "On a lane in Bengaluru, Meera keeps a typewriter repair shop alive, mending not just machines but the things people aren't ready to let go of — a B1 short film for describing craft, faults and the sound of a good sentence."
+    },
+    "durationMin": 5,
+    "topics": [
+      "work",
+      "culture",
+      "arts",
+      "technology"
+    ],
+    "art": "studio",
+    "credit": "LingoLoom Original · 原创",
+    "segments": [
+      {
+        "text": "Tucked between a tailor's shop and a stationery stall in Bengaluru is a workshop no wider than a bus door. Inside, Meera sits at a bench covered in screws, ribbons and the soft smell of machine oil.",
+        "translations": {
+          "zh": "班加罗尔一条巷子里，一间比公交车门还窄的铺子夹在裁缝店和文具摊之间。米拉坐在工作台前，桌上摆满螺丝、色带，空气里有机器油淡淡的香味。",
+          "en": "Tucked between a tailor's shop and a stationery stall in Bengaluru is a workshop no wider than a bus door. Inside, Meera sits at a bench covered in screws, ribbons and the soft smell of machine oil."
+        },
+        "glossary": {
+          "tucked between": {
+            "zh": "夹在……之间；藏在……里",
+            "en": "squeezed into a small space between two things"
+          }
+        }
+      },
+      {
+        "text": "People ask me, ‘Who uses a typewriter now?’ I say: poets, lawyers, grandparents, and anyone who likes to hear a thought land on paper. The keys are slow, so the words have time to be honest.",
+        "translations": {
+          "zh": "总有人问我：“现在谁还用打字机啊？”我说：诗人、律师、祖父母，还有所有喜欢听一个念头落在纸上的声音的人。按键很慢，所以话有时间变得诚实。",
+          "en": "People ask me, ‘Who uses a typewriter now?’ I say: poets, lawyers, grandparents, and anyone who likes to hear a thought land on paper. The keys are slow, so the words have time to be honest."
+        },
+        "glossary": {
+          "land on paper": {
+            "zh": "落在纸上（指想法被写下来）",
+            "en": "arrive on the page; get written down"
+          }
+        },
+        "note": {
+          "zh": "英语里，声音、笑话或念头都可以“land”（落地、奏效）：The joke landed well.（这个笑话反响不错。）这里 a thought lands on paper，是说念头终于落到了纸上。",
+          "en": "In English, a sound, a joke or an idea can 'land' — meaning it arrives and has an effect: The joke landed well. Here, a thought lands on paper: it finally gets written down."
+        },
+        "speaker": "A"
+      },
+      {
+        "text": "Meera learned the trade from her father, who repaired machines for government offices. When the offices went digital, he thought the work was finished. She disagreed.",
+        "translations": {
+          "zh": "米拉的手艺是跟父亲学的。父亲以前替政府机关修打字机。机关都换了电脑以后，他以为这行完了。她却不这么想。",
+          "en": "Meera learned the trade from her father, who repaired machines for government offices. When the offices went digital, he thought the work was finished. She disagreed."
+        }
+      },
+      {
+        "text": "A customer brings in a machine wrapped in a grey cloth. ‘This was my mother's,’ he says. ‘She typed every letter to my father when he worked abroad. Now the “e” sticks — and I'd love to type a letter to my own daughter on it.’",
+        "translations": {
+          "zh": "一位顾客送来一台用灰布包着的机器。“这是我母亲的，”他说，“父亲在国外工作那几年，她给他写的每封信都是用这台打的。现在字母‘e’会卡住——我想用它给我女儿打一封信。”",
+          "en": "A customer brings in a machine wrapped in a grey cloth. ‘This was my mother's,’ he says. ‘She typed every letter to my father when he worked abroad. Now the “e” sticks — and I'd love to type a letter to my own daughter on it.’"
+        },
+        "glossary": {
+          "sticks": {
+            "zh": "卡住；按下去弹不回来",
+            "en": "gets stuck and won't move freely"
+          }
+        },
+        "speaker": "B"
+      },
+      {
+        "text": "Meera opens the machine like a book. She cleans the typebars with a brush, tests each key on a sheet of yellow paper. Click. Click. Clack. Then she smiles and turns the paper around.",
+        "translations": {
+          "zh": "米拉像翻书一样打开机器。她用刷子清理字锤，在黄纸上逐个试键。嗒。嗒。咔嗒。然后她笑了，把纸转过来。",
+          "en": "Meera opens the machine like a book. She cleans the typebars with a brush, tests each key on a sheet of yellow paper. Click. Click. Clack. Then she smiles and turns the paper around."
+        },
+        "glossary": {
+          "typebars": {
+            "zh": "字锤（打字机里敲击色带的金属杆）",
+            "en": "the metal arms that strike the ribbon"
+          }
+        },
+        "note": {
+          "zh": "click、clack 都是拟声词：click 轻而脆，clack 更沉，像木头或金属相撞。英语里很多机器声都有专门的说法，读的时候不妨把声音演出来。",
+          "en": "Click and clack are sound words: 'click' is light and sharp, while 'clack' is heavier, like wood or metal hitting metal. English has a sound word for almost every machine — try acting them out as you read."
+        }
+      },
+      {
+        "text": "‘People call this nostalgia,’ Meera says, wiping her hands on a rag. ‘I call it good work that somebody still needs. My father's tools are in my hands now — and that is enough.’",
+        "translations": {
+          "zh": "“有人说这是怀旧，”米拉一边用抹布擦手一边说，“我说，这是至今仍有人需要的好手艺。父亲留下的工具现在在我手里——这就够了。”",
+          "en": "‘People call this nostalgia,’ Meera says, wiping her hands on a rag. ‘I call it good work that somebody still needs. My father's tools are in my hands now — and that is enough.’"
+        },
+        "speaker": "A"
+      }
+    ],
+    "keyPhrases": [
+      {
+        "text": "tucked between",
+        "meaning": {
+          "zh": "夹在……之间；藏在……里",
+          "en": "squeezed into a small space between two things"
+        },
+        "example": "The café is tucked between a bookshop and a bakery."
+      },
+      {
+        "text": "The keys are slow, so the words have time to be honest.",
+        "meaning": {
+          "zh": "按键很慢，所以话有时间变得诚实。",
+          "en": "A line about how a slower way of writing can make what you say more truthful."
+        }
+      },
+      {
+        "text": "good work that somebody still needs",
+        "meaning": {
+          "zh": "至今仍有人需要的好手艺",
+          "en": "useful craft that still has a place today"
+        },
+        "example": "Repairing radios is good work that somebody still needs."
+      }
+    ]
+  },
+  {
+    "id": "en-tiny-rituals",
+    "language": "en",
+    "accentId": "en-US",
+    "type": "podcast",
+    "level": "A2",
+    "title": "The Tiny Rituals Club",
+    "subtitle": {
+      "zh": "小小仪式俱乐部 · 一期关于“把一天过成自己的”的轻松播客",
+      "en": "A mellow podcast about the small habits that make a day feel like yours"
+    },
+    "summary": {
+      "zh": "梅娅和乔纳聊他们那些“没什么用”的小习惯——第一口茶、给植物道早安、把手机放进包里吃午饭——A2 级日常口语，很适合练习接话、追问和随口回应。",
+      "en": "Maya and Jonah trade tiny, 'useless' rituals — the first sip of tea, saying good morning to a plant, putting the phone away at lunch — in A2 everyday listening for natural reactions, follow-up questions and the art of the quick reply."
+    },
+    "durationMin": 4,
+    "topics": [
+      "daily",
+      "health",
+      "culture"
+    ],
+    "art": "cafe",
+    "credit": "LingoLoom Original · 原创",
+    "segments": [
+      {
+        "speaker": "A",
+        "text": "Welcome back to The Tiny Rituals Club. I'm Maya, and today I want to talk about the things we do every day that nobody would miss — except us.",
+        "translations": {
+          "zh": "欢迎回到《小小仪式俱乐部》。我是梅娅。今天想聊聊那些我们每天都做、别人根本不会在意的小事——除了我们自己。",
+          "en": "Welcome back to The Tiny Rituals Club. I'm Maya, and today I want to talk about the things we do every day that nobody would miss — except us."
+        }
+      },
+      {
+        "speaker": "B",
+        "text": "I'll go first. Every morning, before I check my phone, I open the kitchen window and listen for exactly ten seconds. Birds, a bus, someone's kettle. Then I'm allowed to look at the news.",
+        "translations": {
+          "zh": "我先来。每天早上，看手机之前，我会打开厨房窗户，什么也不干，只听十秒钟。鸟叫、公交车、谁家的水壶。听完，我才允许自己看新闻。",
+          "en": "I'll go first. Every morning, before I check my phone, I open the kitchen window and listen for exactly ten seconds. Birds, a bus, someone's kettle. Then I'm allowed to look at the news."
+        },
+        "glossary": {
+          "kettle": {
+            "zh": "水壶（烧水用的）",
+            "en": "a container for boiling water"
+          }
+        },
+        "note": {
+          "zh": "“I'll go first.” 是自告奋勇打头阵的自然说法。这里的 I'll 不是提前计划好的，而是说话当下做的决定——英语里当场决定要做某事，常用 will。",
+          "en": "'I'll go first' is a natural way to volunteer to start. The 'I'll' here is a decision made right now, not a plan made earlier — English often uses 'will' for decisions made at the moment of speaking."
+        }
+      },
+      {
+        "speaker": "A",
+        "text": "Ten seconds? That's it? I love that. Mine is stranger. I say good morning to the basil on my windowsill. Out loud. If it's a good day, I add, ‘You look taller.’",
+        "translations": {
+          "zh": "十秒？就十秒？我喜欢。我的更怪。我会跟窗台上的罗勒说早安，出声的那种。要是心情好，还会补一句：“你今天好像长高了。”",
+          "en": "Ten seconds? That's it? I love that. Mine is stranger. I say good morning to the basil on my windowsill. Out loud. If it's a good day, I add, ‘You look taller.’"
+        },
+        "glossary": {
+          "out loud": {
+            "zh": "出声地；说出来（不是只在心里想）",
+            "en": "audibly, not just inside your head"
+          }
+        }
+      },
+      {
+        "speaker": "B",
+        "text": "Does it work? Does the basil grow faster?",
+        "translations": {
+          "zh": "有用吗？罗勒会长得快一点？",
+          "en": "Does it work? Does the basil grow faster?"
+        }
+      },
+      {
+        "speaker": "A",
+        "text": "Honestly? No. But for eight seconds, I'm talking to something that doesn't want anything from me. That's worth something.",
+        "translations": {
+          "zh": "说实话？并没有。可那八秒钟里，我在跟一个不图我什么的东西说话。这就挺值。",
+          "en": "Honestly? No. But for eight seconds, I'm talking to something that doesn't want anything from me. That's worth something."
+        }
+      },
+      {
+        "speaker": "B",
+        "text": "Okay, you've convinced me. I'm going to add one: at lunch, I put my phone in my bag and eat at the table like a person. No screen. Just me and my sandwich. It's only twenty minutes, but the afternoon feels longer.",
+        "translations": {
+          "zh": "行，你说服我了。我也要加一条：午饭时把手机放进包里，像个人一样坐在桌前吃。不看屏幕，只有我和我的三明治。也就二十分钟，可整个下午都像变长了。",
+          "en": "Okay, you've convinced me. I'm going to add one: at lunch, I put my phone in my bag and eat at the table like a person. No screen. Just me and my sandwich. It's only twenty minutes, but the afternoon feels longer."
+        },
+        "glossary": {
+          "like a person": {
+            "zh": "像个正常人一样（带点自嘲的玩笑）",
+            "en": "properly, like a normal human — said half-jokingly"
+          }
+        },
+        "note": {
+          "zh": "“eat at the table like a person” 是半开玩笑的自嘲：好像不看手机吃饭才算“正常人”。这种说法适合朋友闲聊，正式场合别用。",
+          "en": "'Eat at the table like a person' is a half-joking way of saying 'properly'. It's perfect for friendly chat — just don't use it in a formal email."
+        }
+      },
+      {
+        "speaker": "A",
+        "text": "That's a good one. So this week, listeners: pick one tiny ritual and do it on purpose. Not to be better at anything — just to notice you're here. That's the club. Same time next week.",
+        "translations": {
+          "zh": "这个好。那这周，听众朋友们：挑一件小事，有意识地做一次。不为了变得更厉害——只是为了提醒自己：你在。这就是我们的小俱乐部。下周同一时间见。",
+          "en": "That's a good one. So this week, listeners: pick one tiny ritual and do it on purpose. Not to be better at anything — just to notice you're here. That's the club. Same time next week."
+        },
+        "glossary": {
+          "on purpose": {
+            "zh": "有意识地；特意地",
+            "en": "deliberately, not by accident"
+          }
+        }
+      }
+    ],
+    "keyPhrases": [
+      {
+        "text": "I'll go first.",
+        "meaning": {
+          "zh": "我先来。",
+          "en": "A friendly way to volunteer to speak or act first."
+        },
+        "example": "Someone has to share bad news, so I'll go first."
+      },
+      {
+        "text": "Does it work?",
+        "meaning": {
+          "zh": "这有用吗？管用吗？",
+          "en": "Ask whether a habit or method actually produces a result."
+        },
+        "example": "You drink warm water before breakfast? Does it work?"
+      },
+      {
+        "text": "That's worth something.",
+        "meaning": {
+          "zh": "这就挺值了。",
+          "en": "That has real value, even if it's small."
+        },
+        "example": "I only read five pages a day, but that's worth something."
+      }
+    ]
+  },
+  {
+    "id": "en-long-way-home",
+    "language": "en",
+    "accentId": "en-IE",
+    "type": "podcast",
+    "level": "C1",
+    "title": "The Long Way Home",
+    "subtitle": {
+      "zh": "绕远路回家 · 一位爱尔兰老人和他从来不肯走快的那条路",
+      "en": "An Irish uncle on why the back road home was always the best part of the day"
+    },
+    "summary": {
+      "zh": "主持人与退休邮差德克兰聊“绕远路回家”：河边的石墙、六月的天光，还有那些急不得的事——C1 级，适合细听爱尔兰英语的节奏、说法和一句值得抄下来的结尾。",
+      "en": "A host and a retired postman talk about taking the back road home — stone walls, June light and the things that can't be rushed — in C1 listening for rhythm, idiom and the music of Irish English, plus one closing line worth keeping."
+    },
+    "durationMin": 6,
+    "topics": [
+      "culture",
+      "relationships",
+      "daily",
+      "nature"
+    ],
+    "art": "tea",
+    "featured": true,
+    "credit": "LingoLoom Original · 原创",
+    "segments": [
+      {
+        "speaker": "A",
+        "text": "Declan, you walked the same road home from school for twelve years. Most children would have taken the shortcut. You never did. Why not?",
+        "translations": {
+          "zh": "德克兰，从学校回家那条路，你走了十二年。换了别的孩子，早就抄近道了。你从来没有。为什么？",
+          "en": "Declan, you walked the same road home from school for twelve years. Most children would have taken the shortcut. You never did. Why not?"
+        },
+        "glossary": {
+          "shortcut": {
+            "zh": "近道；捷径",
+            "en": "a shorter route than the usual one"
+          }
+        }
+      },
+      {
+        "speaker": "B",
+        "text": "Ah, the shortcut was for people in a hurry, and I was never in a hurry. The back road went along the river, past the mill and the old orchard. It took twenty minutes longer. Twenty minutes was nothing when you were eleven.",
+        "translations": {
+          "zh": "唉，近道是留给赶时间的人的，我从来不赶时间。那条远路沿着河走，经过磨坊和一片老果园。要多走二十分钟。可你十一岁的时候，二十分钟算得了什么。",
+          "en": "Ah, the shortcut was for people in a hurry, and I was never in a hurry. The back road went along the river, past the mill and the old orchard. It took twenty minutes longer. Twenty minutes was nothing when you were eleven."
+        },
+        "glossary": {
+          "in a hurry": {
+            "zh": "赶时间；匆匆忙忙",
+            "en": "rushing; needing to be somewhere fast"
+          }
+        }
+      },
+      {
+        "speaker": "A",
+        "text": "What did you do with all that time? It's not as if there was much to see.",
+        "translations": {
+          "zh": "那这些时间你都用来干什么了？那条路上好像也没什么可看的。",
+          "en": "What did you do with all that time? It's not as if there was much to see."
+        }
+      },
+      {
+        "speaker": "B",
+        "text": "There was everything to see, if you were going slowly enough. Herons standing in the shallows like they'd been hired to do it. The smell of rain on warm stone. You'd hear the river before you'd see it. It's a grand stretch in the evening now, but back then I hadn't the words for any of it.",
+        "translations": {
+          "zh": "要是走得够慢，什么都有得看。苍鹭立在浅水里，认真得像有人雇它们站在那儿似的。雨水落在暖石头上的味道。人还没看见河，先听见了水声。如今傍晚是长了，可那时候，这些我说不上来。",
+          "en": "There was everything to see, if you were going slowly enough. Herons standing in the shallows like they'd been hired to do it. The smell of rain on warm stone. You'd hear the river before you'd see it. It's a grand stretch in the evening now, but back then I hadn't the words for any of it."
+        },
+        "glossary": {
+          "a grand stretch in the evening": {
+            "zh": "傍晚变长了（爱尔兰常用说法，指白昼变长、天还亮着）",
+            "en": "Irish English: the evenings are long and bright"
+          }
+        },
+        "note": {
+          "zh": "爱尔兰英语里 grand 常用来表示“很好、不错”，stretch 指“一段（时间）”：a grand stretch in the evening 就是“傍晚真长啊”。另外 I hadn't the words 是爱尔兰式的语序，相当于 I didn't have the words。",
+          "en": "In Irish English, 'grand' often means 'fine, good', and a 'stretch' is a spell of time: 'a grand stretch in the evening' means the evenings are lovely and long. 'I hadn't the words' is an Irish word order for 'I didn't have the words'."
+        }
+      },
+      {
+        "speaker": "A",
+        "text": "You were a postman for thirty-five years. Did the long way ever turn into the slow way — the one you dread? And what would you tell someone who always takes the shortcut?",
+        "translations": {
+          "zh": "你当了三十五年邮差。那条远路，后来有没有变成让你发怵的慢路？要是有人总是抄近道，你会跟他说什么？",
+          "en": "You were a postman for thirty-five years. Did the long way ever turn into the slow way — the one you dread? And what would you tell someone who always takes the shortcut?"
+        }
+      },
+      {
+        "speaker": "B",
+        "text": "God, no. The post was the same road, only now I had a bag of other people's news on my back. You'd stop at the wall by the bridge to catch your breath, and the river would be doing exactly what it did when you were eleven. That's the great thing about a river. It doesn't care how long you've been away. As for advice: the shortcut gets you home. The long way gets you back.",
+        "translations": {
+          "zh": "老天，没有。送信还是那条路，只不过背上多了一袋别人的消息。你会在桥边的石墙那儿停下来喘口气，河水还是你十一岁时那个样子。河就这点好：你走了多久，它都不在乎。至于建议嘛——近道把你送到家，远路把你带回来。",
+          "en": "God, no. The post was the same road, only now I had a bag of other people's news on my back. You'd stop at the wall by the bridge to catch your breath, and the river would be doing exactly what it did when you were eleven. That's the great thing about a river. It doesn't care how long you've been away. As for advice: the shortcut gets you home. The long way gets you back."
+        },
+        "glossary": {
+          "catch your breath": {
+            "zh": "喘口气；缓一缓",
+            "en": "pause until you are breathing normally again"
+          }
+        },
+        "note": {
+          "zh": "the post 指“邮件、邮政”，所以送信的邮差是 the postman（美式常说 mailman）。“God, no.” 是很常见的强调式否定，相当于“当然不”，语气比 no 强，并不真的在提宗教。",
+          "en": "'The post' means the mail, which is why a letter carrier is 'the postman' (Americans often say 'mailman'). 'God, no' is a common emphatic 'definitely not' — stronger than a plain 'no'."
+        }
+      },
+      {
+        "speaker": "A",
+        "text": "Declan, I think I'm walking home tonight. The long way, obviously. That's all from us this week — take the long way home, if you can.",
+        "translations": {
+          "zh": "德克兰，我今晚打算走回家。当然，绕远路。这期节目就到这里——可以的话，也绕个远路回家吧。",
+          "en": "Declan, I think I'm walking home tonight. The long way, obviously. That's all from us this week — take the long way home, if you can."
+        }
+      }
+    ],
+    "keyPhrases": [
+      {
+        "text": "in a hurry",
+        "meaning": {
+          "zh": "赶时间；匆匆忙忙",
+          "en": "rushing; needing to be somewhere fast"
+        },
+        "example": "He was in such a hurry that he left his keys on the table."
+      },
+      {
+        "text": "a grand stretch in the evening",
+        "meaning": {
+          "zh": "傍晚变长了（爱尔兰英语）",
+          "en": "Irish English: the evenings are long and bright"
+        },
+        "example": "It's a grand stretch in the evening now — you could go for a walk after tea."
+      },
+      {
+        "text": "The shortcut gets you home. The long way gets you back.",
+        "meaning": {
+          "zh": "近道把你送到家，远路把你带回来。",
+          "en": "A line about how the slower route restores you rather than merely delivering you."
+        }
+      }
+    ]
+  },
+  {
+    "id": "en-snowplough-at-five",
+    "language": "en",
+    "accentId": "en-CA",
+    "type": "story",
+    "level": "A2",
+    "title": "The Snowplough at Five",
+    "subtitle": {
+      "zh": "清晨五点的铲雪车 · 一个关于邻居、车道和第一场大雪的小故事",
+      "en": "A story about a neighbour, a driveway and the first big snow"
+    },
+    "summary": {
+      "zh": "大雪后的清晨，窗外传来铲雪车的声音，一个用一般过去时讲的小故事，关于邻居之间不必说出口的照应，以及“礼物不能一个人拆”。",
+      "en": "A short past-tense story about the sound of a snowplough, two mugs of hot chocolate and the quiet ways neighbours look after each other."
+    },
+    "durationMin": 3,
+    "topics": [
+      "daily",
+      "relationships",
+      "nature"
+    ],
+    "art": "mountain",
+    "credit": "LingoLoom Original · 原创",
+    "segments": [
+      {
+        "text": "I woke up at five because the snowplough was singing in the street. Not a loud song — a low, scraping hum that came through the cold glass. I lay still and listened.",
+        "translations": {
+          "zh": "五点，我醒了，因为铲雪车正在街上唱歌。不是响亮的歌——是一种低低的、刮擦的嗡嗡声，穿过冰冷的玻璃钻进来。我躺着没动，听着。",
+          "en": "I woke up at five because the snowplough was singing in the street. Not a loud song — a low, scraping hum that came through the cold glass. I lay still and listened."
+        },
+        "glossary": {
+          "snowplough": {
+            "zh": "铲雪车（加拿大和英国拼作 plough，美国拼作 plow）",
+            "en": "a truck with a big blade for clearing snow off roads"
+          }
+        },
+        "note": {
+          "zh": "snowplough 在加拿大和英国拼作 -plough，在美国拼作 snowplow。它既可以指铲雪车，也可以指铲雪的犁；动词形式是 to plough / to plow。",
+          "en": "Canadians and the British spell it 'snowplough'; Americans write 'snowplow'. The word is both the truck and the blade — and the verb is 'to plough' (US: 'to plow')."
+        }
+      },
+      {
+        "text": "From my window I could see one clean path in the snow. It ran from my front door to the road. Someone had been up early. I knew who.",
+        "translations": {
+          "zh": "从窗口望出去，雪地里有一条扫得干干净净的小路，从我家门口一直通到路边。有人起得很早。我知道是谁。",
+          "en": "From my window I could see one clean path in the snow. It ran from my front door to the road. Someone had been up early. I knew who."
+        }
+      },
+      {
+        "text": "Mr. Okafor lives next door. He is seventy-two and he shovels slowly, as if he has all the time in the world. Every winter he clears my drive before I wake up. I have told him to stop. He says, ‘It keeps my hands warm.’",
+        "translations": {
+          "zh": "奥卡福先生住在我隔壁，七十二岁，铲雪铲得很慢，好像全世界的时间都是他的。每年冬天，我还没醒，他就把我家车道清好了。我跟他说过不用。他说：“这样手暖和。”",
+          "en": "Mr. Okafor lives next door. He is seventy-two and he shovels slowly, as if he has all the time in the world. Every winter he clears my drive before I wake up. I have told him to stop. He says, ‘It keeps my hands warm.’"
+        },
+        "glossary": {
+          "drive": {
+            "zh": "（住宅前的）私人车道",
+            "en": "the private road from a house to the street"
+          },
+          "as if": {
+            "zh": "好像；仿佛",
+            "en": "as though — used to describe how something seems"
+          }
+        }
+      },
+      {
+        "text": "That morning I made two mugs of hot chocolate. I put on my boots and walked down the clean path. He was at the end of the drive, leaning on his shovel, watching the sky turn pink.",
+        "translations": {
+          "zh": "那天早上，我冲了两杯热巧克力，穿上靴子，沿着那条干净的小路走过去。他站在车道尽头，靠着雪铲，看天一点点变成粉色。",
+          "en": "That morning I made two mugs of hot chocolate. I put on my boots and walked down the clean path. He was at the end of the drive, leaning on his shovel, watching the sky turn pink."
+        }
+      },
+      {
+        "speaker": "A",
+        "text": "I made this for you. But you know I can shovel my own drive, Mr. Okafor.",
+        "translations": {
+          "zh": "给你做的。不过你知道的，奥卡福先生，我家车道我自己能铲。",
+          "en": "I made this for you. But you know I can shovel my own drive, Mr. Okafor."
+        }
+      },
+      {
+        "speaker": "B",
+        "text": "I know. But then I'd have nobody to do it for. My Ada used to say the first snow is a gift. You don't open it alone.",
+        "translations": {
+          "zh": "我知道。可那样，我就没人可帮了。我太太艾达以前常说，初雪是份礼物。礼物不能一个人拆。",
+          "en": "I know. But then I'd have nobody to do it for. My Ada used to say the first snow is a gift. You don't open it alone."
+        },
+        "glossary": {
+          "used to say": {
+            "zh": "过去常说（现在不再说了）",
+            "en": "said regularly in the past, but not any more"
+          }
+        },
+        "note": {
+          "zh": "used to + 动词原形表示“过去常常（现在不了）”：My Ada used to say... 另外，在一些年长人的口语里，my Ada 可以指“我太太艾达”，是一种亲昵的旧式说法。",
+          "en": "'Used to + verb' describes something that happened regularly in the past but not now: My Ada used to say... Also, in some older or rural communities, people say 'my Ada' to mean 'my wife Ada' — an affectionate, old-fashioned way of speaking."
+        }
+      },
+      {
+        "text": "We drank our chocolate in the cold. Then I didn't go back inside. I picked up the other shovel and started on his steps.",
+        "translations": {
+          "zh": "我们站在冷风里，捧着杯子把巧克力喝完。然后我没有回屋，而是拿起另一把雪铲，开始铲他门前的台阶。",
+          "en": "We drank our chocolate in the cold. Then I didn't go back inside. I picked up the other shovel and started on his steps."
+        }
+      }
+    ],
+    "keyPhrases": [
+      {
+        "text": "as if he has all the time in the world",
+        "meaning": {
+          "zh": "好像全世界的时间都是他的",
+          "en": "as though there is no rush at all"
+        },
+        "example": "She stirred the pot slowly, as if she had all the time in the world."
+      },
+      {
+        "text": "It keeps my hands warm.",
+        "meaning": {
+          "zh": "这样手暖和。",
+          "en": "A simple, practical reason for doing something kind."
+        }
+      },
+      {
+        "text": "You don't open it alone.",
+        "meaning": {
+          "zh": "礼物不能一个人拆。",
+          "en": "A gentle way of saying good things are meant to be shared."
+        }
+      }
+    ]
+  },
+  {
+    "id": "en-first-rain",
+    "language": "en",
+    "accentId": "en-ZA",
+    "type": "story",
+    "level": "B2",
+    "title": "The First Rain",
+    "subtitle": {
+      "zh": "第一场雨 · 旱季结束后，回到父亲农场的那一夜",
+      "en": "After a long drought, a daughter comes home — and the sky finally opens"
+    },
+    "summary": {
+      "zh": "七个月没下雨的农场，柠檬树靠厨房的废水活着，她回来了，和父亲坐在门廊上等雨——一篇 B2 级故事，适合体会感官描写、省略和南非英语里那些有温度的词。",
+      "en": "Seven months without rain, a lemon tree kept alive on grey water, and a daughter home again — a B2 story for sensory detail, understatement and the warm, particular words of South African English."
+    },
+    "durationMin": 5,
+    "topics": [
+      "relationships",
+      "nature",
+      "culture",
+      "daily"
+    ],
+    "art": "moon",
+    "credit": "LingoLoom Original · 原创",
+    "segments": [
+      {
+        "text": "The moon was already up when I arrived at my father's farm, thin and pale above the windmill. We hadn't had rain in seven months. The ground was the colour of old paper, and every step across the yard made a sound like breaking bread.",
+        "translations": {
+          "zh": "我到父亲的农场时，月亮已经升起来了，薄薄地、淡淡地悬在风车上方。这里已经七个月没下雨了。地面是旧纸一样的颜色，每走一步，都像在掰一块干面包。",
+          "en": "The moon was already up when I arrived at my father's farm, thin and pale above the windmill. We hadn't had rain in seven months. The ground was the colour of old paper, and every step across the yard made a sound like breaking bread."
+        }
+      },
+      {
+        "speaker": "A",
+        "text": "You've kept the garden alive. How? Everything else is turning to dust.",
+        "translations": {
+          "zh": "这园子你还养着。怎么做到的？别处全都快干成土了。",
+          "en": "You've kept the garden alive. How? Everything else is turning to dust."
+        }
+      },
+      {
+        "speaker": "B",
+        "text": "I carry the grey water out from the kitchen. Morning and evening. It's not much, but the lemon tree doesn't know that. It's stubborn, like your mother was.",
+        "translations": {
+          "zh": "我把厨房用过的水端出来浇，早晚各一次。水不多，可柠檬树不知道。它犟，跟你妈一样。",
+          "en": "I carry the grey water out from the kitchen. Morning and evening. It's not much, but the lemon tree doesn't know that. It's stubborn, like your mother was."
+        },
+        "glossary": {
+          "grey water": {
+            "zh": "生活废水（洗菜、洗澡用过的水，可用来浇园子）",
+            "en": "used water from the kitchen or bathroom, reused for plants"
+          }
+        }
+      },
+      {
+        "text": "We sat on the stoep with our tea. The wind had dropped, which in that part of the world is how you know something is coming. Then I smelled it — that sweet, mineral smell of rain falling on hot earth, though not a drop had reached us yet.",
+        "translations": {
+          "zh": "我们端着茶坐在门廊上。风停了——在那样的地方，风一停，你就知道有什么要来了。然后我闻到了：雨水落在滚烫土地上的那股甜而带矿石味的气息，可一滴雨还没落到我们头上。",
+          "en": "We sat on the stoep with our tea. The wind had dropped, which in that part of the world is how you know something is coming. Then I smelled it — that sweet, mineral smell of rain falling on hot earth, though not a drop had reached us yet."
+        },
+        "glossary": {
+          "stoep": {
+            "zh": "门廊；檐下的平台（南非英语）",
+            "en": "South African English: the veranda or porch of a house"
+          }
+        },
+        "note": {
+          "zh": "“The wind had dropped, which in that part of the world is how you know something is coming.” 这里的 which 指的不是某个名词，而是前面整句话“风停了”这件事。非限制性定语从句常这样补充评论，口语里也很常见。",
+          "en": "'The wind had dropped, which in that part of the world is how you know something is coming.' Here 'which' doesn't refer to a noun — it refers to the whole fact that the wind had dropped. A non-defining relative clause like this adds a comment, and it's very common in speech."
+        }
+      },
+      {
+        "speaker": "A",
+        "text": "It's coming from the west. Look at the moon — it's gone.",
+        "translations": {
+          "zh": "雨从西边来。你看月亮——不见了。",
+          "en": "It's coming from the west. Look at the moon — it's gone."
+        }
+      },
+      {
+        "speaker": "B",
+        "text": "Your mother used to say the first rain is the only one that smells like that. After that, it's just weather. She'd stand out here and let it soak her. I thought she was mad. Maybe I've been waiting for this one.",
+        "translations": {
+          "zh": "你妈以前常说，只有第一场雨才有那股味道。往后的，就只是天气了。她会站在这儿，让雨把自己浇透。我那时候觉得她疯了。也许我一直在等这场雨。",
+          "en": "Your mother used to say the first rain is the only one that smells like that. After that, it's just weather. She'd stand out here and let it soak her. I thought she was mad. Maybe I've been waiting for this one."
+        },
+        "glossary": {
+          "soak": {
+            "zh": "浸透；淋透",
+            "en": "make completely wet"
+          }
+        },
+        "note": {
+          "zh": "used to say 和 She'd stand（= She would stand）都表示过去的习惯。区别是：used to 还能描述过去的状态（I used to live here），would 只讲反复发生的动作，不讲状态。",
+          "en": "'Used to say' and 'she'd stand' (= she would stand) both describe past habits. The difference: 'used to' can also describe past states (I used to live here), while 'would' only describes repeated actions, never states."
+        }
+      },
+      {
+        "text": "The first drops hit the dust and made small dark coins. Then the gutter above us began to sing, and the smell rose all around, so thick I could taste it. My father reached over and squeezed my hand once, hard, and let go.",
+        "translations": {
+          "zh": "第一滴雨落在尘土上，砸出一枚枚深色的小硬币。接着，头顶的檐沟开始唱起来，那股气味从四面八方升起，浓得我几乎尝得到。父亲伸手过来，用力握了一下我的手，然后松开。",
+          "en": "The first drops hit the dust and made small dark coins. Then the gutter above us began to sing, and the smell rose all around, so thick I could taste it. My father reached over and squeezed my hand once, hard, and let go."
+        },
+        "glossary": {
+          "gutter": {
+            "zh": "檐沟；排水槽",
+            "en": "the channel along the edge of a roof that carries rain away"
+          }
+        }
+      }
+    ],
+    "keyPhrases": [
+      {
+        "text": "The wind had dropped.",
+        "meaning": {
+          "zh": "风停了。",
+          "en": "The wind had become still — often a sign that weather is changing."
+        },
+        "example": "The wind had dropped, and the harbour went glassy."
+      },
+      {
+        "text": "let it soak her",
+        "meaning": {
+          "zh": "让雨把自己淋透",
+          "en": "stand in the rain until completely wet, on purpose"
+        },
+        "example": "He forgot his umbrella and let the rain soak him."
+      },
+      {
+        "text": "It's just weather.",
+        "meaning": {
+          "zh": "就只是天气罢了。",
+          "en": "A way of saying something has lost its special, magical feeling."
+        },
+        "example": "The first snow is always exciting; by February it's just weather."
+      }
+    ]
+  },
+  {
+    "id": "en-shared-table",
+    "language": "en",
+    "accentId": "en-AU",
+    "type": "dialogue",
+    "level": "A2",
+    "title": "The Shared Table",
+    "subtitle": {
+      "zh": "拼桌 · 墨尔本咖啡馆里，两个陌生人共用一张小桌",
+      "en": "Two strangers, one small table and a book in a Melbourne café"
+    },
+    "summary": {
+      "zh": "咖啡馆满座，一个端着咖啡的人问：“这个位子有人吗？”——一段 A2 级日常对话，练习点单、寒暄，以及澳洲人怎么随口说“没事儿”。",
+      "en": "The café is full and someone asks, 'Is this seat taken?' — an A2 dialogue for ordering, small talk and the easy Australian art of 'no worries'."
+    },
+    "durationMin": 3,
+    "topics": [
+      "daily",
+      "food",
+      "relationships",
+      "culture"
+    ],
+    "art": "cafe",
+    "credit": "LingoLoom Original · 原创",
+    "segments": [
+      {
+        "speaker": "B",
+        "text": "Excuse me — is this seat taken? All the other tables are full, and my flat white is getting cold.",
+        "translations": {
+          "zh": "打扰一下，这个位子有人吗？别的桌子都坐满了，我这杯馥芮白快凉了。",
+          "en": "Excuse me — is this seat taken? All the other tables are full, and my flat white is getting cold."
+        },
+        "glossary": {
+          "flat white": {
+            "zh": "馥芮白（澳大利亚、新西兰常见的咖啡：浓缩咖啡加丝滑的奶泡）",
+            "en": "Australian/NZ coffee: a strong espresso with silky steamed milk"
+          }
+        },
+        "note": {
+          "zh": "在澳大利亚和新西兰，点一杯 flat white 几乎是融入当地咖啡文化的小暗号。它比拿铁奶少、咖啡味更足。想再浓一点，可以点 short black；想淡一点、量大一点，可以点 long black。",
+          "en": "In Australia and New Zealand, ordering a flat white is almost a small cultural password: espresso with silky steamed milk, stronger and less milky than a latte. Want something stronger? Ask for a short black. Lighter and longer? A long black."
+        }
+      },
+      {
+        "speaker": "A",
+        "text": "No worries, it's all yours. I'm just waiting for my sister. She said ten minutes, and that was half an hour ago.",
+        "translations": {
+          "zh": "没事，你坐。我在等我姐姐。她说十分钟就到，那已经是半小时前的事了。",
+          "en": "No worries, it's all yours. I'm just waiting for my sister. She said ten minutes, and that was half an hour ago."
+        },
+        "glossary": {
+          "no worries": {
+            "zh": "没事儿；不客气（澳洲口语里的万能回应）",
+            "en": "Australian English: 'it's fine' or 'you're welcome' — used for almost anything"
+          }
+        },
+        "note": {
+          "zh": "“No worries” 在澳大利亚几乎是万能回应：别人道谢、道歉、或者问你介不介意，都可以回这一句。念快了常常听起来像 “no wries”。",
+          "en": "'No worries' is the great Australian all-purpose reply: use it for 'thank you', 'sorry', or 'do you mind?'. Said quickly, it often sounds like 'no wries'."
+        }
+      },
+      {
+        "speaker": "B",
+        "text": "Thanks. I'm Sam, by the way. Just landed this morning. I've walked half the city, and this is my third coffee.",
+        "translations": {
+          "zh": "谢谢。对了，我叫山姆。今天早上刚到。我逛了大半个城，这已经是第三杯咖啡了。",
+          "en": "Thanks. I'm Sam, by the way. Just landed this morning. I've walked half the city, and this is my third coffee."
+        }
+      },
+      {
+        "speaker": "A",
+        "text": "Third? You'll be up all night. I'm Priya. And I saw you looking at my book — it's short stories. One for every tram trip. That way I never lose my place.",
+        "translations": {
+          "zh": "第三杯？你今晚别想睡了。我叫普里娅。我看你一直在瞧我的书——这是短篇集，一趟电车读一篇。这样就不会找不到读到哪儿了。",
+          "en": "Third? You'll be up all night. I'm Priya. And I saw you looking at my book — it's short stories. One for every tram trip. That way I never lose my place."
+        },
+        "glossary": {
+          "lose my place": {
+            "zh": "忘记读到哪儿了",
+            "en": "forget where you stopped reading"
+          }
+        }
+      },
+      {
+        "speaker": "B",
+        "text": "That's a good system. I always lose my place. Or I fold the corner of the page, which my flatmate says is a crime.",
+        "translations": {
+          "zh": "这办法好。我老是找不到读到哪儿。要不就把书角折起来，我室友说那是犯罪。",
+          "en": "That's a good system. I always lose my place. Or I fold the corner of the page, which my flatmate says is a crime."
+        }
+      },
+      {
+        "speaker": "A",
+        "text": "It is a crime. Here, take this one. It's a tram ticket, and it's been holding my place for two years. I've got about forty more at home. Consider it a welcome present.",
+        "translations": {
+          "zh": "就是犯罪。来，这个给你。一张电车票，替我压了两年书页了。家里还有四十来张呢。就当是欢迎礼。",
+          "en": "It is a crime. Here, take this one. It's a tram ticket, and it's been holding my place for two years. I've got about forty more at home. Consider it a welcome present."
+        },
+        "glossary": {
+          "holding my place": {
+            "zh": "替我占着读到的那一页",
+            "en": "keeping the page I had reached"
+          }
+        }
+      },
+      {
+        "speaker": "B",
+        "text": "A welcome present. I like that. Thank you, Priya — I'll try to be a better reader. Oh, and I think your sister's just walked in.",
+        "translations": {
+          "zh": "欢迎礼，我喜欢。谢谢你，普里娅——我会努力当个更合格的读者。哦，你姐姐好像进来了。",
+          "en": "A welcome present. I like that. Thank you, Priya — I'll try to be a better reader. Oh, and I think your sister's just walked in."
+        }
+      }
+    ],
+    "keyPhrases": [
+      {
+        "text": "Is this seat taken?",
+        "meaning": {
+          "zh": "这个位子有人吗？",
+          "en": "A polite way to ask whether you may sit down."
+        },
+        "example": "Excuse me, is this seat taken?"
+      },
+      {
+        "text": "No worries.",
+        "meaning": {
+          "zh": "没事儿；不客气。",
+          "en": "Australian English: it's fine / you're welcome / don't mention it."
+        },
+        "example": "Sorry I'm late! — No worries."
+      },
+      {
+        "text": "lose my place",
+        "meaning": {
+          "zh": "找不到读到哪儿了",
+          "en": "forget where you stopped reading"
+        },
+        "example": "Hold on — I've lost my place."
+      }
+    ]
+  },
+  {
+    "id": "en-record-player",
+    "language": "en",
+    "accentId": "en-US",
+    "type": "dialogue",
+    "level": "B1",
+    "title": "The Record Player",
+    "subtitle": {
+      "zh": "唱片机 · 周末旧货摊上，一台“基本能转”的旧唱机和两个懂它的人",
+      "en": "At a Saturday yard sale, an old turntable finds the one person who knows what's wrong with it"
+    },
+    "summary": {
+      "zh": "一台“基本能转”的旧唱机，一个懂行的年轻人，一段关于修好而不是扔掉的对话——B1 级，练习讲价、描述故障，还有那句“下个星期天再来”。",
+      "en": "A turntable that 'mostly works', a young man who knows why, and a conversation about fixing things instead of replacing them — B1 practice in bargaining, describing faults and letting go."
+    },
+    "durationMin": 4,
+    "topics": [
+      "relationships",
+      "arts",
+      "daily",
+      "culture"
+    ],
+    "art": "books",
+    "credit": "LingoLoom Original · 原创",
+    "segments": [
+      {
+        "speaker": "A",
+        "text": "Everything on this table is ten dollars. The records are five. The record player is forty — it works, mostly.",
+        "translations": {
+          "zh": "这张桌上的东西都十美元。唱片五美元。唱片机四十——基本能转。",
+          "en": "Everything on this table is ten dollars. The records are five. The record player is forty — it works, mostly."
+        },
+        "glossary": {
+          "mostly": {
+            "zh": "基本上；大体上（这里暗示有点小毛病）",
+            "en": "more or less — here hinting that something is slightly wrong"
+          }
+        }
+      },
+      {
+        "speaker": "B",
+        "text": "What do you mean, ‘mostly’? Does it slow down near the end of a record? Start to sound like it's running out of breath?",
+        "translations": {
+          "zh": "“基本”是什么意思？唱片放到最后会变慢吗？听着像喘不上气那样？",
+          "en": "What do you mean, ‘mostly’? Does it slow down near the end of a record? Start to sound like it's running out of breath?"
+        },
+        "glossary": {
+          "running out of breath": {
+            "zh": "喘不上气；上气不接下气",
+            "en": "losing energy, as if out of breath"
+          }
+        },
+        "note": {
+          "zh": "把对方的词重复回来，是英语口语里很好用的追问方式：What do you mean, ‘mostly’? 语气里带一点好奇或怀疑，比直接问 What does ‘mostly’ mean? 自然得多。",
+          "en": "Repeating a word back is a very natural way to ask for more: 'What do you mean, mostly?' With a little curiosity or doubt in your voice, it sounds far more natural than 'What does mostly mean?'"
+        }
+      },
+      {
+        "speaker": "A",
+        "text": "Yes! Exactly that. My dad always said it needed a new belt. He was going to fix it. Then he — well. It's been in the garage for a year.",
+        "translations": {
+          "zh": "对！就是这样。我爸总说该换条皮带了。他本来要修的。后来他——嗯。这东西在车库里放了一年了。",
+          "en": "Yes! Exactly that. My dad always said it needed a new belt. He was going to fix it. Then he — well. It's been in the garage for a year."
+        },
+        "glossary": {
+          "belt": {
+            "zh": "（唱机的）传动皮带",
+            "en": "the rubber band that turns the turntable"
+          }
+        }
+      },
+      {
+        "speaker": "B",
+        "text": "I'm sorry. My uncle has a shop full of these. May I take a look? If it's just the belt, you could fix it yourself for the price of a sandwich.",
+        "translations": {
+          "zh": "真可惜。我叔叔的店里全是这种机器。我能看看吗？要是只是皮带的问题，你自己修好它，花不了几个钱。",
+          "en": "I'm sorry. My uncle has a shop full of these. May I take a look? If it's just the belt, you could fix it yourself for the price of a sandwich."
+        }
+      },
+      {
+        "speaker": "A",
+        "text": "Go ahead. Honestly, I'd rather it went to someone who'd actually play it. Dad had one record he played every Sunday morning — blue cover, a woman singing in Portuguese. I tried to play it last month, and it sounded like a sad ghost.",
+        "translations": {
+          "zh": "你看吧。说真的，我宁愿它去一个真会放它的人手里。我爸有张唱片，每个星期天早上都放——蓝色封套，一个女人用葡萄牙语唱。上个月我试着放了一次，那声音像只难过的鬼。",
+          "en": "Go ahead. Honestly, I'd rather it went to someone who'd actually play it. Dad had one record he played every Sunday morning — blue cover, a woman singing in Portuguese. I tried to play it last month, and it sounded like a sad ghost."
+        }
+      },
+      {
+        "speaker": "B",
+        "text": "That's the belt, not a ghost. The rubber's gone soft — I keep a spare in my bag. Give me two minutes... There. Listen to that.",
+        "translations": {
+          "zh": "那是皮带，不是鬼。橡胶都软了——我包里常备着一条。等我两分钟……好了，你听。",
+          "en": "That's the belt, not a ghost. The rubber's gone soft — I keep a spare in my bag. Give me two minutes... There. Listen to that."
+        },
+        "glossary": {
+          "spare": {
+            "zh": "备用的；备件",
+            "en": "an extra one kept in case it is needed"
+          }
+        }
+      },
+      {
+        "speaker": "A",
+        "text": "Oh. That's him. That's my dad's Sunday morning. I can't sell it to you now — but come back next Sunday. Bring a record, and I'll make coffee.",
+        "translations": {
+          "zh": "哦。是他。是我爸的星期天早上。这下我不能卖给你了——不过下个星期天再来吧。带张唱片，我煮咖啡。",
+          "en": "Oh. That's him. That's my dad's Sunday morning. I can't sell it to you now — but come back next Sunday. Bring a record, and I'll make coffee."
+        },
+        "note": {
+          "zh": "“祈使句 + and + 将来时”可以表示“做了前面的事，就会……”。Bring a record, and I'll make coffee. 比 If you bring a record, I'll make coffee. 更像一句热情的邀请。",
+          "en": "An imperative + 'and' + future means 'do this, and that will happen': Bring a record, and I'll make coffee. It sounds warmer and more like an invitation than 'If you bring a record, I'll make coffee.'"
+        }
+      }
+    ],
+    "keyPhrases": [
+      {
+        "text": "What do you mean, ‘mostly’?",
+        "meaning": {
+          "zh": "“基本”是什么意思？",
+          "en": "Repeat a word back to ask someone to explain what they really mean."
+        },
+        "example": "What do you mean, ‘soon’? You said that last week."
+      },
+      {
+        "text": "Go ahead.",
+        "meaning": {
+          "zh": "来吧；你请便。",
+          "en": "Give someone permission to do what they asked."
+        },
+        "example": "May I open the window? — Go ahead."
+      },
+      {
+        "text": "Bring a record, and I'll make coffee.",
+        "meaning": {
+          "zh": "带张唱片来，我煮咖啡。",
+          "en": "An invitation built as 'do X, and Y will happen'."
+        },
+        "example": "Bring a friend, and I'll make dinner."
+      }
+    ]
+  },
+  {
+    "id": "en-solar-market",
+    "language": "en",
+    "accentId": "en-NG",
+    "type": "news",
+    "level": "B1",
+    "title": "The Market That Keeps Its Lights On",
+    "subtitle": {
+      "zh": "亮着灯的市场 · 尼日利亚埃努古，一个靠太阳能撑起晚市的菜市场",
+      "en": "In Enugu, a market mini-grid is keeping the lights on — and the stalls open late"
+    },
+    "summary": {
+      "zh": "一则 B1 级新闻特写：太阳能微电网如何让市场里的裁缝、冷饮摊和鱼贩把生意做到天黑以后，顺便练习新闻英语里引用、数据和因果的表达。",
+      "en": "A B1 news feature on how a solar mini-grid lets tailors, cold-drink sellers and fish traders stay open after dark — and why the price matters as much as the power."
+    },
+    "durationMin": 4,
+    "topics": [
+      "news",
+      "technology",
+      "city",
+      "work"
+    ],
+    "art": "market",
+    "credit": "LingoLoom Original · 原创",
+    "segments": [
+      {
+        "text": "It is almost seven in the evening at the Orie market in Enugu, and the stalls are still bright. A year ago, this street would have been closing. Now, a small solar mini-grid on the edge of the market supplies power to more than two hundred shops.",
+        "translations": {
+          "zh": "傍晚快七点，埃努古的奥里市场依然灯火通明。一年前，这条街这会儿早就收摊了。如今，市场边上一座小型太阳能微电网，为两百多家商铺供电。",
+          "en": "It is almost seven in the evening at the Orie market in Enugu, and the stalls are still bright. A year ago, this street would have been closing. Now, a small solar mini-grid on the edge of the market supplies power to more than two hundred shops."
+        },
+        "glossary": {
+          "mini-grid": {
+            "zh": "微电网（小范围独立供电系统）",
+            "en": "a small, local electricity network"
+          }
+        },
+        "note": {
+          "zh": "新闻特写常用一般现在时开篇（It is almost seven... the stalls are still bright），把读者直接带到现场。讲故事、写新闻时都可以用这一招制造“你就在那里”的感觉。",
+          "en": "News features often open in the present simple (It is almost seven... the stalls are still bright) to put you right in the scene. It's a trick that works in both news writing and storytelling."
+        }
+      },
+      {
+        "text": "The project was paid for by a traders' association and a local charity. Traders pay a small weekly fee, and the price is fixed — unlike diesel, which can double overnight. For many here, that is the real story.",
+        "translations": {
+          "zh": "这个项目由商贩协会和当地一家慈善机构共同出资。商贩每周交一点费用，价格是固定的——不像柴油，一夜之间就可能翻倍。对这里的许多人来说，这才是关键。",
+          "en": "The project was paid for by a traders' association and a local charity. Traders pay a small weekly fee, and the price is fixed — unlike diesel, which can double overnight. For many here, that is the real story."
+        },
+        "glossary": {
+          "fixed": {
+            "zh": "固定的；不变的",
+            "en": "not changing; staying at the same level"
+          }
+        }
+      },
+      {
+        "speaker": "B",
+        "text": "Before, I closed at five because the generator was too loud and too expensive. Who wants to sew by the light of a phone? Now I finish my orders at nine. I have two apprentices. They are happy to work in the evening.",
+        "translations": {
+          "zh": "以前我五点就收摊，因为发电机又吵又贵。谁愿意靠手机的光缝衣服呢？现在我做到晚上九点。我带了两个学徒，他们乐意晚上干活。",
+          "en": "Before, I closed at five because the generator was too loud and too expensive. Who wants to sew by the light of a phone? Now I finish my orders at nine. I have two apprentices. They are happy to work in the evening."
+        },
+        "glossary": {
+          "generator": {
+            "zh": "发电机（这里指烧柴油的发电设备）",
+            "en": "a machine that makes electricity, usually by burning diesel"
+          }
+        },
+        "note": {
+          "zh": "Before, I closed at five... Now I finish my orders at nine. 用 “Before..., Now...” 对照过去和现在，是一般现在时最实用的场景之一。听的时候留意一下，动词都变成了现在时。",
+          "en": "'Before, I closed at five... Now I finish my orders at nine.' The Before... Now... contrast is one of the most useful jobs for the present simple. Listen for how the verbs shift into the present."
+        }
+      },
+      {
+        "text": "A few stalls down, a cold-drinks seller opens her freezer to show rows of bottles. Last year, she says, she lost stock every time the power went off. This month, she has not lost a single crate.",
+        "translations": {
+          "zh": "隔着几个摊位，一位卖冷饮的摊主打开冰柜，露出一排排瓶子。她说，去年只要一停电，货就要坏。这个月，她一箱都没损失。",
+          "en": "A few stalls down, a cold-drinks seller opens her freezer to show rows of bottles. Last year, she says, she lost stock every time the power went off. This month, she has not lost a single crate."
+        }
+      },
+      {
+        "speaker": "B",
+        "text": "The panels need cleaning once a week, and the batteries need checking. We trained four young people from the market to do it. If something breaks, we fix it the same day. That is why people trust it.",
+        "translations": {
+          "zh": "太阳能板每周要清洁一次，电池也要检查。我们培训了市场里的四个年轻人来做这些事。哪里坏了，当天就修。大家信得过，就是因为这个。",
+          "en": "The panels need cleaning once a week, and the batteries need checking. We trained four young people from the market to do it. If something breaks, we fix it the same day. That is why people trust it."
+        },
+        "glossary": {
+          "panels": {
+            "zh": "太阳能电池板",
+            "en": "flat solar boards that collect sunlight"
+          }
+        }
+      },
+      {
+        "text": "The market does not close at sunset any more. The lights stay on until nine, and the sound of sewing machines has replaced the roar of generators. The next step, traders say, is a second mini-grid for the fish section, where ice is always needed.",
+        "translations": {
+          "zh": "市场不再跟着日落收摊了。灯亮到晚上九点，缝纫机的声音取代了发电机的轰鸣。商贩们说，下一步是给卖鱼的区域再建一座微电网——那里，冰块什么时候都缺不得。",
+          "en": "The market does not close at sunset any more. The lights stay on until nine, and the sound of sewing machines has replaced the roar of generators. The next step, traders say, is a second mini-grid for the fish section, where ice is always needed."
+        }
+      }
+    ],
+    "keyPhrases": [
+      {
+        "text": "keeps its lights on",
+        "meaning": {
+          "zh": "一直亮着灯；保持营业",
+          "en": "has electricity and stays open"
+        },
+        "example": "With the new panels, the clinic keeps its lights on all night."
+      },
+      {
+        "text": "the price is fixed",
+        "meaning": {
+          "zh": "价格是固定的",
+          "en": "the price does not change"
+        },
+        "example": "The fare is fixed, so there's no need to argue."
+      },
+      {
+        "text": "the same day",
+        "meaning": {
+          "zh": "当天",
+          "en": "on that very day"
+        },
+        "example": "Order before noon and we deliver the same day."
+      }
+    ]
+  },
+  {
+    "id": "en-library-of-things",
+    "language": "en",
+    "accentId": "en-GB",
+    "type": "news",
+    "level": "B2",
+    "title": "Borrow a Drill, Mend a Chair",
+    "subtitle": {
+      "zh": "借把电钻，修把椅子 · 英国小镇上的“物品图书馆”",
+      "en": "Inside a small-town 'library of things' where you borrow a drill and mend a chair"
+    },
+    "summary": {
+      "zh": "英国一座小镇把旧公交站改成了物品图书馆——电钻、缝纫机、蛋糕模具都能借——B2 级新闻特写，适合练习被动语态、数据表达和引语。",
+      "en": "A town turned its old bus depot into a library of things — drills, sewing machines and cake tins included — in a B2 news feature for passives, numbers and reported speech."
+    },
+    "durationMin": 4,
+    "topics": [
+      "news",
+      "city",
+      "culture",
+      "nature"
+    ],
+    "art": "city",
+    "credit": "LingoLoom Original · 原创",
+    "segments": [
+      {
+        "text": "On a wet Tuesday morning, the old bus depot in Brackenford is busier than the bus stop outside. Inside, a queue has formed for a hedge trimmer, a sewing machine and a cake tin shaped like a castle. This is the town's Library of Things — and none of it is for sale.",
+        "translations": {
+          "zh": "一个阴雨的星期二上午，布拉肯福德的老公交站比外面的车站还热闹。屋里排起了队，等着借绿篱修剪机、缝纫机，还有一只城堡形状的蛋糕模具。这里是镇上的“物品图书馆”——没有一样东西是卖的。",
+          "en": "On a wet Tuesday morning, the old bus depot in Brackenford is busier than the bus stop outside. Inside, a queue has formed for a hedge trimmer, a sewing machine and a cake tin shaped like a castle. This is the town's Library of Things — and none of it is for sale."
+        },
+        "glossary": {
+          "depot": {
+            "zh": "车库；场站",
+            "en": "a building where buses or trains are kept"
+          }
+        }
+      },
+      {
+        "text": "Members pay twelve pounds a year. For that, they can borrow anything from a drill to a camping tent, a carpet cleaner or a set of folding chairs for a party. Most items are donated, repaired by volunteers and lent out again.",
+        "translations": {
+          "zh": "会员一年交十二英镑。交了这笔钱，从电钻到露营帐篷、地毯清洗机，再到办聚会用的折叠椅，什么都能借。大部分物品是居民捐的，由志愿者修好，再借出去。",
+          "en": "Members pay twelve pounds a year. For that, they can borrow anything from a drill to a camping tent, a carpet cleaner or a set of folding chairs for a party. Most items are donated, repaired by volunteers and lent out again."
+        },
+        "glossary": {
+          "donated": {
+            "zh": "捐赠的",
+            "en": "given freely by someone"
+          }
+        }
+      },
+      {
+        "text": "The idea began three years ago, when a group of neighbours realised how many tools sat unused in garages. A survey found that the average drill was used for less than fifteen minutes in its whole life. The library now has more than four hundred items — and a waiting list for the most popular ones.",
+        "translations": {
+          "zh": "这个想法始于三年前，当时一群邻居意识到，有多少工具在车库里闲置着。一项调查发现，一把电钻一辈子平均只用不到十五分钟。如今，这家图书馆有四百多件物品——最抢手的那些还得排队。",
+          "en": "The idea began three years ago, when a group of neighbours realised how many tools sat unused in garages. A survey found that the average drill was used for less than fifteen minutes in its whole life. The library now has more than four hundred items — and a waiting list for the most popular ones."
+        },
+        "note": {
+          "zh": "新闻英语常用被动语态把“事物”放到句首：the average drill was used..., items are donated...。这样读者先看到重点，至于“谁做的”不重要或不清楚，就省掉。",
+          "en": "News writing often uses the passive to put the thing first: the average drill was used..., items are donated... The reader sees what matters first, and the doer is left out when it's obvious or unimportant."
+        }
+      },
+      {
+        "speaker": "B",
+        "text": "People come in for a drill and stay for the conversation. We run a repair café on Saturdays, and someone will show you how to fix your toaster instead of throwing it away. It's not really about the things. It's about what happens when you don't have to buy them.",
+        "translations": {
+          "zh": "人们来借电钻，最后却留下来聊天。我们每周六办“修理咖啡馆”，总有人愿意教你把烤面包机修好，而不是扔掉。这里真正重要的不是东西本身，而是当你不用非得买下它们时，会发生什么。",
+          "en": "People come in for a drill and stay for the conversation. We run a repair café on Saturdays, and someone will show you how to fix your toaster instead of throwing it away. It's not really about the things. It's about what happens when you don't have to buy them."
+        },
+        "glossary": {
+          "repair café": {
+            "zh": "修理咖啡馆（社区里互相帮忙修东西的活动）",
+            "en": "a community event where volunteers help people mend things"
+          }
+        }
+      },
+      {
+        "text": "The library estimates that it has kept about nine tonnes of equipment out of landfill in the past year. It has also saved members money: a new hedge trimmer costs more than five years' membership.",
+        "translations": {
+          "zh": "据这家图书馆估算，过去一年，它让大约九吨设备免于进入垃圾填埋场。它也为会员省了钱：一把新的绿篱修剪机，比五年的会员费还贵。",
+          "en": "The library estimates that it has kept about nine tonnes of equipment out of landfill in the past year. It has also saved members money: a new hedge trimmer costs more than five years' membership."
+        },
+        "glossary": {
+          "landfill": {
+            "zh": "垃圾填埋场",
+            "en": "a place where rubbish is buried under the ground"
+          }
+        },
+        "note": {
+          "zh": "以 -s 结尾的复数名词所有格，只加一个撇号：five years' membership（五年的会员资格）、two weeks' notice。注意不要写成 years's。",
+          "en": "With a plural noun ending in -s, add just an apostrophe: five years' membership, two weeks' notice. Don't write 'years's'."
+        }
+      },
+      {
+        "text": "Not everything is available on demand. Popular items are booked weeks ahead, and the library is looking for a larger space. For now, though, the depot is full. The sign above the counter says it all: ‘Borrow. Repair. Return.’ And the town's garages, volunteers say, have never looked tidier.",
+        "translations": {
+          "zh": "不过，也不是想要什么马上就有。抢手的物品得提前几周预约，图书馆也在找更大的地方。但眼下，这个旧车库已经装满了。柜台上的牌子说明了一切：“借用。修理。归还。”志愿者们说，镇上人家的车库，从没这么整齐过。",
+          "en": "Not everything is available on demand. Popular items are booked weeks ahead, and the library is looking for a larger space. For now, though, the depot is full. The sign above the counter says it all: ‘Borrow. Repair. Return.’ And the town's garages, volunteers say, have never looked tidier."
+        }
+      }
+    ],
+    "keyPhrases": [
+      {
+        "text": "a waiting list",
+        "meaning": {
+          "zh": "等候名单",
+          "en": "a list of people waiting for something to become available"
+        },
+        "example": "There's a waiting list for the most popular tools."
+      },
+      {
+        "text": "out of landfill",
+        "meaning": {
+          "zh": "免于被填埋；不进入垃圾场",
+          "en": "kept out of the rubbish dump"
+        },
+        "example": "Repairing phones keeps tonnes of metal out of landfill."
+      },
+      {
+        "text": "Borrow. Repair. Return.",
+        "meaning": {
+          "zh": "借用。修理。归还。",
+          "en": "The library's three-word motto."
+        }
+      }
+    ]
+  },
+  {
+    "id": "en-five-minutes-to-curtain",
+    "language": "en",
+    "accentId": "en-GB",
+    "type": "film",
+    "level": "B2",
+    "title": "Five Minutes to Curtain",
+    "subtitle": {
+      "zh": "开场前五分钟 · 小剧场后台，一个替补演员第一次被叫上场",
+      "en": "Backstage at a small theatre, an understudy hears the words every actor dreads — and needs"
+    },
+    "summary": {
+      "zh": "女主角失声，替补演员蒂莉在开场前五分钟被推上台——一段 B2 级影视片段，全是短兵相接的对白：安慰、打气，还有一句能记一辈子的舞台忠告。",
+      "en": "The lead has lost her voice, and Tilly has five minutes to become the person she has been rehearsing — a B2 film scene built on quick backstage dialogue, dry humour and one piece of advice worth keeping."
+    },
+    "durationMin": 5,
+    "topics": [
+      "arts",
+      "work",
+      "relationships"
+    ],
+    "art": "studio",
+    "credit": "LingoLoom Original · 原创",
+    "segments": [
+      {
+        "speaker": "B",
+        "text": "Tilly. Tilly. Look at me. Are you listening? Good. Because I'm about to ruin your evening. Marianne can't speak. She's got a voice like a rusty gate. You're on.",
+        "translations": {
+          "zh": "蒂莉。蒂莉。看着我。听见了吗？好。因为我接下来要说的话会毁掉你今晚的安排。玛丽安说不出话了，嗓子像生锈的铁门。你上。",
+          "en": "Tilly. Tilly. Look at me. Are you listening? Good. Because I'm about to ruin your evening. Marianne can't speak. She's got a voice like a rusty gate. You're on."
+        },
+        "glossary": {
+          "you're on": {
+            "zh": "该你上场了",
+            "en": "it's your turn to go on stage"
+          }
+        },
+        "note": {
+          "zh": "“You're on.” 在剧场里是“该你上场了”，在生活里还能表示“行，我接受！”（比如有人跟你打赌、约比赛）。听力里要靠场景判断。这里的 ruin your evening 是冷幽默：不是真的要毁掉你，而是“今晚你得加班了”。",
+          "en": "'You're on' means 'it's your turn on stage' in the theatre, but in daily life it can also mean 'I accept!' or 'it's a deal' — for example when someone proposes a bet or a race. Let the scene tell you which one. And 'ruin your evening' here is dry humour: she doesn't mean it literally."
+        }
+      },
+      {
+        "speaker": "A",
+        "text": "Me? No. No, no, no. Ray, I know the lines. I know all the lines. But I've only ever said them to a mirror and a broken radiator. The mirror doesn't laugh.",
+        "translations": {
+          "zh": "我？不行。不不不。雷，词我都记得。每一句都记得。可我只对着镜子和一台坏暖气片念过。镜子可不会笑。",
+          "en": "Me? No. No, no, no. Ray, I know the lines. I know all the lines. But I've only ever said them to a mirror and a broken radiator. The mirror doesn't laugh."
+        },
+        "glossary": {
+          "lines": {
+            "zh": "台词",
+            "en": "the words an actor says in a play"
+          }
+        }
+      },
+      {
+        "speaker": "B",
+        "text": "The radiator's a tougher crowd than most. Listen. You know the first scene. You know the last scene. The middle is just the two of them working out how to say the things they should have said years ago. You've done that. You do it every Tuesday in rehearsal. Just do it a bit louder.",
+        "translations": {
+          "zh": "暖气片可比大多数观众难伺候。听着：第一场你熟，最后一场你也熟。中间那一大段，不过是两个人笨拙地试着说出那些早该说出口的话。你演过。每个星期二排练你都在演。今晚，声音大一点就行。",
+          "en": "The radiator's a tougher crowd than most. Listen. You know the first scene. You know the last scene. The middle is just the two of them working out how to say the things they should have said years ago. You've done that. You do it every Tuesday in rehearsal. Just do it a bit louder."
+        }
+      },
+      {
+        "speaker": "A",
+        "text": "What if I forget the line? The one about the garden gate? I go blank every single time. My mind just — goes white.",
+        "translations": {
+          "zh": "要是我把台词忘了呢？花园门那句？每次到那儿我脑子都是一片空白。整个人——白茫茫的。",
+          "en": "What if I forget the line? The one about the garden gate? I go blank every single time. My mind just — goes white."
+        }
+      },
+      {
+        "speaker": "B",
+        "text": "Then you take a breath, you look at the other actor, and you say what she would say next. The audience doesn't have the script. They have you. Nobody out there knows what's missing — unless you tell them by looking terrified. So don't.",
+        "translations": {
+          "zh": "那就吸口气，看着对手演员，说出她下一句会说的话。观众手里没有剧本，他们只有你。没人知道少了哪一句——除非你一脸惊恐地告诉他们。所以，别告诉他们。",
+          "en": "Then you take a breath, you look at the other actor, and you say what she would say next. The audience doesn't have the script. They have you. Nobody out there knows what's missing — unless you tell them by looking terrified. So don't."
+        },
+        "glossary": {
+          "script": {
+            "zh": "剧本",
+            "en": "the written words of a play or film"
+          }
+        }
+      },
+      {
+        "speaker": "A",
+        "text": "Right. Breathe. Look at the other actor. Say the next true thing. ... Ray, what if I'm not good?",
+        "translations": {
+          "zh": "好。吸气。看着对手。说下一句真话。……雷，万一我演得不好呢？",
+          "en": "Right. Breathe. Look at the other actor. Say the next true thing. ... Ray, what if I'm not good?"
+        }
+      },
+      {
+        "speaker": "B",
+        "text": "Then you'll be bad for one night, and you'll be better for the next thirty. Now — that's the bell. Don't look at the seats. Look at the light. And Tilly? Break a leg.",
+        "translations": {
+          "zh": "那就今晚演砸一次，接下来三十场都会更好。听——铃响了。别盯着观众席，看着光。还有，蒂莉？祝你好运。",
+          "en": "Then you'll be bad for one night, and you'll be better for the next thirty. Now — that's the bell. Don't look at the seats. Look at the light. And Tilly? Break a leg."
+        },
+        "glossary": {
+          "break a leg": {
+            "zh": "祝你好运（戏剧圈的行话）",
+            "en": "theatre slang for 'good luck' — actors traditionally avoid saying 'good luck' itself"
+          }
+        },
+        "note": {
+          "zh": "剧场里有条老规矩：开演前说 “Good luck” 反而会带来霉运，所以大家改说 “Break a leg.”。它和“摔断腿”没关系，就是一句地道的“祝你好运”。",
+          "en": "There is an old theatre superstition: saying 'Good luck' before a show is meant to bring bad luck, so actors say 'Break a leg' instead. It has nothing to do with broken bones — it's simply the stage way to wish someone luck."
+        }
+      }
+    ],
+    "keyPhrases": [
+      {
+        "text": "You're on.",
+        "meaning": {
+          "zh": "该你上场了。",
+          "en": "In the theatre: it's your turn to go on stage."
+        },
+        "example": "The announcer called her name. You're on."
+      },
+      {
+        "text": "I go blank.",
+        "meaning": {
+          "zh": "我脑子一片空白。",
+          "en": "I suddenly can't think or remember anything."
+        },
+        "example": "Every time the teacher asks me a question, I go blank."
+      },
+      {
+        "text": "Break a leg.",
+        "meaning": {
+          "zh": "祝你好运（剧场行话）。",
+          "en": "Theatre slang for 'good luck'."
+        },
+        "example": "You've got the interview? Break a leg."
+      }
+    ]
+  },
+  {
+    "id": "en-last-ferry",
+    "language": "en",
+    "accentId": "en-US",
+    "type": "film",
+    "level": "B1",
+    "title": "The Last Ferry",
+    "subtitle": {
+      "zh": "末班渡轮 · 雾里的海峡，一位搬去岛上的乘客和一盆柠檬树",
+      "en": "A foggy crossing, a potted lemon tree and a passenger starting over"
+    },
+    "summary": {
+      "zh": "末班渡轮上，水手西奥注意到一位抱着柠檬树的乘客——一段 B1 级影视片段，关于搬到一个只有一条街的岛、开始新生活的忐忑，以及雾如何把岛藏起来又还给你。",
+      "en": "On the last crossing, a deckhand notices a passenger travelling with a lemon tree — a B1 film scene about starting over on an island with one street, and the fog that hides the island then gives it back."
+    },
+    "durationMin": 4,
+    "topics": [
+      "travel",
+      "relationships",
+      "nature",
+      "daily"
+    ],
+    "art": "ocean",
+    "credit": "LingoLoom Original · 原创",
+    "segments": [
+      {
+        "speaker": "B",
+        "text": "That's a fine-looking lemon tree for a night crossing. Here, let me take it while you hold the rail — it's slippery.",
+        "translations": {
+          "zh": "夜里过海还带着这么精神的柠檬树，少见。来，我帮你扶着树，你抓紧栏杆——甲板滑。",
+          "en": "That's a fine-looking lemon tree for a night crossing. Here, let me take it while you hold the rail — it's slippery."
+        },
+        "glossary": {
+          "slippery": {
+            "zh": "滑的；容易滑倒的",
+            "en": "wet and easy to slip on"
+          }
+        }
+      },
+      {
+        "speaker": "A",
+        "text": "Thank you. I'm June. And I'm afraid it's not just the tree — I've got a suitcase, a bag of soil, and a cake that's probably ruined. I'm moving to the island. Today. Well — tonight.",
+        "translations": {
+          "zh": "谢谢。我叫琼。而且恐怕不止这棵树——我还有一只箱子、一袋土，和一个多半已经毁了的蛋糕。我要搬到岛上去。今天。嗯——今晚。",
+          "en": "Thank you. I'm June. And I'm afraid it's not just the tree — I've got a suitcase, a bag of soil, and a cake that's probably ruined. I'm moving to the island. Today. Well — tonight."
+        }
+      },
+      {
+        "speaker": "B",
+        "text": "Tonight. On the last ferry. With a cake. So you're either very brave or very good at last-minute decisions. Theo, by the way. I work this boat four nights a week.",
+        "translations": {
+          "zh": "今晚。末班渡轮。还带着蛋糕。那你要么特别勇敢，要么特别擅长最后一刻做决定。我叫西奥，顺便说。这条船，我一星期开四个晚上。",
+          "en": "Tonight. On the last ferry. With a cake. So you're either very brave or very good at last-minute decisions. Theo, by the way. I work this boat four nights a week."
+        },
+        "glossary": {
+          "last-minute": {
+            "zh": "最后一刻的；临时的",
+            "en": "done just before it is too late"
+          }
+        },
+        "note": {
+          "zh": "介绍自己时，把 “Theo, by the way.” 放在句尾，比 “My name is Theo.” 随意得多，也很适合打断或接话。类似的说法还有 “I'm Theo, by the way.”。",
+          "en": "Dropping 'Theo, by the way' at the end is far more casual than 'My name is Theo.' It's a natural way to slip in an introduction or steer the conversation back. 'I'm Theo, by the way' works the same way."
+        }
+      },
+      {
+        "speaker": "A",
+        "text": "Both, probably. I've bought the little bookshop on Main Street. It has one room, a broken radiator and a view of the water. My daughter thinks I've lost my mind.",
+        "translations": {
+          "zh": "可能两样都占。我买下了主街上那间小书店。只有一间屋子，一台坏了的暖气，还有一片海景。我女儿觉得我疯了。",
+          "en": "Both, probably. I've bought the little bookshop on Main Street. It has one room, a broken radiator and a view of the water. My daughter thinks I've lost my mind."
+        },
+        "glossary": {
+          "lost my mind": {
+            "zh": "疯了；脑子不清醒（常带玩笑语气）",
+            "en": "gone crazy — often said jokingly"
+          }
+        }
+      },
+      {
+        "speaker": "B",
+        "text": "She might be right. In winter, the fog sits on this island for nine days at a time. The ferry runs twice a day, and the shop next to yours sells bread, bait and birthday cards. Everyone will know your name by Friday.",
+        "translations": {
+          "zh": "她也许没说错。到了冬天，雾能在这座岛上一趴就是九天。渡轮一天两班，你隔壁那家店卖面包、鱼饵和生日贺卡。到星期五，全岛都会知道你的名字。",
+          "en": "She might be right. In winter, the fog sits on this island for nine days at a time. The ferry runs twice a day, and the shop next to yours sells bread, bait and birthday cards. Everyone will know your name by Friday."
+        },
+        "note": {
+          "zh": "the shop next to yours = “你隔壁那家店”。yours 是名词性物主代词，相当于 your shop；同理：a friend of mine（我的一位朋友）、that book of hers（她的那本书）。“nine days at a time” 表示“一次连续九天”。",
+          "en": "'The shop next to yours' means 'the shop next to your shop': 'yours' is a possessive pronoun standing in for 'your shop'. The same pattern gives 'a friend of mine', 'that book of hers'. And 'nine days at a time' means nine days in a row."
+        }
+      },
+      {
+        "speaker": "A",
+        "text": "That's what I'm afraid of. And also — a little what I'm hoping for. Is it a mistake to open a bookshop where the ferry only comes twice a day?",
+        "translations": {
+          "zh": "这正是我害怕的。可也有点——正是我盼望的。在一个一天只来两班渡轮的地方开书店，是不是个错误？",
+          "en": "That's what I'm afraid of. And also — a little what I'm hoping for. Is it a mistake to open a bookshop where the ferry only comes twice a day?"
+        }
+      },
+      {
+        "speaker": "B",
+        "text": "Ask me in March. If the fog hasn't eaten you by then, the whole island will be in that shop, arguing about books and buying cake. ... Here we are. Mind the step. I'll carry the tree.",
+        "translations": {
+          "zh": "三月再来问我。要是到那时雾还没把你吞了，全岛的人都会挤进你那间书店，一边为书争个不停，一边买蛋糕。……到了。小心台阶。树我来拎。",
+          "en": "Ask me in March. If the fog hasn't eaten you by then, the whole island will be in that shop, arguing about books and buying cake. ... Here we are. Mind the step. I'll carry the tree."
+        },
+        "glossary": {
+          "mind the step": {
+            "zh": "小心台阶",
+            "en": "watch your step; there is a step here"
+          }
+        }
+      }
+    ],
+    "keyPhrases": [
+      {
+        "text": "lost my mind",
+        "meaning": {
+          "zh": "疯了；脑子不清醒",
+          "en": "gone crazy — usually said with a smile"
+        },
+        "example": "I've bought a bookshop on an island. My daughter thinks I've lost my mind."
+      },
+      {
+        "text": "That's what I'm afraid of.",
+        "meaning": {
+          "zh": "这正是我害怕的。",
+          "en": "That is exactly the thing I fear."
+        },
+        "example": "You might have to move abroad. — That's what I'm afraid of."
+      },
+      {
+        "text": "Mind the step.",
+        "meaning": {
+          "zh": "小心台阶。",
+          "en": "A friendly warning to watch your feet."
+        },
+        "example": "Mind the step — the last one is loose."
+      }
+    ]
+  },
+  {
+    "id": "es-box-of-mangoes",
+    "language": "es",
+    "accentId": "es-MX",
+    "type": "dialogue",
+    "level": "A2",
+    "title": "La caja de mangos",
+    "subtitle": {
+      "zh": "一箱芒果 · 墨西哥慢火车上，一位老太太、一个年轻人，和一只熟透的芒果",
+      "en": "The Box of Mangoes · On a slow train through Mexico, an older woman, a young man and one ripe mango"
+    },
+    "summary": {
+      "zh": "墨西哥慢火车上，一位老太太请对面的年轻人帮忙抬一箱芒果——A2 级对话，练习请求帮忙、表达紧张，还有一句像芒果一样甜的忠告。",
+      "en": "An older woman asks the young man opposite her to help lift a box of mangoes — an A2 dialogue for asking for help, talking about nerves and a little Mexican warmth."
+    },
+    "durationMin": 4,
+    "topics": [
+      "travel",
+      "food",
+      "relationships",
+      "daily"
+    ],
+    "art": "train",
+    "credit": "LingoLoom Original · 原创",
+    "segments": [
+      {
+        "speaker": "A",
+        "text": "Joven, ¿me hace un favor? Esta caja de mangos pesa como un costal de piedras y no puedo levantarla yo sola.",
+        "translations": {
+          "zh": "小伙子，帮我个忙行吗？这箱芒果沉得像一袋石头，我一个人抬不动。",
+          "en": "Young man, could you do me a favour? This box of mangoes weighs as much as a sack of stones, and I can't lift it on my own."
+        },
+        "glossary": {
+          "¿me hace un favor?": {
+            "zh": "能帮我个忙吗？（用 usted 的客气说法）",
+            "en": "could you do me a favour? (polite, usted form)"
+          }
+        },
+        "note": {
+          "zh": "在墨西哥，陌生人之间常用 usted（您）和 “joven” 来称呼年轻人，既礼貌又亲切。¿Me hace un favor? 就是这种客气的请求，比 ¿me ayudas? 更稳妥。",
+          "en": "In Mexico, strangers often use usted (the polite 'you') and call a young person 'joven' — courteous but friendly. ¿Me hace un favor? is a safe, polite way to ask for help."
+        }
+      },
+      {
+        "speaker": "B",
+        "text": "Claro que sí, señora. ¿Dónde la quiere? ... Uf, tiene razón. ¿Qué lleva aquí adentro, ladrillos?",
+        "translations": {
+          "zh": "当然，女士。您想把它放哪儿？……哎哟，您说得对。您这里头装的是砖头吗？",
+          "en": "Of course, ma'am. Where would you like it? ... Phew, you're right. What have you got in here, bricks?"
+        }
+      },
+      {
+        "speaker": "A",
+        "text": "Mangos, joven. Son para mi nieto. Trabaja en Guadalajara y dice que allá los mangos “no saben a nada”. ¡Imagínate! Por eso le llevo estos, de mi árbol.",
+        "translations": {
+          "zh": "芒果呀，小伙子。给我孙子的。他在瓜达拉哈拉上班，说那儿的芒果“什么味儿都没有”。你听听！所以我给他带这些，自家树上结的。",
+          "en": "Mangoes, young man. They're for my grandson. He works in Guadalajara and says the mangoes there “taste of nothing”. Imagine that! So I'm bringing him these, from my tree."
+        }
+      },
+      {
+        "speaker": "B",
+        "text": "Pues se ve que son buenos. Yo voy a Guadalajara también. Tengo una entrevista de trabajo el lunes. La verdad... estoy muy nervioso.",
+        "translations": {
+          "zh": "那看样子是挺好的。我也去瓜达拉哈拉。星期一有个工作面试。说实话……我挺紧张的。",
+          "en": "Well, they look good. I'm going to Guadalajara too. I have a job interview on Monday. Honestly... I'm really nervous."
+        }
+      },
+      {
+        "speaker": "A",
+        "text": "¿Nervioso? Mira, yo trabajé treinta años vendiendo fruta en el mercado. ¿Sabes qué aprendí? Los nervios son como los mangos: si los aprietas mucho, se magullan. Mejor los dejas madurar.",
+        "translations": {
+          "zh": "紧张？我在市场卖了三十年水果。你知道我学到什么了吗？紧张就像芒果：攥得太紧，就捏坏了。不如让它自己慢慢熟。",
+          "en": "Nervous? Listen, I sold fruit at the market for thirty years. Do you know what I learned? Nerves are like mangoes: squeeze them too hard and they bruise. Better to let them ripen."
+        },
+        "glossary": {
+          "se magullan": {
+            "zh": "会被压坏；会碰伤（原形 magullar）",
+            "en": "get bruised (from magullar, to bruise)"
+          }
+        },
+        "note": {
+          "zh": "“Si + 现在时，现在时” 用来说普遍成立的道理：si los aprietas mucho, se magullan（捏得太紧就会坏）。这里 se magullan 的主语是 los mangos，se 表示“被压坏”。",
+          "en": "'Si + present, present' is used for general truths: si los aprietas mucho, se magullan (if you squeeze them too hard, they bruise). Here se magullan has los mangos as its subject, with se giving the passive-like meaning."
+        }
+      },
+      {
+        "speaker": "B",
+        "text": "¿Y si me pongo rojo en la entrevista? ¿Y si se me olvida todo?",
+        "translations": {
+          "zh": "那要是我面试的时候脸涨得通红呢？要是我什么都忘了呢？",
+          "en": "And what if I go bright red in the interview? What if I forget everything?"
+        },
+        "glossary": {
+          "me pongo rojo": {
+            "zh": "我脸红了；我涨红了脸",
+            "en": "I go red; I blush"
+          }
+        }
+      },
+      {
+        "speaker": "A",
+        "text": "Entonces te pones rojo, y sigues hablando. ¿Crees que mi nieto no se pone rojo? A él le pasó lo mismo. Y mira: ya tiene trabajo, y este viernes va a comer mango hasta mancharse la camisa. Toma, llévate uno para el camino.",
+        "translations": {
+          "zh": "那就脸红着，接着往下说。你以为我孙子就不脸红？他也一样。你看：他现在有工作了，这个星期五还要吃芒果吃到把衬衫弄脏。拿着，路上吃一个。",
+          "en": "Then you go red, and you keep talking. You think my grandson doesn't go red? The same thing happened to him. And look: he has a job now, and this Friday he's going to eat mangoes until he stains his shirt. Here, take one for the road."
+        },
+        "glossary": {
+          "para el camino": {
+            "zh": "路上吃；带着路上用（“给路上”的意思）",
+            "en": "for the journey; 'for the road'"
+          }
+        }
+      }
+    ],
+    "keyPhrases": [
+      {
+        "text": "¿Me hace un favor?",
+        "meaning": {
+          "zh": "能帮我个忙吗？",
+          "en": "Could you do me a favour? (polite, usted form)"
+        },
+        "example": "Disculpe, ¿me hace un favor? ¿Me ayuda con esta maleta?"
+      },
+      {
+        "text": "Claro que sí.",
+        "meaning": {
+          "zh": "当然可以。",
+          "en": "Of course."
+        },
+        "example": "¿Puedo abrir la ventana? — Claro que sí."
+      },
+      {
+        "text": "para el camino",
+        "meaning": {
+          "zh": "路上用；带着路上吃",
+          "en": "for the journey; 'for the road'"
+        },
+        "example": "Te preparo un café para el camino."
+      }
+    ]
+  },
+  {
+    "id": "es-neighbours-lemons",
+    "language": "es",
+    "accentId": "es-AR",
+    "type": "story",
+    "level": "B1",
+    "title": "Los limones del vecino",
+    "subtitle": {
+      "zh": "邻居的柠檬 · 布宜诺斯艾利斯，一个院子、一棵越墙的树，和外婆的柠檬水",
+      "en": "The Neighbour's Lemons · A Buenos Aires patio, a lemon tree that leans over the wall, and a grandmother's lemonade"
+    },
+    "summary": {
+      "zh": "布宜诺斯艾利斯的夏天，邻居家的柠檬树枝探过院墙——一篇 B1 级故事，用过去时回忆外婆的柠檬水和那句“别放太多糖”。",
+      "en": "In a Buenos Aires summer, the neighbour's lemon tree leans over the patio wall — a B1 story in the past tense about a grandmother's lemonade and her one rule: never too much sugar."
+    },
+    "durationMin": 4,
+    "topics": [
+      "daily",
+      "food",
+      "relationships",
+      "nature"
+    ],
+    "art": "garden",
+    "credit": "LingoLoom Original · 原创",
+    "segments": [
+      {
+        "text": "En verano, la casa de mi abuela en Buenos Aires olía a jazmín y a tierra húmeda. El patio era pequeño, pero el limonero del vecino no respetaba paredes: se asomaba por encima del muro con sus ramas cargadas, como si quisiera saludar.",
+        "translations": {
+          "zh": "夏天，外婆在布宜诺斯艾利斯的家总有一股茉莉和湿土的味道。院子不大，可邻居家的柠檬树从不理会什么院墙：挂满果子的枝条探过墙头，像是想跟人打招呼。",
+          "en": "In summer, my grandmother's house in Buenos Aires smelled of jasmine and damp earth. The patio was small, but the neighbour's lemon tree had no respect for walls: it leaned over the top with its branches full, as if it wanted to say hello."
+        }
+      },
+      {
+        "text": "El vecino era el señor Alfredo, un hombre de pocas palabras que pasaba las tardes arreglando relojes en su galería. Cada tanto, mi abuela le gritaba desde el patio: “¡Alfredo, le voy a sacar unos limones!” Y él contestaba, sin levantar la vista: “Saque, doña, saque. Para eso están.”",
+        "translations": {
+          "zh": "邻居是阿尔弗雷多先生，话不多，下午总在自家门廊里修钟表。时不时地，外婆会从院子里朝他喊：“阿尔弗雷多，我摘几个柠檬啦！”他头也不抬地回一句：“摘吧，太太，摘吧。它们就为这个长的。”",
+          "en": "The neighbour was Mr. Alfredo, a man of few words who spent his afternoons fixing clocks on his porch. Every so often, my grandmother would shout to him from the patio: “Alfredo, I'm taking a few lemons!” And he would answer without looking up: “Take them, doña, take them. That's what they're for.”"
+        },
+        "glossary": {
+          "cada tanto": {
+            "zh": "时不时地；隔一阵子",
+            "en": "every so often"
+          }
+        },
+        "note": {
+          "zh": "doña 放在名字或称呼前，是对年长女性表示尊敬的称呼；邻居之间这样叫，既客气又亲切。另外，“le voy a sacar unos limones” 里的 le 指阿尔弗雷多，意思是“从您那儿摘几个”。",
+          "en": "Doña goes before an older woman's name or title as a mark of respect — friendly as well as polite between neighbours. In “le voy a sacar unos limones”, le refers to Alfredo: 'I'm going to take a few from you.'"
+        }
+      },
+      {
+        "text": "Mi abuela los lavaba con cuidado, los secaba con un repasador y los partía por la mitad. Nunca los exprimía con un aparato: los apretaba con la mano, despacio, hasta que la cáscara quedaba arrugada. “Con la mano”, decía. “La máquina le saca el alma.”",
+        "translations": {
+          "zh": "外婆把柠檬仔细洗净，用一块布擦干，再切成两半。她从不用榨汁器：只用双手慢慢攥，直到果皮起皱。“用手，”她说，“机器会把它的魂儿榨没的。”",
+          "en": "My grandmother washed them carefully, dried them with a cloth and cut them in half. She never used a juicer: she squeezed them by hand, slowly, until the peel went wrinkled. “With your hand,” she said. “A machine takes the soul out of it.”"
+        },
+        "glossary": {
+          "repasador": {
+            "zh": "厨房抹布（阿根廷说法）",
+            "en": "Argentine Spanish: a kitchen cloth"
+          }
+        }
+      },
+      {
+        "text": "Después venía el azúcar. Ella lo agregaba con una cucharita, revolviendo y probando, revolviendo y probando. Si yo quería echar más, me apartaba la mano: “No, nena. Si lo endulzás demasiado, te olvidás del limón.”",
+        "translations": {
+          "zh": "然后是糖。她用小勺一点一点地加，搅一搅，尝一尝；再搅一搅，再尝一尝。我要是想多放，她就把我的手拨开：“不行，丫头。甜过头了，你就忘了柠檬是什么味儿了。”",
+          "en": "Then came the sugar. She added it with a little spoon, stirring and tasting, stirring and tasting. If I wanted to add more, she pushed my hand away: “No, sweetheart. If you sweeten it too much, you forget the lemon.”"
+        },
+        "glossary": {
+          "endulzás": {
+            "zh": "你把……弄甜（vos 变位，相当于 endulzas）",
+            "en": "you sweeten it (voseo form of endulzar)"
+          }
+        },
+        "note": {
+          "zh": "阿根廷西班牙语用 vos 代替 tú，动词变位也不同：endulzás（= endulzas）、te olvidás（= te olvidas）、querés（= quieres）。nena 是长辈对女孩的亲昵称呼，相当于“丫头”。",
+          "en": "Argentine Spanish uses vos instead of tú, with different verb forms: endulzás (= endulzas), te olvidás (= te olvidas), querés (= quieres). Nena is an affectionate way for an older person to address a girl — like 'sweetheart' or 'kiddo'."
+        }
+      },
+      {
+        "text": "Ahora vivo en un departamento con un patio minúsculo, a diez cuadras de aquella casa. Hace dos veranos planté un limonero en una maceta. Todavía es chico, y la verdad es que da muy pocos limones. La vecina de al lado, eso sí, la señora Berta, tiene un árbol enorme que se asoma por encima de la pared.",
+        "translations": {
+          "zh": "如今我住在一间带小院子的公寓里，离那座老房子只有十个街区。前年夏天，我在花盆里种了一棵柠檬树。它还小，说实话，结不了几个果子。不过，隔壁的邻居贝尔塔太太倒有一棵大树，枝子探过墙头。",
+          "en": "Now I live in an apartment with a tiny patio, ten blocks from that old house. Two summers ago I planted a lemon tree in a pot. It's still small, and honestly it gives very few lemons. The neighbour next door, though — Mrs. Berta — has a huge tree that leans over the wall."
+        },
+        "glossary": {
+          "cuadras": {
+            "zh": "街区（拉美城市里计算距离的单位）",
+            "en": "city blocks"
+          }
+        }
+      },
+      {
+        "text": "El sábado pasado le grité desde el patio: “¡Berta, le voy a sacar unos limones!” Y ella me contestó, sin levantar la vista: “Saque, doña, saque. Para eso están.” Esa noche hice limonada con la mano, despacio, y no la endulcé de más. Por un segundo, el patio entero olió a jazmín.",
+        "translations": {
+          "zh": "上个星期六，我站在院子里朝她喊：“贝尔塔，我摘几个柠檬啦！”她头也不抬地回我：“摘吧，太太，摘吧。它们就为这个长的。”那天晚上，我用手慢慢挤了柠檬汁，没放太多糖。有那么一瞬间，整个院子都是茉莉香。",
+          "en": "Last Saturday I shouted from the patio: “Berta, I'm taking a few lemons!” And she answered without looking up: “Take them, doña, take them. That's what they're for.” That night I made lemonade by hand, slowly, and I didn't sweeten it too much. For a second, the whole patio smelled of jasmine."
+        }
+      }
+    ],
+    "keyPhrases": [
+      {
+        "text": "cada tanto",
+        "meaning": {
+          "zh": "时不时地；隔一阵子",
+          "en": "every so often"
+        },
+        "example": "Cada tanto, el señor Alfredo levanta la vista de sus relojes."
+      },
+      {
+        "text": "sin levantar la vista",
+        "meaning": {
+          "zh": "头也不抬",
+          "en": "without looking up"
+        },
+        "example": "Contestó sin levantar la vista del libro."
+      },
+      {
+        "text": "Si lo endulzás demasiado, te olvidás del limón.",
+        "meaning": {
+          "zh": "甜过头了，你就忘了柠檬是什么味儿了。",
+          "en": "If you sweeten it too much, you forget the lemon. (voseo)"
+        }
+      }
+    ]
+  },
+  {
+    "id": "es-lights-go-out",
+    "language": "es",
+    "accentId": "es-ES",
+    "type": "podcast",
+    "level": "B2",
+    "title": "La luz que se apaga",
+    "subtitle": {
+      "zh": "灯暗下来的时候 · 马德里一家社区小影院，两个朋友聊“为什么还去电影院”",
+      "en": "When the Lights Go Down · Two friends and a small neighbourhood cinema in Madrid ask why we still go to the pictures"
+    },
+    "summary": {
+      "zh": "露西亚和托马斯经营着一家只有一百二十个座位的小影院，他们聊周二下午四点半的那场电影、门口排队的陌生人、散场后的散步，以及为什么灯一暗，大家就像变成了同一种人——B2 级，自然西班牙口语与电影文化词汇。",
+      "en": "Lucía and Tomás run a 120-seat neighbourhood cinema and talk about a 4:30 show on a Tuesday, the strangers in the queue, the walk home and why, when the lights go down, everyone becomes the same kind of person — B2 listening in natural Peninsular Spanish."
+    },
+    "durationMin": 5,
+    "topics": [
+      "arts",
+      "culture",
+      "city",
+      "relationships"
+    ],
+    "art": "studio",
+    "credit": "LingoLoom Original · 原创",
+    "segments": [
+      {
+        "speaker": "A",
+        "text": "Bueno, Tomás, llevamos seis años con el cine. Y todavía hay gente que nos pregunta: “¿Pero quién va hoy al cine?” Pues mira, el martes pasado vinieron cuarenta y dos personas a ver una película de hace cincuenta años. Un martes. A las cuatro y media.",
+        "translations": {
+          "zh": "好吧，托马斯，我们开这家影院六年了。还是有人问我们：“可如今谁还去电影院啊？”你猜怎么着，上周二，四十二个人跑来看一部五十年前的老片子。周二。下午四点半。",
+          "en": "Well, Tomás, we've had the cinema for six years now. And people still ask us: “But who goes to the cinema these days?” Well look — last Tuesday, forty-two people came to see a film from fifty years ago. A Tuesday. At half past four."
+        },
+        "note": {
+          "zh": "hoy 在这里不是“今天”，而是“如今、现在”：¿Quién va hoy al cine? = 现在谁还去电影院？说钟点要用 a las cuatro y media（四点半），别漏掉 a。",
+          "en": "Hoy here doesn't mean 'today' but 'nowadays': ¿Quién va hoy al cine? = who goes to the cinema these days? For clock times, use a las cuatro y media (at half past four) — don't drop the 'a'."
+        }
+      },
+      {
+        "speaker": "B",
+        "text": "Cuarenta y dos. Y eso que llovía. Yo, cuando empezamos, pensaba que el cine era la película. Ahora creo que el cine es lo que pasa antes y después: la gente comprando la entrada, la cola en la puerta, las luces del hall. La película es la excusa.",
+        "translations": {
+          "zh": "四十二个人。而且还是在下雨。刚开始那会儿，我以为电影院就是电影。现在我觉着，电影院是电影前后发生的那些事：大家买票、门口排队、大厅里的灯。电影只是个由头。",
+          "en": "Forty-two. And that was even though it was raining. When we started, I thought the cinema was the film. Now I think the cinema is what happens before and after: people buying tickets, the queue at the door, the lights in the lobby. The film is the excuse."
+        },
+        "glossary": {
+          "la cola": {
+            "zh": "队伍；排队",
+            "en": "queue; line"
+          }
+        }
+      },
+      {
+        "speaker": "A",
+        "text": "Y luego está el momento. Ya sabes, el que no se puede repetir en casa: se apagan las luces, se hace el silencio, y todo el mundo se queda mirando la misma pantalla. De repente, cuarenta desconocidos respiran a la vez. Eso en casa no pasa.",
+        "translations": {
+          "zh": "还有那一刻。你知道的，在家永远复制不了的那一刻：灯灭了，安静下来，所有人盯着同一块银幕。突然之间，四十个陌生人一起呼吸。这种事，在家里不会发生。",
+          "en": "And then there's the moment. You know, the one you can't repeat at home: the lights go out, it goes quiet, and everyone is looking at the same screen. Suddenly, forty strangers breathe at the same time. That doesn't happen at home."
+        },
+        "glossary": {
+          "se apagan las luces": {
+            "zh": "灯灭了",
+            "en": "the lights go out"
+          }
+        }
+      },
+      {
+        "speaker": "B",
+        "text": "Es verdad. Y fíjate en otra cosa: en casa eliges. Aquí no. Aquí te sientas donde te sientas, tienes que compartir la película con el de al lado, aunque le guste o no. Y eso te obliga a mirarla de otra manera. A mí las películas que más me han cambiado no son las que elegí yo solo, sino las que vi con mi abuelo en un cine de barrio.",
+        "translations": {
+          "zh": "没错。而且你注意另一件事：在家，是你挑片子；在这儿，不行。在这儿，不管你坐哪儿，你都得跟旁边的人共享这部片子，不管他喜不喜欢。这就逼着你换一种方式去看。对我来说，真正改变过我的电影，不是我自己一个人挑的，而是跟爷爷在街坊影院里一起看的那些。",
+          "en": "True. And notice something else: at home you choose. Here you don't. Here, wherever you sit, you have to share the film with the person next to you, whether they like it or not. And that forces you to watch it differently. The films that have changed me most aren't the ones I chose on my own, but the ones I saw with my grandfather at a neighbourhood cinema."
+        },
+        "glossary": {
+          "cine de barrio": {
+            "zh": "社区小影院；街坊电影院",
+            "en": "a small neighbourhood cinema"
+          }
+        },
+        "note": {
+          "zh": "“el de al lado” = 旁边那个人。el / la de + 地点 常用来指人：el de la tienda（店里那位）、la de la puerta（门口那位）。fíjate 是 fijarse 的命令式，用来提醒对方注意：“你想想看”。",
+          "en": "“El de al lado” means 'the person next to you'. El/la de + place is a common way to point to a person: el de la tienda (the man in the shop), la de la puerta (the woman at the door). Fíjate is the imperative of fijarse — 'notice', 'think about it'."
+        }
+      },
+      {
+        "speaker": "A",
+        "text": "Y el paseo de después. Eso no me lo quites. Salir a la calle, que todavía te dure la película en la cabeza, y comentarla con quien vaya contigo. Nosotros, cuando era pequeña, salíamos y mi madre ya estaba discutiendo con mi padre sobre el final antes de llegar a la esquina.",
+        "translations": {
+          "zh": "还有散场后的那段路。这个你可别给我拿走。走到街上，电影还在脑子里转，一边走一边跟同行的人聊。我小时候，一出影院，我妈还没走到街角，就已经开始跟我爸为结局吵起来了。",
+          "en": "And the walk afterwards. Don't take that away from me. Stepping out into the street, the film still going round in your head, and talking it over with whoever came with you. When I was small, we'd come out and my mother would already be arguing with my father about the ending before we reached the corner."
+        },
+        "glossary": {
+          "el paseo de después": {
+            "zh": "散场后的那段散步",
+            "en": "the walk after the film"
+          }
+        }
+      },
+      {
+        "speaker": "B",
+        "text": "Y ahora viene la pregunta incómoda. Con las plataformas, las series, las pantallas enormes en casa... ¿esto tiene futuro? Porque yo, a veces, a las dos de la mañana, cuando estoy contando la caja, pienso: “Tomás, ¿qué estás haciendo?”",
+        "translations": {
+          "zh": "现在来个让人不舒服的问题。有流媒体、有剧集、有家里那块大屏幕……这东西还有未来吗？因为我有时候，凌晨两点，一边数着当天的票款一边想：“托马斯，你到底在干什么？”",
+          "en": "And now the awkward question. With streaming, series, enormous screens at home... does this have a future? Because sometimes, at two in the morning, while I'm counting the till, I think: “Tomás, what are you doing?”"
+        }
+      },
+      {
+        "speaker": "A",
+        "text": "Yo creo que tiene futuro, pero no el que nos gustaría. No vamos a hacernos ricos, Tomás. Vamos a ser el sitio al que la gente viene cuando quiere acordarse de que una película se ve mejor acompañada. Y mientras haya cuarenta personas dispuestas a venir un martes a las cuatro y media, yo abro la puerta.",
+        "translations": {
+          "zh": "我觉得它有未来，只是不是我们想要的那种未来。我们不会发财，托马斯。我们会成为那样一个地方：人们想重新记起“电影要有人一起看才好看”的时候，就会来。只要还有四十个人愿意星期二下午四点半来，我就开门。",
+          "en": "I think it has a future — just not the one we'd like. We're not going to get rich, Tomás. We're going to be the place people come to when they want to remember that a film is better with company. And as long as there are forty people willing to come on a Tuesday at half past four, I'll open the door."
+        }
+      }
+    ],
+    "keyPhrases": [
+      {
+        "text": "¿Pero quién va hoy al cine?",
+        "meaning": {
+          "zh": "可如今谁还去电影院啊？",
+          "en": "But who goes to the cinema nowadays? ('hoy' = these days)"
+        },
+        "example": "¿Quién escribe cartas hoy? — Pues mi abuela."
+      },
+      {
+        "text": "Se apagan las luces.",
+        "meaning": {
+          "zh": "灯灭了。",
+          "en": "The lights go out."
+        },
+        "example": "Se apagaron las luces y empezó la película."
+      },
+      {
+        "text": "el paseo de después",
+        "meaning": {
+          "zh": "散场后的那段散步",
+          "en": "the walk home after the film"
+        },
+        "example": "Lo mejor del cine es el paseo de después."
+      }
+    ]
+  },
+  {
+    "id": "zh-last-bunch-of-greens",
+    "language": "zh",
+    "accentId": "zh-CN",
+    "type": "dialogue",
+    "level": "A2",
+    "title": "留给你的一把青菜",
+    "subtitle": {
+      "zh": "菜市场快收摊时，陈姐给老周留了最后一把空心菜",
+      "en": "The Last Bunch of Greens · At closing time in a neighbourhood market, Auntie Chen has kept a bunch of water spinach for Mr. Zhou"
+    },
+    "summary": {
+      "zh": "傍晚六点五十，菜市场快收摊了，卖菜的陈姐给老主顾老周留了一把空心菜，两个人从怎么炒菜聊到他女儿要回家——A2 级日常对话，全是买菜、做饭时用得上的自然口语。",
+      "en": "At ten to seven, the market is packing up; Auntie Chen has kept a bunch of water spinach for her regular, Mr. Zhou, and their chat drifts from stir-frying to his daughter coming home — A2 dialogue full of natural market and kitchen Chinese."
+    },
+    "durationMin": 3,
+    "topics": [
+      "food",
+      "daily",
+      "relationships",
+      "city"
+    ],
+    "art": "market",
+    "credit": "LingoLoom Original · 原创",
+    "segments": [
+      {
+        "speaker": "A",
+        "text": "周哥，来啦？就等你了。这把空心菜给你留着的，再晚两分钟，我就带回家自己吃了。",
+        "translations": {
+          "zh": "周哥，来啦？就等你了。这把空心菜给你留着的，再晚两分钟，我就带回家自己吃了。",
+          "en": "Zhou, there you are! I was waiting for you. I kept this bunch of water spinach for you — two minutes later and I'd have taken it home myself."
+        },
+        "glossary": {
+          "空心菜": {
+            "zh": "一种常见绿叶菜，茎是空心的，也叫蕹菜",
+            "en": "water spinach, a common leafy green with hollow stems"
+          }
+        },
+        "note": {
+          "zh": "“一把青菜”里的“把”是量词，用于成把的东西：一把青菜、一把伞、一把钥匙。别和“把”字句里的介词“把”弄混。",
+          "en": "In 一把青菜, 把 is a measure word for things held in a bunch: 一把青菜 (a bunch of greens), 一把伞 (an umbrella), 一把钥匙 (a key). Don't confuse it with the 把 in 把字句, which marks the object."
+        }
+      },
+      {
+        "speaker": "B",
+        "text": "陈姐，你这记性真好。我今天加班，刚出地铁就跑过来了。多少钱？",
+        "translations": {
+          "zh": "陈姐，你这记性真好。我今天加班，刚出地铁就跑过来了。多少钱？",
+          "en": "Auntie Chen, what a memory you've got. I worked late today and ran straight here from the metro. How much?"
+        }
+      },
+      {
+        "speaker": "A",
+        "text": "三块五。零头不要了，给三块。对了，你上次问我这菜怎么炒才不黑。我教你：锅要热，火要大，油一热就下锅，翻两下就盛出来，千万别盖锅盖。",
+        "translations": {
+          "zh": "三块五。零头不要了，给三块。对了，你上次问我这菜怎么炒才不黑。我教你：锅要热，火要大，油一热就下锅，翻两下就盛出来，千万别盖锅盖。",
+          "en": "Three and a half yuan. Forget the fifty cents — give me three. By the way, last time you asked how to stir-fry this so it doesn't go dark. Here's my method: get the wok hot, use high heat, throw it in as soon as the oil is hot, toss it a couple of times and dish it out. Whatever you do, don't put the lid on."
+        },
+        "glossary": {
+          "零头": {
+            "zh": "价钱里不够整数的部分；这里指五毛钱",
+            "en": "the odd cents; the small remainder of a price"
+          }
+        },
+        "note": {
+          "zh": "“千万”用在祈使句里，表示“务必、一定”，常和否定连用：千万别盖锅盖（一定不要盖）。比单说“别”语气更强。",
+          "en": "千万 before an imperative means 'be sure to' or 'whatever you do', and is often used with a negative: 千万别盖锅盖 — 'whatever you do, don't put the lid on.' It is stronger than a plain 别."
+        }
+      },
+      {
+        "speaker": "B",
+        "text": "不盖锅盖？我每次都盖，难怪炒出来又黄又软。陈姐，你这手艺，比饭店的强。",
+        "translations": {
+          "zh": "不盖锅盖？我每次都盖，难怪炒出来又黄又软。陈姐，你这手艺，比饭店的强。",
+          "en": "No lid? I always put the lid on — no wonder mine comes out yellow and soft. Auntie Chen, your cooking beats any restaurant's."
+        }
+      },
+      {
+        "speaker": "A",
+        "text": "哪有。对了，你闺女这周回来吧？上回你说她学校放假。",
+        "translations": {
+          "zh": "哪有。对了，你闺女这周回来吧？上回你说她学校放假。",
+          "en": "Oh, come on. By the way, your daughter's coming home this week, isn't she? Last time you said her school was on break."
+        },
+        "glossary": {
+          "闺女": {
+            "zh": "女儿（口语，带亲昵语气）",
+            "en": "daughter (colloquial and affectionate)"
+          }
+        }
+      },
+      {
+        "speaker": "B",
+        "text": "对，周五晚上到。她老说学校食堂的青菜没味儿，我想给她做两个菜。可她吃辣不行，我又怕做淡了她不爱吃。",
+        "translations": {
+          "zh": "对，周五晚上到。她老说学校食堂的青菜没味儿，我想给她做两个菜。可她吃辣不行，我又怕做淡了她不爱吃。",
+          "en": "That's right, Friday evening. She keeps saying the greens at the school canteen have no taste, so I want to cook a couple of dishes for her. But she can't handle spicy food, and I'm worried that if I keep it mild she won't enjoy it."
+        }
+      },
+      {
+        "speaker": "A",
+        "text": "你呀，想多了。青菜嘛，蒜末多一点，盐少放一点，出锅前淋几滴香油，就香得很。她要是爱吃，你就说是我教的；她要是不爱吃，你就说你自己瞎做的。",
+        "translations": {
+          "zh": "你呀，想多了。青菜嘛，蒜末多一点，盐少放一点，出锅前淋几滴香油，就香得很。她要是爱吃，你就说是我教的；她要是不爱吃，你就说你自己瞎做的。",
+          "en": "Oh, you. You're overthinking it. For greens, use a bit more minced garlic, a bit less salt, and drizzle a few drops of sesame oil right before they leave the wok — they'll smell wonderful. If she likes it, tell her I taught you. If she doesn't, tell her you made it up yourself."
+        },
+        "glossary": {
+          "香油": {
+            "zh": "芝麻油；出锅前淋几滴能提香",
+            "en": "sesame oil — a few drops at the end add a lovely aroma"
+          }
+        }
+      }
+    ],
+    "keyPhrases": [
+      {
+        "text": "给你留着的",
+        "meaning": {
+          "zh": "特意给你留着的",
+          "en": "saved for you on purpose"
+        },
+        "example": "这最后一个包子，是给你留着的。"
+      },
+      {
+        "text": "零头不要了",
+        "meaning": {
+          "zh": "零头抹掉，不用给了",
+          "en": "keep the change; forget the odd cents"
+        },
+        "example": "二十块三？零头不要了，给二十就行。"
+      },
+      {
+        "text": "锅要热，火要大",
+        "meaning": {
+          "zh": "锅要烧热，火要开大",
+          "en": "get the wok hot and the heat high"
+        },
+        "example": "炒青菜，锅要热，火要大，翻两下就出锅。"
+      }
+    ]
+  },
+  {
+    "id": "zh-grandmas-radio",
+    "language": "zh",
+    "accentId": "zh-TW",
+    "type": "story",
+    "level": "B1",
+    "title": "阿嬤的收音機",
+    "subtitle": {
+      "zh": "阿嬷的收音机 · 台南老厝里，一台收音机、一场午后雨，和一首她听了许多年的歌",
+      "en": "Grandma's Radio · An old house in Tainan, an afternoon storm and a song she has listened to for years"
+    },
+    "summary": {
+      "zh": "台南的夏天，午后常常下雨；一个孙女回到阿嬷家，听见那台老收音机里传来一首熟悉的歌，才发现阿嬷每天四点打开广播，是在等一首献给阿公的歌——B1 级故事，满是台湾日常的气味与声音。",
+      "en": "Summers in Tainan rain often in the afternoon; a granddaughter comes home to Grandma's old house, hears a familiar song on her old radio and realises why she switches it on at four every day — a B1 story full of the sounds and smells of everyday Taiwan."
+    },
+    "durationMin": 4,
+    "topics": [
+      "relationships",
+      "culture",
+      "daily",
+      "arts"
+    ],
+    "art": "rain",
+    "featured": true,
+    "credit": "LingoLoom Original · 原创",
+    "segments": [
+      {
+        "text": "台南的夏天，午後常常下雨。我提著一袋芒果走進巷子，遠遠就聽見阿嬤家那台老收音機的聲音，從鐵皮屋頂下傳出來，混著雨聲，像有人在隔壁房間小聲聊天。",
+        "translations": {
+          "zh": "台南的夏天，午後常常下雨。我提著一袋芒果走進巷子，遠遠就聽見阿嬤家那台老收音機的聲音，從鐵皮屋頂下傳出來，混著雨聲，像有人在隔壁房間小聲聊天。",
+          "en": "Summers in Tainan rain often in the afternoon. I walked into the alley with a bag of mangoes, and from far off I heard the old radio at Grandma's house drifting out from under the tin roof, mixed with the rain, like someone chatting quietly in the next room."
+        }
+      },
+      {
+        "text": "阿嬤坐在騎樓下的藤椅裡，腳邊放著一盆剛洗好的菜。收音機擺在窗台上，天線歪歪的，用一條橡皮筋固定著。她沒回頭，只說：「回來啦？坐，節目快要開始了。」",
+        "translations": {
+          "zh": "阿嬤坐在騎樓下的藤椅裡，腳邊放著一盆剛洗好的菜。收音機擺在窗台上，天線歪歪的，用一條橡皮筋固定著。她沒回頭，只說：「回來啦？坐，節目快要開始了。」",
+          "en": "Grandma was sitting in a rattan chair under the arcade, a basin of freshly washed greens by her feet. The radio sat on the windowsill, its antenna crooked and held in place with a rubber band. She didn't turn around. “You're back? Sit down — the programme's about to start.”"
+        },
+        "glossary": {
+          "騎樓": {
+            "zh": "骑楼（台湾常见的沿街带顶走廊，可以遮阳避雨）",
+            "en": "arcade — a covered walkway along a row of houses or shops, common in Taiwan"
+          }
+        },
+        "note": {
+          "zh": "騎樓（简体：骑楼）是台湾街屋前常见的带顶走廊，遮阳也避雨。阿嬷把藤椅搬到骑楼下，是台湾老社区里再熟悉不过的午后场景。",
+          "en": "A 騎樓 (qílóu, arcade) is the covered walkway in front of shophouses in Taiwan — shade from the sun and shelter from the rain. Grandma's rattan chair under the arcade is an everyday afternoon scene in old Taiwanese neighbourhoods."
+        }
+      },
+      {
+        "text": "那是巷口一家小電台的節目，下午四點到六點，放的全是老歌。主持人嗓門很大，講話像在跟整條巷子的人吵架。我從小聽到大，從來沒認真聽過。阿嬤卻每天準時打開，連廣告都捨不得錯過。",
+        "translations": {
+          "zh": "那是巷口一家小電台的節目，下午四點到六點，放的全是老歌。主持人嗓門很大，講話像在跟整條巷子的人吵架。我從小聽到大，從來沒認真聽過。阿嬤卻每天準時打開，連廣告都捨不得錯過。",
+          "en": "It was a programme on a small radio station at the end of the alley, from four to six in the afternoon, and every song it played was old. The host had a booming voice and talked as if he were arguing with the whole street. I'd heard it all my life and never really listened. Grandma switched it on every day on the dot and wouldn't miss even the adverts."
+        }
+      },
+      {
+        "text": "那天下午，主持人忽然說：「接下來這首，是台南一位聽眾點的。她說，她先生以前最愛在吃完飯後聽這首歌。現在人不在了，她還是每天四點打開收音機。」阿嬤的手停在半空中，拿著一片還沒削完的芒果。",
+        "translations": {
+          "zh": "那天下午，主持人忽然說：「接下來這首，是台南一位聽眾點的。她說，她先生以前最愛在吃完飯後聽這首歌。現在人不在了，她還是每天四點打開收音機。」阿嬤的手停在半空中，拿著一片還沒削完的芒果。",
+          "en": "That afternoon, the host said suddenly: “Next up is a song requested by a listener in Tainan. She says her husband loved to hear it after dinner. He's gone now, but she still turns on the radio at four every day.” Grandma's hand stopped in mid-air, holding a slice of mango she hadn't finished peeling."
+        },
+        "glossary": {
+          "點": {
+            "zh": "点播（歌曲）；这里指听众打电话或写信点歌",
+            "en": "request (a song); dedicate a song on the radio"
+          }
+        }
+      },
+      {
+        "text": "我轉頭看她。她沒有哭，只是把芒果放下，慢慢擦手，然後說：「你阿公以前都嘛說，這首歌要配一盤芒果才對味。」她笑了一下，眼睛卻看著窗外。雨越下越大，打在鐵皮上，答答答地響。",
+        "translations": {
+          "zh": "我轉頭看她。她沒有哭，只是把芒果放下，慢慢擦手，然後說：「你阿公以前都嘛說，這首歌要配一盤芒果才對味。」她笑了一下，眼睛卻看著窗外。雨越下越大，打在鐵皮上，答答答地響。",
+          "en": "I turned to look at her. She wasn't crying. She just set the mango down, wiped her hands slowly and said, “Your grandpa always used to say this song goes best with a plate of mangoes.” She smiled a little, but her eyes were on the window. The rain came down harder, drumming on the tin roof."
+        },
+        "glossary": {
+          "都嘛": {
+            "zh": "台湾口语：总是、都这么说（带一点“你也知道”的语气）",
+            "en": "Taiwanese colloquial: 'always', with a soft 'you know how it is' tone"
+          },
+          "對味": {
+            "zh": "对味；搭配得刚刚好",
+            "en": "goes well together; hits the right note"
+          }
+        },
+        "note": {
+          "zh": "“都嘛”是台湾口语里常见的说法，受闽南语影响，意思接近“总是、都这么说”，带着一点理所当然的亲切感。台湾日常还常说“阿嬷”（奶奶/外婆）、“阿公”（爷爷/外公）。",
+          "en": "都嘛 is a common Taiwanese colloquialism, influenced by Hokkien; it means 'always' with a warm 'that's just how it is' tone. Everyday Taiwanese Mandarin also uses 阿嬷 (grandma) and 阿公 (grandpa)."
+        }
+      },
+      {
+        "text": "那天我們把那首歌聽完了。阿嬤又削了一片芒果，放在我手裡。收音機裡換了下一首歌，她跟著哼了兩句，聲音很小，像怕被誰聽見。後來我回台北，每次在超商聽見那首歌，都會想起那個下雨的下午，還有芒果的香味。",
+        "translations": {
+          "zh": "那天我們把那首歌聽完了。阿嬤又削了一片芒果，放在我手裡。收音機裡換了下一首歌，她跟著哼了兩句，聲音很小，像怕被誰聽見。後來我回台北，每次在超商聽見那首歌，都會想起那個下雨的下午，還有芒果的香味。",
+          "en": "We listened to that song all the way through. Grandma cut another slice of mango and put it in my hand. The radio moved on to the next song, and she hummed two lines along with it, very softly, as if she was afraid someone might hear. Later, back in Taipei, whenever I heard that song in a convenience store, I'd think of that rainy afternoon — and the smell of mangoes."
+        }
+      }
+    ],
+    "keyPhrases": [
+      {
+        "text": "節目快要開始了",
+        "meaning": {
+          "zh": "节目快要开始了",
+          "en": "the programme is about to start"
+        },
+        "example": "快坐好，節目快要開始了。"
+      },
+      {
+        "text": "人不在了",
+        "meaning": {
+          "zh": "人不在了（委婉说法，指已经过世）",
+          "en": "has passed away (a gentle way to say it)"
+        },
+        "example": "阿公人不在了以後，阿嬤還是每天打開收音機。"
+      },
+      {
+        "text": "對味",
+        "meaning": {
+          "zh": "对味；搭配得刚刚好",
+          "en": "goes well together; just right"
+        },
+        "example": "這首歌配一盤芒果才對味。"
+      }
+    ]
+  },
+  {
+    "id": "zh-bicycle-stand",
+    "language": "zh",
+    "accentId": "zh-CN-northeast",
+    "type": "video",
+    "level": "B1",
+    "title": "老李的修车摊",
+    "subtitle": {
+      "zh": "老李的修车摊 · 沈阳小区门口，一位修了二十八年自行车的师傅",
+      "en": "Old Li's Bicycle Stand · Twenty-eight years of fixing bikes at the gate of a Shenyang housing estate"
+    },
+    "summary": {
+      "zh": "沈阳的十一月，老李的修车摊已经支在小区门口，他听声音就能知道车哪儿有毛病，五块钱修好一辆车，还总说“下回再说”——B1 级短视频，带你听听带劲儿的东北话和街坊之间的人情味。",
+      "en": "November in Shenyang, and Old Li's bicycle stand is already open at the gate of the housing estate; he can hear what's wrong with a bike, fixes it for five yuan and always says 'pay me next time' — a B1 short video for the warm, quick music of northeastern Mandarin."
+    },
+    "durationMin": 4,
+    "topics": [
+      "work",
+      "city",
+      "daily",
+      "relationships"
+    ],
+    "art": "city",
+    "credit": "LingoLoom Original · 原创",
+    "segments": [
+      {
+        "text": "沈阳的十一月，早上七点，风像小刀子似的。老李的修车摊已经支在小区门口了：一把大伞、一个小马扎、一个掉漆的工具箱，还有一个永远冒着热气的保温杯。",
+        "translations": {
+          "zh": "沈阳的十一月，早上七点，风像小刀子似的。老李的修车摊已经支在小区门口了：一把大伞、一个小马扎、一个掉漆的工具箱，还有一个永远冒着热气的保温杯。",
+          "en": "Seven in the morning, November in Shenyang, and the wind cuts like a little knife. Old Li's bicycle stand is already up at the gate of the housing estate: a big umbrella, a small folding stool, a paint-chipped toolbox, and a thermos that never stops steaming."
+        },
+        "glossary": {
+          "小马扎": {
+            "zh": "一种可以折叠的小凳子",
+            "en": "a small folding stool"
+          }
+        },
+        "note": {
+          "zh": "小区是中国城市里最基本的居住单位：几栋楼围成一片，有大门、有物业，也有修车摊、菜店和遛弯的邻居。老李把摊子支在小区门口，做的是街坊生意。",
+          "en": "A 小区 (xiǎoqū) is the basic unit of urban life in China: a cluster of apartment buildings with a gate and a management office — and, often, a bike repair stand, a veg shop and neighbours out for a stroll. Old Li sets up at the gate, and his customers are the people who live there."
+        }
+      },
+      {
+        "text": "老李今年六十三，在这条街修了二十八年车。他有个绝活：不用看，光听声音就知道哪儿有毛病。链条松了是“哗啦哗啦”，闸不灵是“吱——”，车轴缺油，是“咯吱、咯吱”。",
+        "translations": {
+          "zh": "老李今年六十三，在这条街修了二十八年车。他有个绝活：不用看，光听声音就知道哪儿有毛病。链条松了是“哗啦哗啦”，闸不灵是“吱——”，车轴缺油，是“咯吱、咯吱”。",
+          "en": "Old Li is sixty-three and has repaired bikes on this street for twenty-eight years. He has a party trick: he doesn't need to look — one listen tells him what's wrong. A loose chain goes “clatter-clatter”, a weak brake goes “squeak”, and a dry axle goes “creak, creak”."
+        }
+      },
+      {
+        "speaker": "A",
+        "text": "李叔，我这车咋回事啊？一蹬就咯噔咯噔的，跟骑了个拖拉机似的。",
+        "translations": {
+          "zh": "李叔，我这车咋回事啊？一蹬就咯噔咯噔的，跟骑了个拖拉机似的。",
+          "en": "Uncle Li, what's wrong with my bike? Every time I pedal it goes clunk-clunk, like I'm riding a tractor."
+        },
+        "glossary": {
+          "咋回事": {
+            "zh": "怎么回事；出了什么问题（东北口语）",
+            "en": "what's the matter; what's going on (northeastern colloquial)"
+          }
+        }
+      },
+      {
+        "speaker": "B",
+        "text": "闺女，别急。我瞅瞅。……嗯，后轴松了，链条也干了。咋整呢？给你紧一紧，上点油，五块钱，指定好使。",
+        "translations": {
+          "zh": "闺女，别急。我瞅瞅。……嗯，后轴松了，链条也干了。咋整呢？给你紧一紧，上点油，五块钱，指定好使。",
+          "en": "Don't you worry, dear. Let me have a look. ... Mm, the rear axle's loose and the chain's dried out. What do we do about that? I'll tighten it up and oil it — five yuan, and it'll work, guaranteed."
+        },
+        "glossary": {
+          "指定好使": {
+            "zh": "保证好用；肯定管用（东北口语）",
+            "en": "guaranteed to work (northeastern colloquial)"
+          }
+        },
+        "note": {
+          "zh": "“我瞅瞅”“咋整”“指定好使”都是东北话里常听到的说法：瞅 = 看，咋 = 怎么，指定 = 一定、肯定。东北话属于北方方言，大部分北方人和许多南方人都听得懂，语气热乎，还带点幽默。“闺女”常是长辈对年轻女性的亲切称呼，不一定真是自己的女儿。",
+          "en": "我瞅瞅 (let me have a look), 咋整 (what do we do?) and 指定好使 (guaranteed to work) are everyday northeastern expressions: 瞅 = look, 咋 = how, 指定 = certainly. Northeastern Mandarin is a northern variety that most Chinese speakers can follow, known for its warmth and dry humour. 闺女 is a friendly way for an older person to address a young woman — she isn't necessarily his daughter."
+        }
+      },
+      {
+        "text": "老李干活儿麻利，三下五除二，车轴紧了，链条亮了，连车铃都给擦了一遍。小赵掏出手机要扫码，老李把手一摆：“扫啥呀，下回再说。”",
+        "translations": {
+          "zh": "老李干活儿麻利，三下五除二，车轴紧了，链条亮了，连车铃都给擦了一遍。小赵掏出手机要扫码，老李把手一摆：“扫啥呀，下回再说。”",
+          "en": "Old Li works fast. In no time at all the axle is tight, the chain is gleaming, and he has even wiped down the bell. Xiao Zhao takes out her phone to scan the code. Old Li waves his hand: “Scan what? Pay me next time.”"
+        },
+        "glossary": {
+          "三下五除二": {
+            "zh": "形容做事干脆利落，很快完成",
+            "en": "in a jiffy; quickly and neatly"
+          }
+        }
+      },
+      {
+        "speaker": "A",
+        "text": "那可不行，您这大冷天的。……那这样，李叔，我刚买的烤地瓜，还热乎呢，您趁热吃。车我骑走了啊，谢谢李叔！",
+        "translations": {
+          "zh": "那可不行，您这大冷天的。……那这样，李叔，我刚买的烤地瓜，还热乎呢，您趁热吃。车我骑走了啊，谢谢李叔！",
+          "en": "I can't do that, not in this cold. ... Tell you what, Uncle Li: I just bought these roast sweet potatoes, they're still hot. You eat them while they're warm. I'm riding off now — thank you, Uncle Li!"
+        }
+      },
+      {
+        "text": "小赵骑着车走了，铃铛叮铃响了两声。老李掰开一个烤地瓜，热气一下子冒出来，糊了他的眼镜。他低头咬了一口，笑得眼睛都眯起来了。旁边那辆旧自行车上，牌子还写着：打气，免费。",
+        "translations": {
+          "zh": "小赵骑着车走了，铃铛叮铃响了两声。老李掰开一个烤地瓜，热气一下子冒出来，糊了他的眼镜。他低头咬了一口，笑得眼睛都眯起来了。旁边那辆旧自行车上，牌子还写着：打气，免费。",
+          "en": "Xiao Zhao rides off, and the bell rings twice. Old Li breaks open a roast sweet potato; steam rushes out and fogs up his glasses. He takes a bite, and his eyes crinkle shut with a smile. On the old bike beside him, the sign still reads: “Air for tyres — free.”"
+        }
+      }
+    ],
+    "keyPhrases": [
+      {
+        "text": "我瞅瞅",
+        "meaning": {
+          "zh": "我看看（东北口语）",
+          "en": "let me take a look (northeastern colloquial)"
+        },
+        "example": "别急，我瞅瞅是哪儿的事儿。"
+      },
+      {
+        "text": "指定好使",
+        "meaning": {
+          "zh": "保证好用；肯定管用（东北口语）",
+          "en": "guaranteed to work (northeastern colloquial)"
+        },
+        "example": "这药你吃了，指定好使。"
+      },
+      {
+        "text": "下回再说",
+        "meaning": {
+          "zh": "下次再说；这回先算了",
+          "en": "next time; leave it for next time"
+        },
+        "example": "今天没带钱？没事儿，下回再说。"
+      }
+    ]
+  }
+]

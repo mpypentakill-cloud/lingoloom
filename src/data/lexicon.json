@@ -1,0 +1,1207 @@
+[
+  {
+    "word": "windowsill",
+    "language": "en",
+    "phonetic": "/ˈwɪn.dəʊ.sɪl/",
+    "cefr": "A2",
+    "senses": [
+      {
+        "pos": "n.",
+        "definition": {
+          "zh": "窗台（窗户底部的平台）",
+          "en": "the flat shelf at the bottom of a window"
+        },
+        "example": "She keeps a row of herbs on the kitchen windowsill.",
+        "exampleTranslation": {
+          "zh": "她在厨房窗台上摆了一排香草。",
+          "en": "She keeps a row of herbs on the kitchen windowsill."
+        }
+      }
+    ]
+  },
+  {
+    "word": "kettle",
+    "language": "en",
+    "phonetic": "/ˈket.əl/",
+    "cefr": "A2",
+    "senses": [
+      {
+        "pos": "n.",
+        "definition": {
+          "zh": "水壶（烧水用的）",
+          "en": "a container with a handle and spout, used for boiling water"
+        },
+        "example": "The kettle's boiling — do you want tea?",
+        "exampleTranslation": {
+          "zh": "水开了——要喝茶吗？",
+          "en": "The kettle's boiling — do you want tea?"
+        }
+      }
+    ]
+  },
+  {
+    "word": "ritual",
+    "language": "en",
+    "phonetic": "/ˈrɪtʃ.u.əl/",
+    "cefr": "B1",
+    "senses": [
+      {
+        "pos": "n.",
+        "definition": {
+          "zh": "小仪式；固定的小习惯（常带来安慰或乐趣）",
+          "en": "a small action you do regularly, often for comfort or pleasure"
+        },
+        "example": "My morning ritual is coffee and ten minutes of silence.",
+        "exampleTranslation": {
+          "zh": "我的晨间仪式是一杯咖啡和十分钟的安静。",
+          "en": "My morning ritual is coffee and ten minutes of silence."
+        }
+      },
+      {
+        "pos": "n.",
+        "definition": {
+          "zh": "仪式；典礼（一套正式的程式）",
+          "en": "a set of formal actions performed in a ceremony"
+        }
+      }
+    ]
+  },
+  {
+    "word": "shortcut",
+    "language": "en",
+    "phonetic": "/ˈʃɔːt.kʌt/",
+    "cefr": "B1",
+    "senses": [
+      {
+        "pos": "n.",
+        "definition": {
+          "zh": "近道；捷径（更短的路）",
+          "en": "a quicker way to get to a place"
+        },
+        "example": "We took a shortcut through the park.",
+        "exampleTranslation": {
+          "zh": "我们穿过公园抄了个近道。",
+          "en": "We took a shortcut through the park."
+        }
+      },
+      {
+        "pos": "n.",
+        "definition": {
+          "zh": "（做事的）捷径；省事的办法",
+          "en": "a quicker way of doing something, often with a cost"
+        },
+        "example": "There's no shortcut to learning a language.",
+        "exampleTranslation": {
+          "zh": "学语言没有捷径。",
+          "en": "There's no shortcut to learning a language."
+        }
+      }
+    ]
+  },
+  {
+    "word": "orchard",
+    "language": "en",
+    "phonetic": "/ˈɔː.tʃəd/",
+    "cefr": "B2",
+    "senses": [
+      {
+        "pos": "n.",
+        "definition": {
+          "zh": "果园",
+          "en": "an area where fruit trees are grown"
+        },
+        "example": "The old orchard was full of apple trees.",
+        "exampleTranslation": {
+          "zh": "那片老果园里种满了苹果树。",
+          "en": "The old orchard was full of apple trees."
+        }
+      }
+    ]
+  },
+  {
+    "word": "heron",
+    "language": "en",
+    "phonetic": "/ˈher.ən/",
+    "cefr": "B2",
+    "senses": [
+      {
+        "pos": "n.",
+        "definition": {
+          "zh": "苍鹭（腿长、颈长的灰色或白色水鸟）",
+          "en": "a tall grey or white bird with long legs that stands in shallow water to catch fish"
+        },
+        "example": "A heron stood perfectly still at the edge of the pond.",
+        "exampleTranslation": {
+          "zh": "一只苍鹭一动不动地立在池塘边。",
+          "en": "A heron stood perfectly still at the edge of the pond."
+        }
+      }
+    ]
+  },
+  {
+    "word": "dread",
+    "language": "en",
+    "phonetic": "/dred/",
+    "cefr": "B2",
+    "senses": [
+      {
+        "pos": "v.",
+        "definition": {
+          "zh": "害怕；发怵（对将要发生的事感到非常不安）",
+          "en": "to feel very worried or unhappy about something that is going to happen"
+        },
+        "example": "I dread the first Monday back at work after a holiday.",
+        "exampleTranslation": {
+          "zh": "假期结束后的第一个星期一，我总是发怵。",
+          "en": "I dread the first Monday back at work after a holiday."
+        }
+      }
+    ]
+  },
+  {
+    "word": "snowplough",
+    "language": "en",
+    "phonetic": "/ˈsnəʊ.plaʊ/",
+    "cefr": "A2",
+    "senses": [
+      {
+        "pos": "n.",
+        "definition": {
+          "zh": "铲雪车；铲雪犁（加拿大、英国拼作 -plough，美国拼作 snowplow）",
+          "en": "a truck with a wide blade that pushes snow off roads; also the blade itself (US spelling: snowplow)"
+        },
+        "example": "The snowplough came down our street before dawn.",
+        "exampleTranslation": {
+          "zh": "天还没亮，铲雪车就开进了我们这条街。",
+          "en": "The snowplough came down our street before dawn."
+        }
+      }
+    ]
+  },
+  {
+    "word": "shovel",
+    "language": "en",
+    "phonetic": "/ˈʃʌv.əl/",
+    "cefr": "B1",
+    "senses": [
+      {
+        "pos": "v.",
+        "definition": {
+          "zh": "用铲子铲（雪、土等）",
+          "en": "to move snow, soil or sand with a shovel"
+        },
+        "example": "We shovelled the path clear before breakfast.",
+        "exampleTranslation": {
+          "zh": "早饭前我们把小路铲干净了。",
+          "en": "We shovelled the path clear before breakfast."
+        }
+      },
+      {
+        "pos": "n.",
+        "definition": {
+          "zh": "铲子；铁锹",
+          "en": "a tool with a long handle and a broad blade for moving earth or snow"
+        }
+      }
+    ]
+  },
+  {
+    "word": "stubborn",
+    "language": "en",
+    "phonetic": "/ˈstʌb.ən/",
+    "cefr": "B1",
+    "senses": [
+      {
+        "pos": "adj.",
+        "definition": {
+          "zh": "固执的；倔强的",
+          "en": "determined not to change your mind, even when others want you to"
+        },
+        "example": "He's too stubborn to ask for directions.",
+        "exampleTranslation": {
+          "zh": "他太倔，不肯问路。",
+          "en": "He's too stubborn to ask for directions."
+        }
+      },
+      {
+        "pos": "adj.",
+        "definition": {
+          "zh": "（污渍等）顽固的，难以去除的",
+          "en": "difficult to remove or change"
+        },
+        "example": "It's a stubborn stain — try hot water.",
+        "exampleTranslation": {
+          "zh": "这块污渍很顽固——试试热水。",
+          "en": "It's a stubborn stain — try hot water."
+        }
+      }
+    ]
+  },
+  {
+    "word": "stoep",
+    "language": "en",
+    "phonetic": "/stuːp/",
+    "cefr": "B2",
+    "senses": [
+      {
+        "pos": "n.",
+        "definition": {
+          "zh": "（南非英语）门廊；檐下的平台",
+          "en": "South African English: the veranda or porch of a house"
+        },
+        "example": "We drank our tea on the stoep and watched the storm come in.",
+        "exampleTranslation": {
+          "zh": "我们坐在门廊上喝茶，看着暴风雨逼近。",
+          "en": "We drank our tea on the stoep and watched the storm come in."
+        }
+      }
+    ]
+  },
+  {
+    "word": "soak",
+    "language": "en",
+    "phonetic": "/səʊk/",
+    "cefr": "B1",
+    "senses": [
+      {
+        "pos": "v.",
+        "definition": {
+          "zh": "浸透；淋透",
+          "en": "to make something completely wet"
+        },
+        "example": "The rain soaked my jacket in seconds.",
+        "exampleTranslation": {
+          "zh": "雨几秒钟就把我的外套淋透了。",
+          "en": "The rain soaked my jacket in seconds."
+        }
+      },
+      {
+        "pos": "v.",
+        "definition": {
+          "zh": "浸泡（放在水里一段时间）",
+          "en": "to leave something in water for a while"
+        },
+        "example": "Soak the beans overnight.",
+        "exampleTranslation": {
+          "zh": "把豆子泡一夜。",
+          "en": "Soak the beans overnight."
+        }
+      }
+    ]
+  },
+  {
+    "word": "gutter",
+    "language": "en",
+    "phonetic": "/ˈɡʌt.ər/",
+    "cefr": "B2",
+    "senses": [
+      {
+        "pos": "n.",
+        "definition": {
+          "zh": "檐沟；排水槽（屋顶或街边排雨水的小槽）",
+          "en": "the open channel along the edge of a roof or street that carries rain water away"
+        },
+        "example": "Rain ran down the roof and into the gutter.",
+        "exampleTranslation": {
+          "zh": "雨水顺着屋顶流进檐沟。",
+          "en": "Rain ran down the roof and into the gutter."
+        }
+      }
+    ]
+  },
+  {
+    "word": "flat white",
+    "language": "en",
+    "phonetic": "/ˌflæt ˈwaɪt/",
+    "cefr": "A2",
+    "senses": [
+      {
+        "pos": "n.",
+        "definition": {
+          "zh": "馥芮白（澳大利亚、新西兰常见的咖啡：浓缩咖啡加丝滑奶泡）",
+          "en": "Australian and New Zealand coffee: a strong espresso with silky steamed milk"
+        },
+        "example": "I'll have a flat white, thanks.",
+        "exampleTranslation": {
+          "zh": "我要一杯馥芮白，谢谢。",
+          "en": "I'll have a flat white, thanks."
+        }
+      }
+    ]
+  },
+  {
+    "word": "flatmate",
+    "language": "en",
+    "phonetic": "/ˈflæt.meɪt/",
+    "cefr": "B1",
+    "senses": [
+      {
+        "pos": "n.",
+        "definition": {
+          "zh": "合租室友（英式、澳式英语；美式常说 roommate）",
+          "en": "British and Australian English: a person you share a flat or apartment with"
+        },
+        "example": "My flatmate says folding page corners is a crime.",
+        "exampleTranslation": {
+          "zh": "我室友说，把书角折起来是犯罪。",
+          "en": "My flatmate says folding page corners is a crime."
+        }
+      }
+    ]
+  },
+  {
+    "word": "record player",
+    "language": "en",
+    "phonetic": "/ˈrek.ɔːd ˌpleɪ.ər/",
+    "cefr": "A2",
+    "senses": [
+      {
+        "pos": "n.",
+        "definition": {
+          "zh": "唱片机；电唱机",
+          "en": "a machine that plays music from vinyl records"
+        },
+        "example": "Dad's record player still works — mostly.",
+        "exampleTranslation": {
+          "zh": "爸爸的唱片机还能用——基本上吧。",
+          "en": "Dad's record player still works — mostly."
+        }
+      }
+    ]
+  },
+  {
+    "word": "spare",
+    "language": "en",
+    "phonetic": "/speər/",
+    "cefr": "B1",
+    "senses": [
+      {
+        "pos": "adj.",
+        "definition": {
+          "zh": "备用的；多余的",
+          "en": "kept in case you need it"
+        },
+        "example": "I keep a spare key in my bag.",
+        "exampleTranslation": {
+          "zh": "我包里常备着一把备用钥匙。",
+          "en": "I keep a spare key in my bag."
+        }
+      },
+      {
+        "pos": "n.",
+        "definition": {
+          "zh": "备件；备用品",
+          "en": "an extra thing you keep in case one is needed"
+        },
+        "example": "I keep a spare in my bag for emergencies.",
+        "exampleTranslation": {
+          "zh": "我包里常备一个，救急用的。",
+          "en": "I keep a spare in my bag for emergencies."
+        }
+      }
+    ]
+  },
+  {
+    "word": "belt",
+    "language": "en",
+    "phonetic": "/belt/",
+    "cefr": "A2",
+    "senses": [
+      {
+        "pos": "n.",
+        "definition": {
+          "zh": "腰带；皮带",
+          "en": "a band of cloth or leather worn around the waist"
+        },
+        "example": "He tightened his belt and picked up the box.",
+        "exampleTranslation": {
+          "zh": "他紧了紧腰带，把箱子搬了起来。",
+          "en": "He tightened his belt and picked up the box."
+        }
+      },
+      {
+        "pos": "n.",
+        "definition": {
+          "zh": "（机器的）传动带；（唱机的）皮带",
+          "en": "a rubber band that turns the turntable in a record player, or drives a machine"
+        },
+        "example": "The record player needs a new belt.",
+        "exampleTranslation": {
+          "zh": "这台唱片机该换条新皮带了。",
+          "en": "The record player needs a new belt."
+        }
+      }
+    ]
+  },
+  {
+    "word": "go blank",
+    "language": "en",
+    "phonetic": "/ɡəʊ ˈblæŋk/",
+    "cefr": "B1",
+    "senses": [
+      {
+        "pos": "phr.",
+        "definition": {
+          "zh": "脑子一片空白（突然什么都想不起来）",
+          "en": "to suddenly be unable to think or remember anything"
+        },
+        "example": "I went blank halfway through my speech.",
+        "exampleTranslation": {
+          "zh": "演讲讲到一半，我脑子一片空白。",
+          "en": "I went blank halfway through my speech."
+        }
+      }
+    ]
+  },
+  {
+    "word": "understudy",
+    "language": "en",
+    "phonetic": "/ˈʌn.də.stʌd.i/",
+    "cefr": "B2",
+    "senses": [
+      {
+        "pos": "n.",
+        "definition": {
+          "zh": "替补演员（学会主角的戏，必要时顶替上场）",
+          "en": "an actor who learns a main part in order to replace the usual actor if needed"
+        },
+        "example": "She had been the understudy for two years before her first night on stage.",
+        "exampleTranslation": {
+          "zh": "她当了两年替补，才迎来第一次登台。",
+          "en": "She had been the understudy for two years before her first night on stage."
+        }
+      }
+    ]
+  },
+  {
+    "word": "curtain",
+    "language": "en",
+    "phonetic": "/ˈkɜː.tən/",
+    "cefr": "A2",
+    "senses": [
+      {
+        "pos": "n.",
+        "definition": {
+          "zh": "（舞台的）幕布",
+          "en": "the large piece of cloth that hangs across the front of a stage"
+        },
+        "example": "The curtain rose and the audience went quiet.",
+        "exampleTranslation": {
+          "zh": "大幕拉开，观众安静下来。",
+          "en": "The curtain rose and the audience went quiet."
+        }
+      },
+      {
+        "pos": "n.",
+        "definition": {
+          "zh": "窗帘",
+          "en": "a piece of cloth that covers a window"
+        },
+        "example": "Could you close the curtain? The sun's in my eyes.",
+        "exampleTranslation": {
+          "zh": "能把窗帘拉上吗？阳光晃眼。",
+          "en": "Could you close the curtain? The sun's in my eyes."
+        }
+      }
+    ]
+  },
+  {
+    "word": "generator",
+    "language": "en",
+    "phonetic": "/ˈdʒen.ə.reɪ.tər/",
+    "cefr": "B1",
+    "senses": [
+      {
+        "pos": "n.",
+        "definition": {
+          "zh": "发电机（通常烧柴油等燃料）",
+          "en": "a machine that produces electricity, often by burning fuel"
+        },
+        "example": "The market used to run on noisy generators.",
+        "exampleTranslation": {
+          "zh": "这个市场以前靠吵人的发电机供电。",
+          "en": "The market used to run on noisy generators."
+        }
+      }
+    ]
+  },
+  {
+    "word": "mini-grid",
+    "language": "en",
+    "phonetic": "/ˈmɪn.i ɡrɪd/",
+    "cefr": "B2",
+    "senses": [
+      {
+        "pos": "n.",
+        "definition": {
+          "zh": "微电网（小范围、可独立运行的小型供电网络）",
+          "en": "a small, local electricity network that can work on its own"
+        },
+        "example": "A solar mini-grid now powers two hundred shops.",
+        "exampleTranslation": {
+          "zh": "一座太阳能微电网如今为两百多家商铺供电。",
+          "en": "A solar mini-grid now powers two hundred shops."
+        }
+      }
+    ]
+  },
+  {
+    "word": "trader",
+    "language": "en",
+    "phonetic": "/ˈtreɪ.dər/",
+    "cefr": "B1",
+    "senses": [
+      {
+        "pos": "n.",
+        "definition": {
+          "zh": "商贩；做买卖的人（尤指市场上的）",
+          "en": "a person who buys and sells things, especially in a market"
+        },
+        "example": "Traders pay a small weekly fee for the electricity.",
+        "exampleTranslation": {
+          "zh": "商贩们每周交一点电费。",
+          "en": "Traders pay a small weekly fee for the electricity."
+        }
+      }
+    ]
+  },
+  {
+    "word": "stall",
+    "language": "en",
+    "phonetic": "/stɔːl/",
+    "cefr": "B1",
+    "senses": [
+      {
+        "pos": "n.",
+        "definition": {
+          "zh": "摊位；货摊",
+          "en": "a table or small shop in a market where things are sold"
+        },
+        "example": "She runs a fruit stall near the station.",
+        "exampleTranslation": {
+          "zh": "她在车站附近经营一个水果摊。",
+          "en": "She runs a fruit stall near the station."
+        }
+      },
+      {
+        "pos": "n.",
+        "definition": {
+          "zh": "（厕所或淋浴间的）小隔间",
+          "en": "a small compartment with a door, for example in a toilet or shower room"
+        }
+      }
+    ]
+  },
+  {
+    "word": "donate",
+    "language": "en",
+    "phonetic": "/dəʊˈneɪt/",
+    "cefr": "B1",
+    "senses": [
+      {
+        "pos": "v.",
+        "definition": {
+          "zh": "捐赠（钱或物品）",
+          "en": "to give something, especially money or goods, to help a person or group"
+        },
+        "example": "Most of the tools were donated by neighbours.",
+        "exampleTranslation": {
+          "zh": "大部分工具都是邻居捐的。",
+          "en": "Most of the tools were donated by neighbours."
+        }
+      }
+    ]
+  },
+  {
+    "word": "landfill",
+    "language": "en",
+    "phonetic": "/ˈlænd.fɪl/",
+    "cefr": "B2",
+    "senses": [
+      {
+        "pos": "n.",
+        "definition": {
+          "zh": "垃圾填埋场",
+          "en": "a place where rubbish is buried under the ground"
+        },
+        "example": "Repairing things keeps them out of landfill.",
+        "exampleTranslation": {
+          "zh": "把东西修好，它们就不会进填埋场。",
+          "en": "Repairing things keeps them out of landfill."
+        }
+      }
+    ]
+  },
+  {
+    "word": "ferry",
+    "language": "en",
+    "phonetic": "/ˈfer.i/",
+    "cefr": "A2",
+    "senses": [
+      {
+        "pos": "n.",
+        "definition": {
+          "zh": "渡轮；渡船（按固定航线载人载车过水）",
+          "en": "a boat that carries people and vehicles across water, usually on a regular route"
+        },
+        "example": "The last ferry leaves at eleven.",
+        "exampleTranslation": {
+          "zh": "末班渡轮十一点开。",
+          "en": "The last ferry leaves at eleven."
+        }
+      }
+    ]
+  },
+  {
+    "word": "fog",
+    "language": "en",
+    "phonetic": "/fɒɡ/",
+    "cefr": "A2",
+    "senses": [
+      {
+        "pos": "n.",
+        "definition": {
+          "zh": "雾（贴近地面、让人看不清路的浓雾）",
+          "en": "thick cloud close to the ground that makes it hard to see"
+        },
+        "example": "The fog sat on the island for nine days.",
+        "exampleTranslation": {
+          "zh": "大雾在岛上盘踞了九天。",
+          "en": "The fog sat on the island for nine days."
+        }
+      }
+    ]
+  },
+  {
+    "word": "break a leg",
+    "language": "en",
+    "phonetic": "/breɪk ə leɡ/",
+    "cefr": "B1",
+    "senses": [
+      {
+        "pos": "phr.",
+        "definition": {
+          "zh": "（剧场行话）祝你好运（演员忌讳直接说 good luck）",
+          "en": "theatre slang used to wish someone good luck before a performance"
+        },
+        "example": "You're on in five minutes — break a leg!",
+        "exampleTranslation": {
+          "zh": "你五分钟后上场——祝你好运！",
+          "en": "You're on in five minutes — break a leg!"
+        }
+      }
+    ]
+  },
+  {
+    "word": "windmill",
+    "language": "en",
+    "phonetic": "/ˈwɪnd.mɪl/",
+    "cefr": "B2",
+    "senses": [
+      {
+        "pos": "n.",
+        "definition": {
+          "zh": "风车（借风力抽水或发电）",
+          "en": "a structure with long blades that turn in the wind, used to pump water or make power"
+        },
+        "example": "The windmill still pumps water for the farm.",
+        "exampleTranslation": {
+          "zh": "那座风车还在为农场抽水。",
+          "en": "The windmill still pumps water for the farm."
+        }
+      }
+    ]
+  },
+  {
+    "word": "mango",
+    "language": "es",
+    "phonetic": "/ˈmaŋ.ɡo/",
+    "cefr": "A1",
+    "senses": [
+      {
+        "pos": "n.",
+        "definition": {
+          "zh": "芒果",
+          "en": "a sweet tropical fruit with soft orange flesh and a large flat seed"
+        },
+        "example": "Los mangos de mi árbol saben a verano.",
+        "exampleTranslation": {
+          "zh": "我树上的芒果有夏天的味道。",
+          "en": "The mangoes from my tree taste of summer."
+        }
+      }
+    ]
+  },
+  {
+    "word": "costal",
+    "language": "es",
+    "phonetic": "/kosˈtal/",
+    "cefr": "B1",
+    "senses": [
+      {
+        "pos": "n.",
+        "definition": {
+          "zh": "大麻袋（多指布做的，用来装东西）",
+          "en": "a large sack, usually made of cloth, used for carrying things"
+        },
+        "example": "La caja pesa como un costal de piedras.",
+        "exampleTranslation": {
+          "zh": "这箱子沉得像一袋石头。",
+          "en": "The box weighs as much as a sack of stones."
+        }
+      }
+    ]
+  },
+  {
+    "word": "magullar",
+    "language": "es",
+    "phonetic": "/ma.ɣuˈʝaɾ/",
+    "cefr": "B1",
+    "senses": [
+      {
+        "pos": "v.",
+        "definition": {
+          "zh": "压伤；碰伤（水果或皮肤）",
+          "en": "to bruise; to damage fruit or skin by pressing it"
+        },
+        "example": "Si aprietas el mango, se magulla.",
+        "exampleTranslation": {
+          "zh": "你要是捏芒果，它就会被压坏。",
+          "en": "If you squeeze the mango, it gets bruised."
+        }
+      }
+    ]
+  },
+  {
+    "word": "madurar",
+    "language": "es",
+    "phonetic": "/ma.ðuˈɾaɾ/",
+    "cefr": "B1",
+    "senses": [
+      {
+        "pos": "v.",
+        "definition": {
+          "zh": "成熟；变熟",
+          "en": "to become ripe; to mature"
+        },
+        "example": "Deja que los mangos maduren en la ventana.",
+        "exampleTranslation": {
+          "zh": "让芒果在窗边慢慢熟。",
+          "en": "Let the mangoes ripen by the window."
+        }
+      }
+    ]
+  },
+  {
+    "word": "entrevista",
+    "language": "es",
+    "phonetic": "/en.tɾeˈβis.ta/",
+    "cefr": "A2",
+    "senses": [
+      {
+        "pos": "n.",
+        "definition": {
+          "zh": "面试；采访",
+          "en": "a formal meeting where someone is asked questions, for example for a job"
+        },
+        "example": "Tengo una entrevista de trabajo el lunes.",
+        "exampleTranslation": {
+          "zh": "我星期一有个工作面试。",
+          "en": "I have a job interview on Monday."
+        }
+      }
+    ]
+  },
+  {
+    "word": "azúcar",
+    "language": "es",
+    "phonetic": "/aˈsu.kaɾ/",
+    "cefr": "A1",
+    "senses": [
+      {
+        "pos": "n.",
+        "definition": {
+          "zh": "糖（注意：虽然以 -a 结尾，多数地区说 el azúcar）",
+          "en": "sugar (usually masculine — el azúcar — despite ending in -a)"
+        },
+        "example": "Ella añadía el azúcar con una cucharita.",
+        "exampleTranslation": {
+          "zh": "她用小勺一点一点地加糖。",
+          "en": "She added the sugar with a little spoon."
+        }
+      }
+    ]
+  },
+  {
+    "word": "exprimir",
+    "language": "es",
+    "phonetic": "/eks.pɾiˈmiɾ/",
+    "cefr": "B1",
+    "senses": [
+      {
+        "pos": "v.",
+        "definition": {
+          "zh": "榨（汁）；挤（汁）",
+          "en": "to squeeze juice out of fruit"
+        },
+        "example": "Nunca exprimía los limones con un aparato.",
+        "exampleTranslation": {
+          "zh": "她从来不用机器榨柠檬汁。",
+          "en": "She never squeezed the lemons with a machine."
+        }
+      }
+    ]
+  },
+  {
+    "word": "cáscara",
+    "language": "es",
+    "phonetic": "/ˈkas.ka.ɾa/",
+    "cefr": "B1",
+    "senses": [
+      {
+        "pos": "n.",
+        "definition": {
+          "zh": "果皮；外壳（水果、鸡蛋或坚果的皮）",
+          "en": "the outer skin of a fruit, egg or nut"
+        },
+        "example": "La cáscara del limón también da sabor.",
+        "exampleTranslation": {
+          "zh": "柠檬皮也能添香。",
+          "en": "The lemon peel adds flavour too."
+        }
+      }
+    ]
+  },
+  {
+    "word": "vecino",
+    "language": "es",
+    "phonetic": "/beˈsi.no/",
+    "cefr": "A2",
+    "senses": [
+      {
+        "pos": "n.",
+        "definition": {
+          "zh": "邻居；邻家的（阴性 vecina）",
+          "en": "a person who lives near you or next door (feminine: vecina)"
+        },
+        "example": "El vecino nos deja sacar limones de su árbol.",
+        "exampleTranslation": {
+          "zh": "邻居让我们从他树上摘柠檬。",
+          "en": "The neighbour lets us pick lemons from his tree."
+        }
+      }
+    ]
+  },
+  {
+    "word": "limonero",
+    "language": "es",
+    "phonetic": "/li.moˈne.ɾo/",
+    "cefr": "B1",
+    "senses": [
+      {
+        "pos": "n.",
+        "definition": {
+          "zh": "柠檬树",
+          "en": "a lemon tree"
+        },
+        "example": "Planté un limonero en una maceta.",
+        "exampleTranslation": {
+          "zh": "我在花盆里种了一棵柠檬树。",
+          "en": "I planted a lemon tree in a pot."
+        }
+      }
+    ]
+  },
+  {
+    "word": "apagar",
+    "language": "es",
+    "phonetic": "/a.paˈɣaɾ/",
+    "cefr": "A2",
+    "senses": [
+      {
+        "pos": "v.",
+        "definition": {
+          "zh": "关掉（灯、机器、设备）",
+          "en": "to turn off a light, machine or device"
+        },
+        "example": "Se apagan las luces y empieza la película.",
+        "exampleTranslation": {
+          "zh": "灯灭了，电影开始。",
+          "en": "The lights go out and the film begins."
+        }
+      },
+      {
+        "pos": "v.",
+        "definition": {
+          "zh": "扑灭（火）",
+          "en": "to put out a fire"
+        },
+        "example": "Apagaron el fuego con agua.",
+        "exampleTranslation": {
+          "zh": "他们用水把火扑灭了。",
+          "en": "They put the fire out with water."
+        }
+      }
+    ]
+  },
+  {
+    "word": "sobremesa",
+    "language": "es",
+    "phonetic": "/so.βɾeˈme.sa/",
+    "cefr": "B2",
+    "senses": [
+      {
+        "pos": "n.",
+        "definition": {
+          "zh": "饭后留在桌边聊天的时光（西班牙和拉美都很看重的习惯）",
+          "en": "the time spent sitting and chatting at the table after a meal"
+        },
+        "example": "La sobremesa duró hasta las cinco.",
+        "exampleTranslation": {
+          "zh": "饭后聊天一直聊到五点。",
+          "en": "The after-dinner chat went on until five."
+        }
+      }
+    ]
+  },
+  {
+    "word": "留",
+    "language": "zh",
+    "phonetic": "liú",
+    "cefr": "A2",
+    "senses": [
+      {
+        "pos": "v.",
+        "definition": {
+          "zh": "留着；留给（某人）；保留",
+          "en": "to keep something for someone; to save"
+        },
+        "example": "这把菜是给你留的。",
+        "exampleTranslation": {
+          "zh": "这把菜是给你留的。",
+          "en": "This bunch of greens is saved for you."
+        }
+      }
+    ]
+  },
+  {
+    "word": "空心菜",
+    "language": "zh",
+    "phonetic": "kōngxīncài",
+    "cefr": "A2",
+    "senses": [
+      {
+        "pos": "n.",
+        "definition": {
+          "zh": "空心菜；蕹菜（一种常见绿叶菜，茎是空心的）",
+          "en": "water spinach; a leafy green vegetable with hollow stems"
+        },
+        "example": "今天空心菜新鲜，三块五一斤。",
+        "exampleTranslation": {
+          "zh": "今天空心菜新鲜，三块五一斤。",
+          "en": "The water spinach is fresh today — three and a half yuan a jin."
+        }
+      }
+    ]
+  },
+  {
+    "word": "闺女",
+    "language": "zh",
+    "phonetic": "guīnü",
+    "cefr": "B1",
+    "senses": [
+      {
+        "pos": "n.",
+        "definition": {
+          "zh": "女儿（口语，带亲昵语气）；长辈对年轻女性的亲切称呼",
+          "en": "daughter (colloquial and affectionate); also a friendly way for an older person to address a young woman"
+        },
+        "example": "你闺女这周回来吗？",
+        "exampleTranslation": {
+          "zh": "你闺女这周回来吗？",
+          "en": "Is your daughter coming home this week?"
+        }
+      }
+    ]
+  },
+  {
+    "word": "零头",
+    "language": "zh",
+    "phonetic": "língtóu",
+    "cefr": "B1",
+    "senses": [
+      {
+        "pos": "n.",
+        "definition": {
+          "zh": "零头；价钱里不够整数的部分",
+          "en": "the odd cents; the part of a price that is not a round number"
+        },
+        "example": "零头不要了，给三块就行。",
+        "exampleTranslation": {
+          "zh": "零头不要了，给三块就行。",
+          "en": "Forget the odd cents — three yuan is fine."
+        }
+      }
+    ]
+  },
+  {
+    "word": "香油",
+    "language": "zh",
+    "phonetic": "xiāngyóu",
+    "cefr": "A2",
+    "senses": [
+      {
+        "pos": "n.",
+        "definition": {
+          "zh": "芝麻油；出锅前或拌菜时淋一点提香",
+          "en": "sesame oil, often drizzled over a dish just before serving"
+        },
+        "example": "出锅前淋几滴香油。",
+        "exampleTranslation": {
+          "zh": "出锅前淋几滴香油。",
+          "en": "Drizzle a few drops of sesame oil just before serving."
+        }
+      }
+    ]
+  },
+  {
+    "word": "加班",
+    "language": "zh",
+    "phonetic": "jiābān",
+    "cefr": "A2",
+    "senses": [
+      {
+        "pos": "v.",
+        "definition": {
+          "zh": "加班（在规定工作时间之外继续工作）",
+          "en": "to work overtime"
+        },
+        "example": "我今天加班，晚点回去。",
+        "exampleTranslation": {
+          "zh": "我今天加班，晚点回去。",
+          "en": "I'm working late today — I'll be home later."
+        }
+      }
+    ]
+  },
+  {
+    "word": "騎樓",
+    "language": "zh",
+    "phonetic": "qílóu",
+    "cefr": "B1",
+    "senses": [
+      {
+        "pos": "n.",
+        "definition": {
+          "zh": "骑楼（台湾和南方常见的沿街带顶走廊，可遮阳避雨）",
+          "en": "arcade; a covered walkway along the front of shophouses, common in southern China and Taiwan"
+        },
+        "example": "下雨天，大家都躲在騎樓下。",
+        "exampleTranslation": {
+          "zh": "下雨天，大家都躲在騎樓下。",
+          "en": "When it rains, everyone shelters under the arcade."
+        }
+      }
+    ]
+  },
+  {
+    "word": "巷口",
+    "language": "zh",
+    "phonetic": "xiàngkǒu",
+    "cefr": "A2",
+    "senses": [
+      {
+        "pos": "n.",
+        "definition": {
+          "zh": "巷口；巷子与街道相接的地方",
+          "en": "the mouth of an alley; the point where an alley meets the street"
+        },
+        "example": "巷口新开了一家小书店。",
+        "exampleTranslation": {
+          "zh": "巷口新开了一家小书店。",
+          "en": "A little bookshop has just opened at the end of the alley."
+        }
+      }
+    ]
+  },
+  {
+    "word": "對味",
+    "language": "zh",
+    "phonetic": "duìwèi",
+    "cefr": "B1",
+    "senses": [
+      {
+        "pos": "adj.",
+        "definition": {
+          "zh": "对味；搭配得刚刚好（尤指食物、饮品）",
+          "en": "to go well together; to hit the right note (especially of food or drink)"
+        },
+        "example": "這首歌配一盤芒果才對味。",
+        "exampleTranslation": {
+          "zh": "這首歌配一盤芒果才對味。",
+          "en": "This song goes just right with a plate of mangoes."
+        }
+      }
+    ]
+  },
+  {
+    "word": "都嘛",
+    "language": "zh",
+    "phonetic": "dōu ma",
+    "cefr": "B1",
+    "senses": [
+      {
+        "pos": "adv.",
+        "definition": {
+          "zh": "台湾口语：总是、都这么说（带一点“你也知道”的语气）",
+          "en": "Taiwanese colloquial: always; 'that's just how it is' (from Hokkien-influenced Mandarin)"
+        },
+        "example": "你阿公以前都嘛這樣說。",
+        "exampleTranslation": {
+          "zh": "你阿公以前都嘛這樣說。",
+          "en": "Your grandpa always used to say that."
+        }
+      }
+    ]
+  },
+  {
+    "word": "麻利",
+    "language": "zh",
+    "phonetic": "má li",
+    "cefr": "B1",
+    "senses": [
+      {
+        "pos": "adj.",
+        "definition": {
+          "zh": "麻利；干脆利落（做事又快又好）",
+          "en": "quick and neat; brisk (colloquial)"
+        },
+        "example": "老李干活儿特别麻利。",
+        "exampleTranslation": {
+          "zh": "老李干活儿特别麻利。",
+          "en": "Old Li works quickly and neatly."
+        }
+      }
+    ]
+  },
+  {
+    "word": "瞅",
+    "language": "zh",
+    "phonetic": "chǒu",
+    "cefr": "B1",
+    "senses": [
+      {
+        "pos": "v.",
+        "definition": {
+          "zh": "看；瞧（口语，东北常用）",
+          "en": "colloquial, especially northeastern: to look; to take a look"
+        },
+        "example": "我瞅瞅是哪儿坏了。",
+        "exampleTranslation": {
+          "zh": "我瞅瞅是哪儿坏了。",
+          "en": "Let me have a look and see what's broken."
+        }
+      }
+    ]
+  }
+]

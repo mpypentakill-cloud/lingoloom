@@ -1,0 +1,30 @@
+name: Bug report
+description: Something is broken or feels off.
+labels: [bug]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: Include the page, what you clicked, and what you expected.
+    validations:
+      required: true
+  - type: input
+    id: browser
+    attributes:
+      label: Browser / OS
+      placeholder: Chrome 131 on Windows 11 / Safari on iPhone
+  - type: dropdown
+    id: mode
+    attributes:
+      label: Mode
+      options:
+        - Static demo (GitHub Pages / no gateway)
+        - Self-hosted (Docker / gateway)
+        - Local development
+        - Offline
+  - type: textarea
+    id: extra
+    attributes:
+      label: Console errors or screenshots
+      description: Never paste API keys.
